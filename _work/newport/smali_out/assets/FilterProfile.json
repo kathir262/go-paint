@@ -1,0 +1,50 @@
+[
+  {
+    "name": "filter_type_hue",
+    "type": "HSB"
+  },
+  {
+    "name": "filter_type_color_balance",
+    "type": "COLOR_BALANCE"
+  },
+  {
+    "name": "filter_type_curve",
+    "type": "CURVE"
+  },
+  {
+    "name": "color_map",
+    "type": "GRADIENT"
+  },
+  {
+    "name": "invert",
+    "type": "INVERT"
+  },
+  {
+    "name": "filter_type_gaussian",
+    "type": "GAUSSIAN"
+  },
+  {
+    "name": "filter_type_motion_blur",
+    "type": "MOTION_BLUR"
+  },
+  {
+    "name": "filter_type_perspective_blur",
+    "type": "PERSPECTIVE_BLUR"
+  },
+  {
+    "name": "filter_type_sharpen",
+    "type": "SHARPEN"
+  },
+  {
+    "name": "filter_type_noise",
+    "type": "NOISE"
+  },
+  {
+    "name": "filter_type_glow",
+    "type": "GLOW"
+  },
+  {
+    "name": "filter_type_liquefy",
+    "type": "LIQUEFY"
+  }
+]

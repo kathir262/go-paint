@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/layout_vertical_tool_bar_0" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_size" android:layout_width="fill_parent" android:layout_height="@dimen/pen_preview_height">
+        <com.huawei.hicreate.app.workedit.view.widget.SideBar android:id="@id/vb_size" android:layout_width="@dimen/side_bar_width" android:layout_height="@dimen/side_bar_height" android:layout_centerInParent="true" style="@style/PenPreview" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_opacity" android:layout_width="fill_parent" android:layout_height="@dimen/pen_preview_height" android:layout_marginTop="@dimen/size_opacity_preview_margin" android:layout_below="@id/rl_size">
+        <com.huawei.hicreate.app.workedit.view.widget.SideBar android:id="@id/vb_opacity" android:layout_width="@dimen/side_bar_width" android:layout_height="@dimen/side_bar_height" android:layout_centerInParent="true" style="@style/PenPreview" />
+    </RelativeLayout>
+</RelativeLayout>

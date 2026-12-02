@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dimen_8dp" android:paddingVertical="@dimen/dimen_4dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/img_mode" android:background="@drawable/layer_item_background_active" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_40dp" android:layout_centerVertical="true" />
+    <com.huawei.hicreate.app.view.SelectorScrollerView android:id="@id/scroll_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/selector_view_top_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_40dp" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/selector_view_bottom_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_40dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

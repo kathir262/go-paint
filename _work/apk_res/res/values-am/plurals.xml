@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d ውጤቶች</item>
+        <item quantity="one">%1$d ውጤት</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d ውጤቶች</item>
+        <item quantity="one">%1$d ውጤት</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s። %2$d ብሩሾችን ማስመጣት አልተሳካም።</item>
+        <item quantity="one">%1$s። %2$d ብሩሽ ማስመጣት አልተሳካም።</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d ብሩሾች በተሳካ ሁኔታ መጥተዋል</item>
+        <item quantity="one">%1$d ብሩሽ በተሳካ ሁኔታ መጥቷል</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d ብሩሾችን ማስመጣት አልተቻለም።</item>
+        <item quantity="one">%1$d ብሩሽን ማስመጣት አልተቻለም።</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d ብሩሾችን ወደ ውጭ መላክ አልተቻለም።</item>
+        <item quantity="one">%1$d ብሩሽን ወደ ውጭ መላክ አልተቻለም።</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d ንብርብሮች</item>
+        <item quantity="one">%1$d ንብርብር</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d ግብዓቶች ይሰረዙ?</item>
+        <item quantity="one">%1$d ግብዓት ይሰረዝ?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">እስኪሰረዝ ድረስ %d ቀናት</item>
+        <item quantity="one">እስኪሰረዝ ድረስ %d ቀን</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d አቃፊዎች ይሰረዙ?</item>
+        <item quantity="one">%1$d አቃፊ ይሰረዝ?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d የኪነ ጥበብ ስራዎች ይሰረዙ?</item>
+        <item quantity="one">%1$d የኪነ ጥበብ ስራ ይሰረዝ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d አቃፊዎች በቋሚነት ይሰረዙ?</item>
+        <item quantity="one">%1$d አቃፊ በቋሚነት ይሰረዝ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d የኪነ ጥበብ ስራዎች በቋሚነት ይሰረዙ?</item>
+        <item quantity="one">%1$d የኪነ ጥበብ ስራ በቋሚነት ይሰረዝ?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d ምስሎችን ማስመጣት አልተቻለም።</item>
+        <item quantity="one">%1$s %2$d ምስልን ማስመጣት አልተቻለም።</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d ምስሎች መጥተዋል።</item>
+        <item quantity="one">%1$d ምስል መጥቷል።</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d ንጥሎች ተመርጠዋል</item>
+        <item quantity="one">%1$d ንጥል ተመርጧል</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">መግለጫ ቢያንስ %d ቁምፊዎች መርዘም አለበት። ከተቻለ ስክሪንሾቶችን ያክሉ።</item>
+        <item quantity="one">መግለጫ ቢያንስ %d ቁምፊ መርዘም አለበት። ከተቻለ ስክሪንሾቶችን ያክሉ።</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">ማጋራት አልተቻለም። ከ%d በላይ ፋይሎች ተመርጠዋል።</item>
+        <item quantity="one">ማጋራት አልተቻለም። ከ%d በላይ ፋይል ተመርጠዋል።</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d ንጥሎች</item>
+        <item quantity="one">%d ንጥል</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d ንጥሎች</item>
+        <item quantity="one">%d ንጥል</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d አዲስ ማሳወቂያዎች</item>
+        <item quantity="one">%d አዲስ ማሳወቂያዎች</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">ገጽ %1$d</item>
+        <item quantity="one">ገጽ %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">ቀለማት፦ %1$s</item>
+        <item quantity="one">ቀለማት፦ %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s ቀለማት</item>
+        <item quantity="one">%1$s ቀለም</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s ብሩሾች</item>
+        <item quantity="one">%1$s ብሩሽ</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s ንጥሎች</item>
+        <item quantity="one">%1$s ንጥል</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">ጠቅላላ፦ %1$s</item>
+        <item quantity="one">ጠቅላላ፦ %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">የምስል ልባሶች፦ %1$s</item>
+        <item quantity="one">የምስል ልባሶች፦ %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s ውርዶች</item>
+        <item quantity="one">%1$s ውርድ</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">አገልጋይን በመጠበቅ ላይ (የተገመተው %1$d ደቂቃ)…</item>
+        <item quantity="one">አገልጋይን በመጠበቅ ላይ (የተገመተው %1$d ደቂቃ)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d ተመርጠዋል</item>
+        <item quantity="one">%d ተመርጧል</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">ጠቅላላ፦ %1$d</item>
+        <item quantity="one">ጠቅላላ፦ %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">ከ%1$d</item>
+        <item quantity="one">ከ%1$d</item>
+    </plurals>
+</resources>

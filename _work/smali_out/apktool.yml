@@ -1,0 +1,60 @@
+version: 2.10.0
+apkFileName: GoPaint_aligned.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  tag: null
+sdkInfo:
+packageInfo:
+  forcedPackageId: null
+  renameManifestPackage: null
+versionInfo:
+  versionCode: null
+  versionName: null
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  DebugProbesKt.bin: 8
+  HMSCore-availableupdate.properties: 8
+  HMSCore-base.properties: 8
+  HMSCore-baselegacyapi.properties: 8
+  HMSCore-device.properties: 8
+  HMSCore-hatool.properties: 8
+  HMSCore-log.properties: 8
+  HMSCore-stats.properties: 8
+  HMSCore-ui.properties: 8
+  agconnect-core.properties: 8
+  network-api.properties: 8
+  network-base.properties: 8
+  network-common.properties: 8
+  network-embedded.properties: 8
+  network-framework-compat.properties: 8
+  network-grs.properties: 8
+  com/huawei/hms/network/okhttp/NOTICE: 8
+  com/huawei/hms/network/okhttp/publicsuffixes.gz: 8
+  okhttp3/internal/publicsuffix/NOTICE: 8
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: 8
+doNotCompress:
+- resources.arsc
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- webp
+- png
+- lib/arm64-v8a/libavcodec.so
+- lib/arm64-v8a/libavfilter.so
+- lib/arm64-v8a/libavformat.so
+- lib/arm64-v8a/libavutil.so
+- lib/arm64-v8a/libhicreatesqlite.so
+- lib/arm64-v8a/liblibpng.so
+- lib/arm64-v8a/libminizip.so
+- lib/arm64-v8a/libnativelib.so
+- lib/arm64-v8a/libopencv_core.so
+- lib/arm64-v8a/libopencv_imgcodecs.so
+- lib/arm64-v8a/libopencv_imgproc.so
+- lib/arm64-v8a/librenderengine.so
+- lib/arm64-v8a/libsec.so
+- lib/arm64-v8a/libswresample.so
+- lib/arm64-v8a/libswscale.so
+- lib/arm64-v8a/libyuv.so
+- mp4

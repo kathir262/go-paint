@@ -1,0 +1,17 @@
+.class public Lcom/huawei/uikit/phone/hwunifiedinteract/widget/HwGenericEventDetector;
+.super Lcom/huawei/uikit/hwunifiedinteract/widget/HwGenericEventDetector;
+.source "HwGenericEventDetector.java"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0, p1}, Lcom/huawei/uikit/hwunifiedinteract/widget/HwGenericEventDetector;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method

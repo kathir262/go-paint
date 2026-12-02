@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d შედეგი</item>
+        <item quantity="one">%1$d შედეგი</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d შედეგი</item>
+        <item quantity="one">%1$d შედეგი</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d ფუნჯის შემოტანა ვერ მოხერხდა.</item>
+        <item quantity="one">%1$s. %2$d ფუნჯის შემოტანა ვერ მოხერხდა.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d ფუნჯი წარმატებით შემოვიდა</item>
+        <item quantity="one">%1$d ფუნჯი წარმატებით შემოვიდა</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d ფუნჯის შეტანა ვერ ხერხდება.</item>
+        <item quantity="one">%1$d ფუნჯის შეტანა ვერ ხერხდება.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d ფუნჯის გატანა ვერ ხერხდება.</item>
+        <item quantity="one">%1$d ფუნჯის გატანა ვერ ხერხდება.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d ფენა</item>
+        <item quantity="one">%1$d ფენა</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">წაიშალოს %1$d რესურსი?</item>
+        <item quantity="one">წაიშალოს %1$d რესურსი?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">წაშლამდე %d დღე</item>
+        <item quantity="one">წაშლამდე %d დღე</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">წაიშალოს %1$d საქაღალდე?</item>
+        <item quantity="one">წაიშალოს %1$d საქაღალდე?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">წაიშალოს %1$d ნამუშევარი?</item>
+        <item quantity="one">წაიშალოს %1$d ნამუშევარი?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">სამუდამოდ წაიშალოს %1$d საქაღალდე?</item>
+        <item quantity="one">სამუდამოდ წაიშალოს %1$d საქაღალდე?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">სამუდამოდ წაიშალოს %1$d ნამუშევარი?</item>
+        <item quantity="one">სამუდამოდ წაიშალოს %1$d ნამუშევარი?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d სურათის შეტანა ვერ მოხერხდა.</item>
+        <item quantity="one">%1$s %2$d სურათის შეტანა ვერ მოხერხდა.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">შეტანილია %1$d სურათი.</item>
+        <item quantity="one">შეტანილია %1$d სურათი.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">არჩეულია %1$d ელემენტი</item>
+        <item quantity="one">არჩეულია %1$d ელემენტი</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">აღწერა უნდა იყოს მინიმუმ %d-სიმბოლოიანი. დაამატეთ ეკრანის ანაბეჭდები, თუ შესაძლებელია.</item>
+        <item quantity="one">აღწერა უნდა იყოს მინიმუმ %d-სიმბოლოიანი. დაამატეთ ეკრანის ანაბეჭდები, თუ შესაძლებელია.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">გაზიარება ვერ ხერხდება. არჩეულია %d-ზე მეტი ფაილი.</item>
+        <item quantity="one">გაზიარება ვერ ხერხდება. არჩეულია %d-ზე მეტი ფაილი.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d ელემენტი</item>
+        <item quantity="one">%d ელემენტი</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d ელემენტი</item>
+        <item quantity="one">%d ელემენტი</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d ახალი შეტყობინება</item>
+        <item quantity="one">%d ახალი შეტყობინება</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">გვერდი %1$d</item>
+        <item quantity="one">გვერდი %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">ფერები: %1$s</item>
+        <item quantity="one">ფერები: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s ფერი</item>
+        <item quantity="one">%1$s ფერი</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s ფუნჯი</item>
+        <item quantity="one">%1$s ფუნჯი</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s ელემენტი</item>
+        <item quantity="one">%1$s ელემენტი</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">სულ: %1$s</item>
+        <item quantity="one">სულ: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">ტექსტურები: %1$s</item>
+        <item quantity="one">ტექსტურები: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s ჩამოტვირთვა</item>
+        <item quantity="one">%1$s ჩამოტვირთვა</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">ელოდება სერვერს (დაახლ. %1$d წთ)…</item>
+        <item quantity="one">ელოდება სერვერს (დაახლ. %1$d წთ)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">არჩეულია %d</item>
+        <item quantity="one">არჩეულია %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">სულ: %1$d</item>
+        <item quantity="one">სულ: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">სულ %1$d</item>
+        <item quantity="one">სულ %1$d</item>
+    </plurals>
+</resources>

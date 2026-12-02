@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:layout_gravity="center_vertical" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="16.0dip" android:text="@string/color_hex_tip" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/color_hex_container" android:background="@drawable/round_corner_background_text" android:layout_width="@dimen/color_hex_container_width" android:layout_height="@dimen/color_hex_container_height" android:layout_marginStart="@dimen/elementsMarginS">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorPrimary" android:id="@id/color_prefix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="\# " android:fontFamily="@string/emui_text_font_family_regular" />
+        <com.huawei.uikit.hwedittext.widget.HwEditText android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorPrimary" android:id="@id/color_hex" android:background="@null" android:paddingTop="0.0dip" android:paddingBottom="0.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/dimen_1dp" android:inputType="text" android:imeOptions="actionDone|flagNoExtractUi|flagNoFullscreen" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:layout_marginEnd="@dimen/dimen_5dp" />
+    </LinearLayout>
+</LinearLayout>

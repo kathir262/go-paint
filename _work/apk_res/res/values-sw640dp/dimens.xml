@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="canvas_list_item_icon_bg_corners">2.0dip</dimen>
+    <dimen name="canvas_list_item_icon_size">18.0dip</dimen>
+    <dimen name="canvas_list_item_icon_square_size">16.0dip</dimen>
+    <dimen name="functions_item_padding">6.0dip</dimen>
+    <dimen name="pen_preview_height">206.0dip</dimen>
+    <dimen name="pen_preview_surface_width">190.0dip</dimen>
+    <dimen name="pen_preview_width">202.0dip</dimen>
+    <dimen name="popup_height_standard">624.0dip</dimen>
+    <dimen name="popup_height_standard_short">584.0dip</dimen>
+    <dimen name="preview_adjust_width">100.0dip</dimen>
+    <dimen name="preview_progress_width">68.0dip</dimen>
+    <dimen name="preview_shape_image_width">104.0dip</dimen>
+    <dimen name="preview_taper_pressure_alpha_width">70.0dip</dimen>
+    <dimen name="side_bar_height">180.0dip</dimen>
+</resources>

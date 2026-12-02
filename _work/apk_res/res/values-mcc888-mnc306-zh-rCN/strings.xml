@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">当前未连接至 WLAN 网络，获取线稿会产生数据流量费用。是否继续？</string>
+    <string name="gopaint_stop_no_network">“停止服务”需连接网络。请开启移动数据或连接 WLAN。</string>
+    <string name="hiai_mobile_network_download">当前未连接至 WLAN 网络，下载会产生数据流量费用，是否继续？</string>
+    <string name="hiai_selection_download_tip">插件下载失败，请从“设置”>“智慧助手”>“更多”>“体验增强与改进”打开“WLAN 下自动更新”。</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">上次下载中断，是否继续下载预置文件 (%1$s)？当前为非 WLAN 网络，请注意流量消耗。</string>
+    <string name="hicreate_works_resource_download_without_wlan">为提供更多的作品参考，需下载预置文件 (%1$s)，当前未连接至 WLAN 网络，会产生数据流量费用。是否继续？</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s，需下载预置文件 (%2$s)，当前未连接至 WLAN 网络，会产生数据流量费用。是否继续？</string>
+    <string name="rc_download_not_wifi_hint">当前处于非 WLAN 环境，是否继续下载？</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/elementsMarginL"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/popup_layout" android:background="@drawable/reported_contents_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/dimen_120dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/re_import_layout" android:padding="@dimen/elementsMarginL" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <android.widget.ImageView android:layout_width="@dimen/rc_more_menu_icon_width" android:layout_height="@dimen/rc_more_menu_icon_width" android:src="@drawable/ic_public_download" />
+            <TextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/rc_complain_title" android:ellipsize="end" android:id="@id/download_tips_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/re_import" android:maxLines="1" android:layout_marginStart="@dimen/dimen_9dp" />
+        </LinearLayout>
+        <View android:id="@id/split_line" android:background="@color/white_10" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_1dp" android:layout_marginStart="@dimen/rc_divide_line_start" android:layout_marginEnd="@dimen/elementsMarginL" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/complain_layout" android:padding="@dimen/elementsMarginL" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <android.widget.ImageView android:layout_width="@dimen/rc_more_menu_icon_width" android:layout_height="@dimen/rc_more_menu_icon_width" android:src="@drawable/rc_ic_complain" />
+            <TextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/rc_complain_title" android:ellipsize="end" android:id="@id/text_tips_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/content_reporting" android:maxLines="1" android:layout_marginStart="@dimen/dimen_9dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

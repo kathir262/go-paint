@@ -1,0 +1,168 @@
+.class public abstract Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;
+.super Landroidx/databinding/ViewDataBinding;
+.source "LayoutMiniPopupColorPickerBinding.java"
+
+
+# instance fields
+.field public final a:Landroid/widget/LinearLayout;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final b:Lcom/huawei/hicreate/app/colorpicker/view/ContrastCircleView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final c:Lcom/huawei/hicreate/databinding/LayoutDragHeaderBinding;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final d:Lcom/huawei/hicreate/app/colorpicker/view/widget/ColorHsvRgbSliderView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final e:Landroid/widget/LinearLayout;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final f:Lcom/huawei/hicreate/app/colorpicker/view/Palette;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final g:Lcom/huawei/hicreate/app/colorpicker/view/ContrastCircleView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final h:Lcom/huawei/hicreate/app/colorpicker/view/Palette;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final i:Lcom/huawei/hicreate/app/colorpicker/view/widget/ColorCardRecyclerview;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final j:Lcom/huawei/hicreate/app/workedit/view/widget/PreciseSeekBar;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final k:Lcom/huawei/hicreate/app/workedit/view/widget/HiCreateSelector;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final l:Lcom/huawei/hicreate/databinding/LayoutMiniColorPickerTitleBinding;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field protected m:Ljava/lang/Integer;
+    .annotation runtime Landroidx/databinding/Bindable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method protected constructor <init>(Ljava/lang/Object;Landroid/view/View;ILandroid/widget/LinearLayout;Lcom/huawei/hicreate/app/colorpicker/view/ContrastCircleView;Lcom/huawei/hicreate/databinding/LayoutDragHeaderBinding;Lcom/huawei/hicreate/app/colorpicker/view/widget/ColorHsvRgbSliderView;Landroid/widget/LinearLayout;Lcom/huawei/hicreate/app/colorpicker/view/Palette;Lcom/huawei/hicreate/app/colorpicker/view/ContrastCircleView;Lcom/huawei/hicreate/app/colorpicker/view/Palette;Lcom/huawei/hicreate/app/colorpicker/view/widget/ColorCardRecyclerview;Lcom/huawei/hicreate/app/workedit/view/widget/PreciseSeekBar;Lcom/huawei/hicreate/app/workedit/view/widget/HiCreateSelector;Lcom/huawei/hicreate/databinding/LayoutMiniColorPickerTitleBinding;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Landroidx/databinding/ViewDataBinding;-><init>(Ljava/lang/Object;Landroid/view/View;I)V
+
+    .line 2
+    iput-object p4, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->a:Landroid/widget/LinearLayout;
+
+    .line 3
+    iput-object p5, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->b:Lcom/huawei/hicreate/app/colorpicker/view/ContrastCircleView;
+
+    .line 4
+    iput-object p6, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->c:Lcom/huawei/hicreate/databinding/LayoutDragHeaderBinding;
+
+    .line 5
+    iput-object p7, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->d:Lcom/huawei/hicreate/app/colorpicker/view/widget/ColorHsvRgbSliderView;
+
+    .line 6
+    iput-object p8, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->e:Landroid/widget/LinearLayout;
+
+    .line 7
+    iput-object p9, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->f:Lcom/huawei/hicreate/app/colorpicker/view/Palette;
+
+    .line 8
+    iput-object p10, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->g:Lcom/huawei/hicreate/app/colorpicker/view/ContrastCircleView;
+
+    .line 9
+    iput-object p11, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->h:Lcom/huawei/hicreate/app/colorpicker/view/Palette;
+
+    .line 10
+    iput-object p12, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->i:Lcom/huawei/hicreate/app/colorpicker/view/widget/ColorCardRecyclerview;
+
+    .line 11
+    iput-object p13, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->j:Lcom/huawei/hicreate/app/workedit/view/widget/PreciseSeekBar;
+
+    .line 12
+    iput-object p14, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->k:Lcom/huawei/hicreate/app/workedit/view/widget/HiCreateSelector;
+
+    .line 13
+    iput-object p15, p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->l:Lcom/huawei/hicreate/databinding/LayoutMiniColorPickerTitleBinding;
+
+    return-void
+.end method
+
+.method public static c(Landroid/view/View;)Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;
+    .locals 1
+    .param p0    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-static {}, Landroidx/databinding/DataBindingUtil;->getDefaultComponent()Landroidx/databinding/DataBindingComponent;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;->d(Landroid/view/View;Ljava/lang/Object;)Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static d(Landroid/view/View;Ljava/lang/Object;)Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;
+    .locals 1
+    .param p0    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p1    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const v0, 0x7f0d0148
+
+    invoke-static {p1, p0, v0}, Landroidx/databinding/ViewDataBinding;->bind(Ljava/lang/Object;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/huawei/hicreate/databinding/LayoutMiniPopupColorPickerBinding;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public abstract e(Ljava/lang/Integer;)V
+    .param p1    # Ljava/lang/Integer;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+.end method

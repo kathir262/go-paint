@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d ຜົນຮັບ</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d ຜົນຮັບ</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. ນຳເຂົ້າ %2$d ແປງບໍ່ສຳເລັດ.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">ນຳເຂົ້າ %1$d ແປງສຳເລັດແລ້ວ</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">ບໍ່ສາມາດນຳເຂົ້າແປງ %1$d ລາຍການ.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">ບໍ່ສາມາດສົ່ງອອກແປງ %1$d ລາຍການ.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d ເລເຢີ</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">ລຶບ %1$d ແຫຼ່ງຂໍ້ມູນບໍ?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d ມື້ກ່ອນຈະລຶບ</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">ລຶບ %1$d ໂຟລເດີບໍ?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">ລຶບ %1$d ຜົນງານສິລະປະບໍ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">ລຶບ %1$d ໂຟລເດີຢ່າງຖາວອນບໍ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">ລຶບ %1$d ຜົນງານສິລະປະຢ່າງຖາວອນບໍ?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s ບໍ່ສາມາດນຳເຂົ້າຮູບພາບ %2$d ຮູບ.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">ນຳເຂົ້າຮູບພາບ %1$d ຮູບແລ້ວ.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d ລາຍ​ການ​ຖືກ​ເລືອກ</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">ລາຍລະອຽດຕ້ອງ​ມີ​ຄວາມ​ຍາວ​ຢ່າງ​ໜ້ອຍ %d ຕົວ​ອັກ​ຂະ​ລະ. ເພີ່ມ​ຮູບ​ໜ້າ​ຈໍ​ຖ້າ​ເປັນ​ໄປ​ໄດ້.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">ບໍ່ສາມາດແຊຣ໌ໄດ້. ເລືອກແລ້ວຫຼາຍກວ່າ %d ໄຟລ໌.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d ລາຍ​ການ</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d ລາຍການ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+        <item quantity="one">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">ໜ້າ %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">ສີ: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s ສີ</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s ແປງ</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s ລາຍການ</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">ທັງໝົດ: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">ຜິວສຳຜັດ: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">ການດາວໂຫລດ %1$s ຄັ້ງ</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">ກຳລັງລໍຖ້າເຊີບເວີ (ປະມານ %1$d ນທ)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">ເລືອກແລ້ວ %d ລາຍການ</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">ທັງໝົດ: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">ໃນ %1$d</item>
+    </plurals>
+</resources>

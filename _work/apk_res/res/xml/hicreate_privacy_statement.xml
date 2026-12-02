@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<declaration>
+    <privacystatement id="hicreate_privacy_statement">
+        <title>
+            <string name="@string/app_name_2" />
+        </title>
+        <privacy_statement_package_name>com.huawei.hicreate</privacy_statement_package_name>
+        <privacy_statement_class_name>com.huawei.hicreate.app.about.view.WebPageActivity</privacy_statement_class_name>
+        <privacy_statement_action>android.intent.action.MAIN</privacy_statement_action>
+    </privacystatement>
+</declaration>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Ora ana sambungan WLAN. Bisa kena beya panggunaan data yen sampeyan nggunakake data seluler. Terusake nganggo data seluler?</string>
+    <string name="gopaint_stop_no_network">Sambungan Internet dibutuhake kanggo nonaktifake layanan. Aktifake data seluler utawa sambungake menyang jaringan WLAN kanggo nerusake.</string>
+    <string name="hiai_mobile_network_download">Ora ana sambungan WLAN. Bisa kena beya panggunaan data yen sampeyan ngundhuh panganyaran liwat jaringan seluler. Terusake?</string>
+    <string name="hiai_selection_download_tip">Ora bisa ngundhuh plugin. Aktifake \"Anyarake otomatis liwat WLAN\" ing Setelan > HUAWEI Assistant > Liyane > Paningkatan pangalaman.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Undhuhan kaganggu. Ora kasambung karo jaringan WLAN. Terusake ngundhuh konten prasetel nggunakake data seluler (kari %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Undhuh karya seni prasetel (%1$s) kanggo ndeleng. Sampeyan ora kasambung karo WLAN. Ngundhuh saiki bisa kena beya data. Tetep undhuh?</string>
+    <string name="preset_resource_download_msg_without_wlan">Kanggo nggunakake %1$s, sampeyan perlu ngundhuh paket prasetel, sing nyakup %2$s. Sampeyan saiki lagi ora kasambung menyang jaringan WLAN, dadine bakal kena beya lalu lintas data. Tetep undhuh?</string>
+    <string name="rc_download_not_wifi_hint">Ora ana sambungan WLAN. Undhuh nganggo data seluler?</string>
+</resources>

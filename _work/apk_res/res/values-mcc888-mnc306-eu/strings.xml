@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Ez dago WLAN-konexiorik. Datu mugikorrak erabiltzen badituzu, baliteke datu-erabileraren kostuak aplikatzea. Datu mugikorrak erabiltzen jarraitu nahi duzu?</string>
+    <string name="gopaint_stop_no_network">Interneteko konexioa behar da zerbitzua desgaitzeko. Jarraitzeko, gaitu datu mugikorrak edo konektatu WLAN-sare batera.</string>
+    <string name="hiai_mobile_network_download">Ez dago WLAN-konexiorik erabilgarri. Eguneratzea deskargatzeko sare mugikorra erabiltzen baduzu, baliteke datu-erabilera kostuak aplikatzea. Jarraitu nahi duzu?</string>
+    <string name="hiai_selection_download_tip">Ezin da deskargatu plugina. Gaitu \"Eguneratu automatikoki WLAN bidez\" Ezarpenak > HUAWEI Assistant > Gehiago > Esperientzia hobetzea atalean.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Deskarga eten da. Ez zaude WLAN-sare batera konektatuta. Aurrezarritako edukiaren deskargari berrekin nahi diozu datu mugikorrak erabiliz (%1$s geratzen da)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Artelanak ikusteko, deskargatu aurrezarritako artelanak (%1$s). WLANra konektatu gabe zaude. Orain deskargatuz gero, baliteke datu-kostuak deskargatzea. Deskargatu nahi dituzu?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s erabiltzeko, aurrezarritako paketea deskargatu beharko duzu, eta pakete horrek honako hauek ere izango ditu: %2$s. Une honetan ez zaude WLAN-sare batera konektatuta, eta datu-trafikoaren kostuak sortuko dira. Deskargatu nahi duzu halere?</string>
+    <string name="rc_download_not_wifi_hint">Ez dago WLAN-konexiorik. Datu mugikorren bidez deskargatu nahi duzu?</string>
+</resources>

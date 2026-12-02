@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d результата</item>
+        <item quantity="one">%1$d результат</item>
+        <item quantity="few">%1$d результата</item>
+        <item quantity="many">%1$d результатов</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d результата</item>
+        <item quantity="one">%1$d результат</item>
+        <item quantity="few">%1$d результата</item>
+        <item quantity="many">%1$d результатов</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Сбой импорта %2$d кистей.</item>
+        <item quantity="one">%1$s. Сбой импорта %2$d кисти.</item>
+        <item quantity="few">%1$s. Сбой импорта %2$d кистей.</item>
+        <item quantity="many">%1$s. Сбой импорта %2$d кистей.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d кисти импортированы</item>
+        <item quantity="one">%1$d кисть импортирована</item>
+        <item quantity="few">%1$d кисти импортированы</item>
+        <item quantity="many">%1$d кистей импортированы</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Сбой импорта %1$d кистей.</item>
+        <item quantity="one">Сбой импорта %1$d кисти.</item>
+        <item quantity="few">Сбой импорта %1$d кистей.</item>
+        <item quantity="many">Сбой импорта %1$d кистей.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Сбой экспорта %1$d кистей.</item>
+        <item quantity="one">Сбой экспорта %1$d кисти.</item>
+        <item quantity="few">Сбой экспорта %1$d кистей.</item>
+        <item quantity="many">Сбой экспорта %1$d кистей.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d слоя</item>
+        <item quantity="one">%1$d слой</item>
+        <item quantity="few">%1$d слоя</item>
+        <item quantity="many">%1$d слоев</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Удалить %1$d ресурса?</item>
+        <item quantity="one">Удалить %1$d ресурс?</item>
+        <item quantity="few">Удалить %1$d ресурса?</item>
+        <item quantity="many">Удалить %1$d ресурсов?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d дня до удаления</item>
+        <item quantity="one">%d день до удаления</item>
+        <item quantity="few">%d дня до удаления</item>
+        <item quantity="many">%d дней до удаления</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Удалить %1$d папки?</item>
+        <item quantity="one">Удалить %1$d папку?</item>
+        <item quantity="few">Удалить %1$d папки?</item>
+        <item quantity="many">Удалить %1$d папок?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Удалить %1$d работы?</item>
+        <item quantity="one">Удалить %1$d работу?</item>
+        <item quantity="few">Удалить %1$d работы?</item>
+        <item quantity="many">Удалить %1$d работ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Удалить %1$d папки без возможности восстановления?</item>
+        <item quantity="one">Удалить %1$d папку без возможности восстановления?</item>
+        <item quantity="few">Удалить %1$d папки без возможности восстановления?</item>
+        <item quantity="many">Удалить %1$d папок без возможности восстановления?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Удалить %1$d работы без возможности восстановления?</item>
+        <item quantity="one">Удалить %1$d работу без возможности восстановления?</item>
+        <item quantity="few">Удалить %1$d работы без возможности восстановления?</item>
+        <item quantity="many">Удалить %1$d работ без возможности восстановления?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Сбой импорта %2$d изображений.</item>
+        <item quantity="one">%1$s Сбой импорта %2$d изображения.</item>
+        <item quantity="few">%1$s Сбой импорта %2$d изображений.</item>
+        <item quantity="many">%1$s Сбой импорта %2$d изображений.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Импортировано %1$d изображения.</item>
+        <item quantity="one">Импортировано %1$d изображение.</item>
+        <item quantity="few">Импортировано %1$d изображения.</item>
+        <item quantity="many">Импортировано %1$d изображений.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Выбрано %1$d элемента</item>
+        <item quantity="one">Выбран %1$d элемент</item>
+        <item quantity="few">Выбрано %1$d элемента</item>
+        <item quantity="many">Выбрано %1$d элементов</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Длина описания должна быть минимум %d символа. По возможности приложите скриншоты.</item>
+        <item quantity="one">Длина описания должна быть минимум %d символов. По возможности приложите скриншоты.</item>
+        <item quantity="few">Длина описания должна быть минимум %d символа. По возможности приложите скриншоты.</item>
+        <item quantity="many">Длина описания должна быть минимум %d символов. По возможности приложите скриншоты.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Сбой отправки. Выбрано больше %d файлов.</item>
+        <item quantity="one">Сбой отправки. Выбрано больше %d файла.</item>
+        <item quantity="few">Сбой отправки. Выбрано больше %d файлов.</item>
+        <item quantity="many">Сбой отправки. Выбрано больше %d файлов.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d элемента</item>
+        <item quantity="one">%d элемент</item>
+        <item quantity="few">%d элемента</item>
+        <item quantity="many">%d элементов</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d элемента</item>
+        <item quantity="one">%d элемент</item>
+        <item quantity="few">%d элемента</item>
+        <item quantity="many">%d элементов</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нового уведомления</item>
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Страница %1$d</item>
+        <item quantity="one">Страница %1$d</item>
+        <item quantity="few">Страница %1$d</item>
+        <item quantity="many">Страница %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Цвета: %1$s</item>
+        <item quantity="one">Цвета: %1$s</item>
+        <item quantity="few">Цвета: %1$s</item>
+        <item quantity="many">Цвета: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s цвета</item>
+        <item quantity="one">%1$s цвет</item>
+        <item quantity="few">%1$s цвета</item>
+        <item quantity="many">%1$s цветов</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s кисти</item>
+        <item quantity="one">%1$s кисть</item>
+        <item quantity="few">%1$s кисти</item>
+        <item quantity="many">%1$s кистей</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s элемента</item>
+        <item quantity="one">%1$s элемент</item>
+        <item quantity="few">%1$s элемента</item>
+        <item quantity="many">%1$s элементов</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Всего: %1$s</item>
+        <item quantity="one">Всего: %1$s</item>
+        <item quantity="few">Всего: %1$s</item>
+        <item quantity="many">Всего: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Текстуры: %1$s</item>
+        <item quantity="one">Текстуры: %1$s</item>
+        <item quantity="few">Текстуры: %1$s</item>
+        <item quantity="many">Текстуры: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s загрузки</item>
+        <item quantity="one">%1$s загрузка</item>
+        <item quantity="few">%1$s загрузки</item>
+        <item quantity="many">%1$s загрузок</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Ожидание ответа сервера (около %1$d мин)...</item>
+        <item quantity="one">Ожидание ответа сервера (около %1$d мин)...</item>
+        <item quantity="few">Ожидание ответа сервера (около %1$d мин)...</item>
+        <item quantity="many">Ожидание ответа сервера (около %1$d мин)...</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Выбрано: %d</item>
+        <item quantity="one">Выбрано: %d</item>
+        <item quantity="few">Выбрано: %d</item>
+        <item quantity="many">Выбрано: %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Всего: %1$d</item>
+        <item quantity="one">Всего: %1$d</item>
+        <item quantity="few">Всего: %1$d</item>
+        <item quantity="many">Всего: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">из %1$d</item>
+        <item quantity="one">из %1$d</item>
+        <item quantity="few">из %1$d</item>
+        <item quantity="many">из %1$d</item>
+    </plurals>
+</resources>

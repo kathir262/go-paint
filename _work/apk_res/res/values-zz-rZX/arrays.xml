@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="AutoFontBody1">
+        <item>[PL_1116936]_@dimen/textSizeBody3</item>
+        <item>[PL_1116937]_@dimen/textSizeBody2</item>
+        <item>[PL_1116938]_@dimen/textSizeBody1</item>
+    </string-array>
+    <string-array name="propertiesSmudgeMode">
+        <item>[PL_1124066]_@string/propertiesClassic</item>
+        <item>[PL_1124065]_@string/propertiesUniform</item>
+    </string-array>
+    <string-array name="shapeControl">
+        <item>[PL_1160717]_@string/control_close</item>
+        <item>[PL_1160716]_@string/shapeAzimuth</item>
+        <item>[PL_1160715]_@string/control_roll_angle</item>
+        <item>[PL_1160718]_@string/control_follow_brush_tip_and_roll_angle</item>
+    </string-array>
+    <string-array name="smoothMode">
+        <item>[PL_1152488]_@string/nearest_neighbor</item>
+        <item>[PL_1152487]_@string/bilinear</item>
+        <item>[PL_1152489]_@string/double_stereoscopic</item>
+    </string-array>
+</resources>

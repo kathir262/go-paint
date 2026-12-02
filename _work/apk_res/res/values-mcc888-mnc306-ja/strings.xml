@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN接続がありません。モバイルデータ通信を使用する場合、データ通信料が発生する場合があります。モバイルデータ通信を使用して続行しますか？</string>
+    <string name="gopaint_stop_no_network">サービスを無効にするにはインターネット接続が必要です。続行するにはモバイルデータ通信を有効にするか、WLANネットワークに接続してください。</string>
+    <string name="hiai_mobile_network_download">WLAN接続がありません。モバイルデータ通信を使用して更新をダウンロードすると、データ通信料が発生する場合があります。続行しますか？</string>
+    <string name="hiai_selection_download_tip">このプラグインをダウンロードできません。[設定] > [HUAWEI Assistant] > [詳細] > [ユーザー体験の向上]で[WLAN接続時に自動更新]を有効にしてください。</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">ダウンロードが中断されました。WLANネットワークに接続されていません。モバイルデータ通信を使用してプリセットコンテンツのダウンロード（残り%1$s）を再開しますか？</string>
+    <string name="hicreate_works_resource_download_without_wlan">プリセットアートワーク（%1$s）をダウンロードすると表示できます。WLANに接続されていません。今すぐダウンロードすると、データ通信料が発生する場合があります。ダウンロードしますか？</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$sを使用するには、%2$sを含むプリセットされたパッケージをダウンロードする必要があります。現在WLANネットワークに接続されていないため、データ通信料が発生します。ダウンロードしますか？</string>
+    <string name="rc_download_not_wifi_hint">WLANに接続されていません。モバイルデータ通信でダウンロードしますか？</string>
+</resources>

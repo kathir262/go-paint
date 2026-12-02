@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d nəticə</item>
+        <item quantity="one">%1$d nəticə</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d nəticə</item>
+        <item quantity="one">%1$d nəticə</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d fırça idxal edilmədi.</item>
+        <item quantity="one">%1$s. %2$d fırça idxal edilmədi.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d fırça uğurla idxal edildi</item>
+        <item quantity="one">%1$d fırça uğurla idxal edildi</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d fırçanı idxal etmək olmur.</item>
+        <item quantity="one">%1$d fırçanı idxal etmək olmur.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d fırçanı ixrac etmək olmur.</item>
+        <item quantity="one">%1$d fırçanı ixrac etmək olmur.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d təbəqə</item>
+        <item quantity="one">%1$d təbəqə</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d resurs silinsin?</item>
+        <item quantity="one">%1$d resurs silinsin?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Silinməsinə %d gün qalıb</item>
+        <item quantity="one">Silinməsinə %d gün qalıb</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d qovluq silinsin?</item>
+        <item quantity="one">%1$d qovluq silinsin?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d sənət işi silinsin?</item>
+        <item quantity="one">%1$d sənət işi silinsin?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d qovluq həmişəlik silinsin?</item>
+        <item quantity="one">%1$d qovluq həmişəlik silinsin?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d sənət işi həmişəlik silinsin?</item>
+        <item quantity="one">%1$d sənət işi həmişəlik silinsin?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d şəkli idxal etmək olmur.</item>
+        <item quantity="one">%1$s %2$d şəkli idxal etmək olmur.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d şəkil idxal edildi.</item>
+        <item quantity="one">%1$d şəkil idxal edildi.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d element seçildi</item>
+        <item quantity="one">%1$d element seçildi</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Təsvir ən azı %d simvoldan ibarət olmalıdır. Mümkündürsə, ekran şəkilləri əlavə edin.</item>
+        <item quantity="one">Təsvir ən azı %d simvoldan ibarət olmalıdır. Mümkündürsə, ekran şəkilləri əlavə edin.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Paylaşmaq olmur. %d fayldan çoxu seçilib.</item>
+        <item quantity="one">Paylaşmaq olmur. %d fayldan çoxu seçilib.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d element</item>
+        <item quantity="one">%d element</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d element</item>
+        <item quantity="one">%d element</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d yeni bildiriş</item>
+        <item quantity="one">%d yeni bildiriş</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Səhifə %1$d</item>
+        <item quantity="one">Səhifə %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Rənglər: %1$s</item>
+        <item quantity="one">Rənglər: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s rəng</item>
+        <item quantity="one">%1$s rəng</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s fırça</item>
+        <item quantity="one">%1$s fırça</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s element</item>
+        <item quantity="one">%1$s element</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Cəmi: %1$s</item>
+        <item quantity="one">Cəmi: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Teksturalar: %1$s</item>
+        <item quantity="one">Teksturalar: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s endirmə</item>
+        <item quantity="one">%1$s endirmə</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Serveri gözləyir (təxminən %1$d dəq)…</item>
+        <item quantity="one">Serveri gözləyir (təxminən %1$d dəq)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d seçilib</item>
+        <item quantity="one">%d seçilib</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Cəmi: %1$d</item>
+        <item quantity="one">Cəmi: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/%1$d</item>
+        <item quantity="one">/%1$d</item>
+    </plurals>
+</resources>

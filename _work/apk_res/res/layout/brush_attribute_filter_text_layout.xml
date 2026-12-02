@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start" android:id="@id/filter" android:tag="layout/brush_attribute_filter_text_layout_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dimen_4dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:gravity="center" android:id="@id/filterText" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="@dimen/dimen_48dp" android:layout_weight="1.0" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" />
+</LinearLayout>

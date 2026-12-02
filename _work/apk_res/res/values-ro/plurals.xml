@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d rezultate</item>
+        <item quantity="one">%1$d rezultat</item>
+        <item quantity="few">%1$d rezultate</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d rezultate</item>
+        <item quantity="one">%1$d rezultat</item>
+        <item quantity="few">%1$d rezultate</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d pensule nu au putut fi importate.</item>
+        <item quantity="one">%1$s. %2$d pensulă nu a putut fi importată.</item>
+        <item quantity="few">%1$s. %2$d pensule nu au putut fi importate.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d pensule importate cu succes</item>
+        <item quantity="one">%1$d pensulă importată cu succes</item>
+        <item quantity="few">%1$d pensule importate cu succes</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Nu s-au putut importa %1$d pensule.</item>
+        <item quantity="one">Nu s-a putut importa %1$d pensulă.</item>
+        <item quantity="few">Nu s-au putut importa %1$d pensule.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Nu s-au putut exporta %1$d pensule.</item>
+        <item quantity="one">Nu s-a putut exporta %1$d pensulă.</item>
+        <item quantity="few">Nu s-au putut exporta %1$d pensule.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d straturi</item>
+        <item quantity="one">%1$d strat</item>
+        <item quantity="few">%1$d straturi</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Ștergeți %1$d resurse?</item>
+        <item quantity="one">Ștergeți %1$d resursă?</item>
+        <item quantity="few">Ștergeți %1$d resurse?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d zile până la ștergere</item>
+        <item quantity="one">%d zi până la ștergere</item>
+        <item quantity="few">%d zile până la ștergere</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Ștergeți %1$d foldere?</item>
+        <item quantity="one">Ștergeți %1$d folder?</item>
+        <item quantity="few">Ștergeți %1$d foldere?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Ștergeți %1$d creații grafice?</item>
+        <item quantity="one">Ștergeți %1$d creație grafică?</item>
+        <item quantity="few">Ștergeți %1$d creații grafice?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Ștergeți definitiv %1$d foldere?</item>
+        <item quantity="one">Ștergeți definitiv %1$d folder?</item>
+        <item quantity="few">Ștergeți definitiv %1$d foldere?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Ștergeți definitiv %1$d creații grafice?</item>
+        <item quantity="one">Ștergeți definitiv %1$d creație grafică?</item>
+        <item quantity="few">Ștergeți definitiv %1$d creații grafice?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Nu s-au putut importa %2$d imagini.</item>
+        <item quantity="one">%1$s Nu s-a putut importa %2$d imagine.</item>
+        <item quantity="few">%1$s Nu s-au putut importa %2$d imagini.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">S-au importat %1$d imagini.</item>
+        <item quantity="one">S-a importat %1$d imagine.</item>
+        <item quantity="few">S-au importat %1$d imagini.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d elemente selectate</item>
+        <item quantity="one">%1$d element selectat</item>
+        <item quantity="few">%1$d elemente selectate</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Descrierea trebuie să aibă cel puțin %d caractere. Adăugați capturi de ecran dacă este posibil.</item>
+        <item quantity="one">Descrierea trebuie să aibă cel puțin %d caracter. Adăugați capturi de ecran dacă este posibil.</item>
+        <item quantity="few">Descrierea trebuie să aibă cel puțin %d caractere. Adăugați capturi de ecran dacă este posibil.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Nu se poate partaja. Mai mult de %d fișiere selectate.</item>
+        <item quantity="one">Nu se poate partaja. Mai mult de %d fișier selectat.</item>
+        <item quantity="few">Nu se poate partaja. Mai mult de %d fișiere selectate.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elemente</item>
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elemente</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elemente</item>
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elemente</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d de notificări noi</item>
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Pagina %1$d</item>
+        <item quantity="one">Pagina %1$d</item>
+        <item quantity="few">Pagina %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Culori: %1$s</item>
+        <item quantity="one">Culori: %1$s</item>
+        <item quantity="few">Culori: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s culori</item>
+        <item quantity="one">%1$s culoare</item>
+        <item quantity="few">%1$s culori</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pensule</item>
+        <item quantity="one">%1$s pensulă</item>
+        <item quantity="few">%1$s pensule</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elemente</item>
+        <item quantity="one">%1$s element</item>
+        <item quantity="few">%1$s elemente</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Total: %1$s</item>
+        <item quantity="one">Total: %1$s</item>
+        <item quantity="few">Total: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Texturi: %1$s</item>
+        <item quantity="one">Textură: %1$s</item>
+        <item quantity="few">Texturi: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s descărcări</item>
+        <item quantity="one">%1$s descărcare</item>
+        <item quantity="few">%1$s descărcări</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Se așteaptă serverul (estim. %1$d min)…</item>
+        <item quantity="one">Se așteaptă serverul (estim. %1$d min)…</item>
+        <item quantity="few">Se așteaptă serverul (estim. %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d selectat</item>
+        <item quantity="one">%d selectat</item>
+        <item quantity="few">%d selectat</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Total: %1$d</item>
+        <item quantity="one">Total: %1$d</item>
+        <item quantity="few">Total: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">din %1$d</item>
+        <item quantity="one">din %1$d</item>
+        <item quantity="few">din %1$d</item>
+    </plurals>
+</resources>

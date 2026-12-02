@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/brush_list_layout" android:tag="layout/brush_attribute_edit_list_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/textColorPrimary" android:id="@id/name" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/dimen_3dp" />
+        <View android:layout_width="0.0dip" android:layout_height="@dimen/dimen_1dp" android:layout_weight="1.0" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/add_image" android:tag="binding_2" android:background="@drawable/layer_visible_icon_background" android:padding="@dimen/dimen_6dp" android:layout_width="@dimen/dimen_36dp" android:layout_height="@dimen/dimen_36dp" android:src="@drawable/ic_add" />
+    </LinearLayout>
+    <huawei.android.widget.SwipeLayout android:id="@id/swipe_layout_host" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="@dimen/double_brush_item_height" android:layout_marginTop="@dimen/elementsMarginL">
+        <com.huawei.hicreate.app.brush.view.MyHorizontalScrollView android:id="@id/delete_layout_host" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_40dp">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_40dp" android:paddingStart="@dimen/dimen_8dp" android:paddingEnd="@dimen/dimen_8dp">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_reset_host" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_reset_with_bg" android:layout_marginStart="@dimen/dimen_8dp" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_delete_host" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_delete_with_bg" android:layout_marginStart="@dimen/dimen_8dp" />
+            </LinearLayout>
+        </com.huawei.hicreate.app.brush.view.MyHorizontalScrollView>
+        <com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView android:id="@id/child_layout_host" android:background="@drawable/shape_brush_round_corner_background" android:layout_width="fill_parent" android:layout_height="@dimen/double_brush_item_height" app:hwAdvancedCardViewClickAnimationEnable="true">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/brush_image_host" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/shape_brush_gradient_bg" android:layout_width="fill_parent" android:layout_height="@dimen/brush_gradient_height">
+                <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/brush_child_name_uncheck" android:ellipsize="end" android:id="@id/brush_name_host" android:tag="binding_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="128" android:layout_weight="1.0" android:layout_marginStart="@dimen/elementsMarginS" />
+            </LinearLayout>
+        </com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView>
+    </huawei.android.widget.SwipeLayout>
+    <huawei.android.widget.SwipeLayout android:id="@id/swipe_layout_second" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="@dimen/double_brush_item_height" android:layout_marginTop="@dimen/elementsMarginL">
+        <com.huawei.hicreate.app.brush.view.MyHorizontalScrollView android:id="@id/delete_layout_second" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_40dp">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_40dp" android:paddingStart="@dimen/dimen_8dp" android:paddingEnd="@dimen/dimen_8dp">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_reset_second" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_reset_with_bg" android:layout_marginStart="@dimen/dimen_8dp" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_delete_second" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_delete_with_bg" android:layout_marginStart="@dimen/dimen_8dp" />
+            </LinearLayout>
+        </com.huawei.hicreate.app.brush.view.MyHorizontalScrollView>
+        <com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView android:id="@id/child_layout_second" android:tag="binding_6" android:background="@drawable/shape_brush_round_corner_background" android:layout_width="fill_parent" android:layout_height="@dimen/double_brush_item_height" app:hwAdvancedCardViewClickAnimationEnable="true">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/brush_image_second" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/shape_brush_gradient_bg" android:layout_width="fill_parent" android:layout_height="@dimen/brush_gradient_height">
+                <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/brush_child_name_uncheck" android:ellipsize="end" android:id="@id/brush_name_second" android:tag="binding_7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="128" android:layout_weight="1.0" android:layout_marginStart="@dimen/elementsMarginS" />
+            </LinearLayout>
+        </com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView>
+    </huawei.android.widget.SwipeLayout>
+</LinearLayout>

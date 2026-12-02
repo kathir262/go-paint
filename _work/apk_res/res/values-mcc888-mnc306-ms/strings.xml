@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Tiada sambungan WLAN. Bayaran penggunaan data mungkin dikenakan jika anda menggunakan data mudah alih. Teruskan dengan data mudah alih?</string>
+    <string name="gopaint_stop_no_network">Sambungan Internet diperlukan untuk menyahdayakan perkhidmatan. Dayakan data mudah alih atau bersambung ke rangkaian WLAN untuk meneruskan.</string>
+    <string name="hiai_mobile_network_download">Tiada sambungan WLAN. Bayaran penggunaan data mungkin dikenakan jika anda memuat turun kemas kini melalui data mudah alih. Teruskan?</string>
+    <string name="hiai_selection_download_tip">Tidak dapat memuat turun pemalam. Dayakan \"Auto-kemas kini melalui WLAN\" dalam Tetapan > HUAWEI Assistant > Lagi > Penambahbaikan pengalaman.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Muat turun diganggu. Anda tiada pada rangkaian WLAN. Sambung semula muat turun kandungan dipratetap menggunakan data mudah alih (baki %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Muat turun karya seni dipratetap (%1$s) untuk dilihat. Anda tidak disambungkan ke WLAN. Memuat turun sekarang mungkin membawa bayaran data. Muat turun juga?</string>
+    <string name="preset_resource_download_msg_without_wlan">Untuk menggunakan %1$s, anda perlu memuat turun pakej dipratetap, yang termasuk %2$s. Anda tidak disambungkan ke rangkaian WLAN pada masa ini, dan perubahan trafik data akan berlaku. Muat turun juga?</string>
+    <string name="rc_download_not_wifi_hint">Tiada sambungan WLAN. Muat turun dengan data mudah alih?</string>
+</resources>

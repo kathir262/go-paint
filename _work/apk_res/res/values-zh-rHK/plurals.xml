@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">找到 %1$d 個紋理</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">找到 %1$d 個形狀</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s，%2$d 個筆刷無法匯入</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d 個筆刷匯入成功</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d 種筆刷無法匯入</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d 種筆刷無法匯出</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d 個圖層</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">刪除 %1$d 項資源？</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d 日</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">刪除 %1$d 個資料夾？</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">刪除 %1$d 個作品？</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">所選 %1$d 個資料夾將永久刪除，且無法恢復。確定刪除？</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">所選 %1$d 個作品將被永久刪除，且無法恢復。確定刪除？</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s，%2$d 張圖片無法匯入</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d 張圖片匯入成功</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">已選擇 %1$d 項</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">請至少以 %d 個字描述問題，並提供截圖，這將有助問題得到快速解決。</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">檔案超過 %d 個，暫不支援分享</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d 項</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">共 %d 項</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 個新通知</item>
+        <item quantity="one">%d 個新通知</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">第 %1$d 頁</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">顏色種數：%1$s 種</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s 色</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s 個</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s 張</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">線稿張數：%1$s 張</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">紙紋張數：%1$s 張</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">已下載 %1$s 次</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">排隊中，預計等待 %1$d 分鐘…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">已選擇 %d 項</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">共 %1$d 幅作品</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">共 %1$d 頁</item>
+    </plurals>
+</resources>

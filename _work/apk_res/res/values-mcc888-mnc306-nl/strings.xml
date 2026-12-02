@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Geen WLANverbinding. Er kunnen kosten voor datagebruik in rekening worden gebracht als u mobiele data gebruikt. Doorgaan met mobiele data?</string>
+    <string name="gopaint_stop_no_network">Een internetverbinding is vereist om de service uit te schakelen. Schakel mobiele data in of maak verbinding met een WLANnetwerk om door te gaan.</string>
+    <string name="hiai_mobile_network_download">Geen WLANverbinding. Er kunnen kosten voor dataverbruik in rekening worden gebracht als u de update downloadt met mobiele data. Doorgaan?</string>
+    <string name="hiai_selection_download_tip">Kan de plug-in niet downloaden. Schakel \"Automatisch bijwerken via WLAN\" in via Instellingen > HUAWEI Assistant > Meer > Verbetering van de ervaring.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Download onderbroken. U bent niet op een WLAN-netwerk. Downloaden van voorgeïnstalleerde inhoud hervatten (%1$s resterend)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Download voorgeïnstalleerd artwork (%1$s) om het te bekijken. U bent niet verbonden met WLAN. Als u nu downloadt, kunnen er datakosten ontstaan. Toch downloaden?</string>
+    <string name="preset_resource_download_msg_without_wlan">Om %1$s te gebruiken, moet u het kant-en-klare pakket downloaden, dat de %2$s bevat. U bent momenteel niet verbonden met een WLANnetwerk en dus worden kosten in rekening gebracht voor dataverkeer. Toch downloaden?</string>
+    <string name="rc_download_not_wifi_hint">Geen WLANverbinding. Downloaden met mobiele data?</string>
+</resources>

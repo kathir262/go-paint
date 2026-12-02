@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="@dimen/selection_popUpWindow_width" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/elementsMarginXL"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:gravity="center" android:id="@id/smart_selection_dialog_anim_view" android:layout_width="wrap_content" android:layout_height="@dimen/selection_popUpWindow_height" android:layout_marginTop="@dimen/elementsMarginXL" app:lottie_autoPlay="true" app:lottie_loop="true" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/title_size_default" android:textColor="@color/white" android:gravity="center" android:id="@id/smart_selection_dialog_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL" android:text="@string/select_type_intelligent" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorSecondary" android:gravity="center" android:id="@id/smart_selection_dialog_tip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/smart_selected_tip" android:layout_marginVertical="@dimen/elementsMarginS" />
+</LinearLayout>

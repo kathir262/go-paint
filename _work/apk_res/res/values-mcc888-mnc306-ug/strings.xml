@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">نۆۋەتتە WLAN يوق، كۆچمە ئېقىمدا سىزىقلىق ئورىگىنال يۈكلىسىڭىز، ئېقىم ھەققى كېلىشى مۇمكىن. داۋاملاشتۇرامسىز؟</string>
+    <string name="gopaint_stop_no_network">مۇلازىمەتنى ئېتىش ئۈچۈن تور كېرەك، كۆچمە ئېقىم ياكى WLAN ئۇلاڭ.</string>
+    <string name="hiai_mobile_network_download">نۆۋەتتە WLAN تورىدا ئەمەس، چۈشۈرۈشكە ئېقىم ھەققى كېلىشى مۇمكىن. داۋاملاشتۇرامسىز؟</string>
+    <string name="hiai_selection_download_tip">قىستۇرما چۈشمىدى. تەڭشەك > ئاڭلىق ياردەمچى > باشقىلار > ئىشلەتكۈچى تەسىراتىنى ياخشىلاش دېگەن ئورۇندىن WLAN دا ئۆزلۈكىدىن يېڭىلاشنى ئېچىڭ.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">ئالدىنقى چۈشۈرۈش ئۈزۈلۈپ قالغان (قالدۇق %1$s)، شۇ تەييار ھۆججەتنى چۈشۈرۈشنى داۋاملاشتۇرامسىز؟ نۆۋەتتە WLAN يوق، كۆچمە ئېقىم خورايدۇ.</string>
+    <string name="hicreate_works_resource_download_without_wlan">پايدىلانما ئەسەر كۆرۈش ئۈچۈن تەييار ئەسەر ھۆججىتى (%1$s) نى چۈشۈرۈش كېرەك. نۆۋەتتە WLAN تورىدا ئەمەس، چۈشۈرۈشكە ئېقىم ھەققى كېلىشى مۇمكىن.</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s ئىشلىتىش ئۈچۈن %2$s چۈشۈرۈپ قاچىلاش كېرەك. نۆۋەتتە WLAN يوق، چۈشۈرسىڭىز ئېقىم كېتىدۇ.</string>
+    <string name="rc_download_not_wifi_hint">نۆۋەتتە WLAN يوق. داۋاملىق چۈشۈرەمسىز؟</string>
+</resources>

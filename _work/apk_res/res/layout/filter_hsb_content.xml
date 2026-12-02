@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/filter_hsb_content" android:paddingBottom="@dimen/color_picker_main_image_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/hue" app:title="@string/filter_content_title_hue" style="@style/filter_seekbar_hsb" />
+    <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/saturation" android:layout_marginStart="@dimen/elementsMarginM" app:title="@string/filter_content_title_saturation" style="@style/filter_seekbar_hsb" />
+    <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/lightness" android:layout_marginStart="@dimen/elementsMarginM" app:title="@string/filter_content_title_lightness" style="@style/filter_seekbar_hsb" />
+</LinearLayout>

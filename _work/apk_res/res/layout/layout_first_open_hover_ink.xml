@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/elementsMarginXL"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/hover_dialog_anim_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginXL" app:lottie_autoPlay="true" app:lottie_loop="true" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/title_size_default" android:textColor="@color/white" android:gravity="center" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL" android:text="@string/brush_double_tap_ink" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorSecondary" android:gravity="center" android:id="@id/hover_ink_dialog_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/hover_ink_dialog_tip" android:layout_marginVertical="@dimen/elementsMarginS" />
+</LinearLayout>

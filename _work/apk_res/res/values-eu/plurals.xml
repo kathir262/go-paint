@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d emaitza</item>
+        <item quantity="one">%1$d emaitza</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d emaitza</item>
+        <item quantity="one">%1$d emaitza</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Ezin izan dira inportatu %2$d pintzel.</item>
+        <item quantity="one">%1$s. Ezin izan da inportatu %2$d pintzel.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d pintzel inportatu dira</item>
+        <item quantity="one">%1$d pintzel inportatu da</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Ezin dira inportatu %1$d pintzel.</item>
+        <item quantity="one">Ezin da inportatu %1$d pintzel.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Ezin dira esportatu %1$d pintzel.</item>
+        <item quantity="one">Ezin da esportatu %1$d pintzel.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d geruza</item>
+        <item quantity="one">%1$d geruza</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d baliabide ezabatu nahi dituzu?</item>
+        <item quantity="one">%1$d baliabide ezabatu nahi duzu?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d egun geratzen dira ezabatzeko</item>
+        <item quantity="one">%d egun geratzen da ezabatzeko</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d karpeta ezabatu nahi dituzu?</item>
+        <item quantity="one">%1$d karpeta ezabatu nahi duzu?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d artelan ezabatu nahi dituzu?</item>
+        <item quantity="one">%1$d artelan ezabatu nahi duzu?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d karpeta betiko ezabatu nahi dituzu?</item>
+        <item quantity="one">%1$d karpeta betiko ezabatu nahi duzu?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d artelan betiko ezabatu nahi dituzu?</item>
+        <item quantity="one">%1$d artelan betiko ezabatu nahi duzu?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Ezin dira inportatu %2$d irudi.</item>
+        <item quantity="one">%1$s Ezin da inportatu %2$d irudi.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d irudi inportatu dira.</item>
+        <item quantity="one">%1$d irudi inportatu da.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d elementu hautatu dira</item>
+        <item quantity="one">%1$d elementu hautatu da</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Gutxienez %d karaktere izan behar ditu azalpenak. Gehitu pantaila-argazkiak, ahal baldin bada.</item>
+        <item quantity="one">Gutxienez %d karaktere izan behar du azalpenak. Gehitu pantaila-argazkiak, ahal baldin bada.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Ezin da partekatu. %d fitxategi baino gehiago hautatu dira.</item>
+        <item quantity="one">Ezin da partekatu. %d fitxategi baino gehiago hautatu dira.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementu</item>
+        <item quantity="one">%d elementu</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementu</item>
+        <item quantity="one">%d elementu</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d jakinarazpen berri</item>
+        <item quantity="one">%d jakinarazpen berri</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d orria</item>
+        <item quantity="one">%1$d orria</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Koloreak: %1$s</item>
+        <item quantity="one">Koloreak: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s kolore</item>
+        <item quantity="one">%1$s kolore</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pintzel</item>
+        <item quantity="one">%1$s pintzel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementu</item>
+        <item quantity="one">%1$s elementu</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Guztira: %1$s</item>
+        <item quantity="one">Guztira: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Testurak: %1$s</item>
+        <item quantity="one">Testurak: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s deskarga</item>
+        <item quantity="one">%1$s deskarga</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Zerbitzariaren zain (g.g. %1$d min)…</item>
+        <item quantity="one">Zerbitzariaren zain (g.g. %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d hautatuta</item>
+        <item quantity="one">%d hautatuta</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Guztira: %1$d</item>
+        <item quantity="one">Guztira: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d orritatik</item>
+        <item quantity="one">%1$d orritatik</item>
+    </plurals>
+</resources>

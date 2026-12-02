@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">[PL_1078090]_%1$d results</item>
+        <item quantity="zero">[PL_1078103]_%1$d results</item>
+        <item quantity="one">[PL_1078087]_%1$d result</item>
+        <item quantity="two">[PL_1078083]_%1$d results</item>
+        <item quantity="few">[PL_1078080]_%1$d results</item>
+        <item quantity="many">[PL_1078071]_%1$d results</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">[PL_1078095]_%1$d results</item>
+        <item quantity="zero">[PL_1078105]_%1$d results</item>
+        <item quantity="one">[PL_1078076]_%1$d result</item>
+        <item quantity="two">[PL_1078104]_%1$d results</item>
+        <item quantity="few">[PL_1078068]_%1$d results</item>
+        <item quantity="many">[PL_1078070]_%1$d results</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">[PL_1098337]_%1$s. %2$d brushes failed to import.</item>
+        <item quantity="zero">[PL_1098336]_%1$s. %2$d brushes failed to import.</item>
+        <item quantity="one">[PL_1098330]_%1$s. %2$d brush failed to import.</item>
+        <item quantity="two">[PL_1098327]_%1$s. %2$d brushes failed to import.</item>
+        <item quantity="few">[PL_1098338]_%1$s. %2$d brushes failed to import.</item>
+        <item quantity="many">[PL_1098331]_%1$s. %2$d brushes failed to import.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">[PL_1098415]_%1$d brushes imported successfully</item>
+        <item quantity="zero">[PL_1098413]_%1$d brushes imported successfully</item>
+        <item quantity="one">[PL_1098414]_%1$d brush imported successfully</item>
+        <item quantity="two">[PL_1098411]_%1$d brushes imported successfully</item>
+        <item quantity="few">[PL_1098409]_%1$d brushes imported successfully</item>
+        <item quantity="many">[PL_1098408]_%1$d brushes imported successfully</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">[PL_1076700]_Unable to import %1$d brushes.</item>
+        <item quantity="zero">[PL_1076026]_Unable to import %1$d brushes.</item>
+        <item quantity="one">[PL_1076368]_Unable to import %1$d brush.</item>
+        <item quantity="two">[PL_1076798]_Unable to import %1$d brushes.</item>
+        <item quantity="few">[PL_1076666]_Unable to import %1$d brushes.</item>
+        <item quantity="many">[PL_1076062]_Unable to import %1$d brushes.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">[PL_1076647]_Unable to export %1$d brushes.</item>
+        <item quantity="zero">[PL_1076913]_Unable to export %1$d brushes.</item>
+        <item quantity="one">[PL_1076302]_Unable to export %1$d brush.</item>
+        <item quantity="two">[PL_1076746]_Unable to export %1$d brushes.</item>
+        <item quantity="few">[PL_1076919]_Unable to export %1$d brushes.</item>
+        <item quantity="many">[PL_1076720]_Unable to export %1$d brushes.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">[PL_1078097]_%1$d layers</item>
+        <item quantity="zero">[PL_1078089]_%1$d layers</item>
+        <item quantity="one">[PL_1078100]_%1$d layer</item>
+        <item quantity="two">[PL_1078072]_%1$d layers</item>
+        <item quantity="few">[PL_1078067]_%1$d layers</item>
+        <item quantity="many">[PL_1078082]_%1$d layers</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">[PL_1099468]_Delete %1$d resources?</item>
+        <item quantity="zero">[PL_1099465]_Delete %1$d resources?</item>
+        <item quantity="one">[PL_1099464]_Delete %1$d resource?</item>
+        <item quantity="two">[PL_1099462]_Delete %1$d resources?</item>
+        <item quantity="few">[PL_1099466]_Delete %1$d resources?</item>
+        <item quantity="many">[PL_1099467]_Delete %1$d resources?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">[PL_1076733]_%d days until deletion</item>
+        <item quantity="zero">[PL_1076497]_%d days until deletion</item>
+        <item quantity="one">[PL_1076755]_%d day until deletion</item>
+        <item quantity="two">[PL_1076332]_%d days until deletion</item>
+        <item quantity="few">[PL_1076412]_%d days until deletion</item>
+        <item quantity="many">[PL_1076460]_%d days until deletion</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">[PL_1078101]_Delete %1$d folders?</item>
+        <item quantity="zero">[PL_1078088]_Delete %1$d folders?</item>
+        <item quantity="one">[PL_1078096]_Delete %1$d folder?</item>
+        <item quantity="two">[PL_1078079]_Delete %1$d folders?</item>
+        <item quantity="few">[PL_1078064]_Delete %1$d folders?</item>
+        <item quantity="many">[PL_1078084]_Delete %1$d folders?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">[PL_1078085]_Delete %1$d artworks?</item>
+        <item quantity="zero">[PL_1078108]_Delete %1$d artworks?</item>
+        <item quantity="one">[PL_1078073]_Delete %1$d artwork?</item>
+        <item quantity="two">[PL_1078092]_Delete %1$d artworks?</item>
+        <item quantity="few">[PL_1078111]_Delete %1$d artworks?</item>
+        <item quantity="many">[PL_1078093]_Delete %1$d artworks?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">[PL_1078094]_Permanently delete %1$d folders?</item>
+        <item quantity="zero">[PL_1078102]_Permanently delete %1$d folders?</item>
+        <item quantity="one">[PL_1078065]_Permanently delete %1$d folder?</item>
+        <item quantity="two">[PL_1078086]_Permanently delete %1$d folders?</item>
+        <item quantity="few">[PL_1078078]_Permanently delete %1$d folders?</item>
+        <item quantity="many">[PL_1078091]_Permanently delete %1$d folders?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">[PL_1080210]_Permanently delete %1$d artworks?</item>
+        <item quantity="zero">[PL_1080208]_Permanently delete %1$d artworks?</item>
+        <item quantity="one">[PL_1080213]_Permanently delete %1$d artwork?</item>
+        <item quantity="two">[PL_1080211]_Permanently delete %1$d artworks?</item>
+        <item quantity="few">[PL_1080212]_Permanently delete %1$d artworks?</item>
+        <item quantity="many">[PL_1080209]_Permanently delete %1$d artworks?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">[PL_1100137]_%1$s Unable to import %2$d images.</item>
+        <item quantity="zero">[PL_1100123]_%1$s Unable to import %2$d images.</item>
+        <item quantity="one">[PL_1100141]_%1$s Unable to import %2$d image.</item>
+        <item quantity="two">[PL_1100130]_%1$s Unable to import %2$d images.</item>
+        <item quantity="few">[PL_1100122]_%1$s Unable to import %2$d images.</item>
+        <item quantity="many">[PL_1100140]_%1$s Unable to import %2$d images.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">[PL_1100136]_Imported %1$d images.</item>
+        <item quantity="zero">[PL_1100114]_Imported %1$d images.</item>
+        <item quantity="one">[PL_1100139]_Imported %1$d image.</item>
+        <item quantity="two">[PL_1100120]_Imported %1$d images.</item>
+        <item quantity="few">[PL_1100144]_Imported %1$d images.</item>
+        <item quantity="many">[PL_1100115]_Imported %1$d images.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">[CS_497788]_%1$d items selected</item>
+        <item quantity="zero">[CS_497786]_%1$d items selected</item>
+        <item quantity="one">[CS_497820]_%1$d item selected</item>
+        <item quantity="two">[CS_497771]_%1$d items selected</item>
+        <item quantity="few">[CS_497790]_%1$d items selected</item>
+        <item quantity="many">[CS_497818]_%1$d items selected</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">[CS_576248]_Description must be at least %d characters long. Add screenshots if possible.</item>
+        <item quantity="zero">[CS_576247]_Description must be at least %d characters long. Add screenshots if possible.</item>
+        <item quantity="one">[CS_576251]_Description must be at least %d character long. Add screenshots if possible.</item>
+        <item quantity="two">[CS_576249]_Description must be at least %d characters long. Add screenshots if possible.</item>
+        <item quantity="few">[CS_576246]_Description must be at least %d characters long. Add screenshots if possible.</item>
+        <item quantity="many">[CS_576250]_Description must be at least %d characters long. Add screenshots if possible.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">[PL_1078081]_Unable to share. More than %d files selected.</item>
+        <item quantity="zero">[PL_1078109]_Unable to share. More than %d files selected.</item>
+        <item quantity="one">[PL_1078107]_Unable to share. More than %d file selected.</item>
+        <item quantity="two">[PL_1078077]_Unable to share. More than %d files selected.</item>
+        <item quantity="few">[PL_1078066]_Unable to share. More than %d files selected.</item>
+        <item quantity="many">[PL_1078075]_Unable to share. More than %d files selected.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">[PL_1076212]_%d items</item>
+        <item quantity="zero">[PL_1076186]_%d items</item>
+        <item quantity="one">[PL_1076495]_%d item</item>
+        <item quantity="two">[PL_1076004]_%d items</item>
+        <item quantity="few">[PL_1076152]_%d items</item>
+        <item quantity="many">[PL_1076133]_%d items</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">[PL_1076092]_%d items</item>
+        <item quantity="zero">[PL_1076751]_%d items</item>
+        <item quantity="one">[PL_1076826]_%d item</item>
+        <item quantity="two">[PL_1076394]_%d items</item>
+        <item quantity="few">[PL_1076246]_%d items</item>
+        <item quantity="many">[PL_1076710]_%d items</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">[PL_758283]_Page %1$d</item>
+        <item quantity="zero">[PL_758275]_Page %1$d</item>
+        <item quantity="one">[PL_758277]_Page %1$d</item>
+        <item quantity="two">[PL_758285]_Page %1$d</item>
+        <item quantity="few">[PL_758284]_Page %1$d</item>
+        <item quantity="many">[PL_758280]_Page %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">[PL_1109430]_Colors: %1$s</item>
+        <item quantity="zero">[PL_1109437]_Colors: %1$s</item>
+        <item quantity="one">[PL_1109414]_Colors: %1$s</item>
+        <item quantity="two">[PL_1109436]_Colors: %1$s</item>
+        <item quantity="few">[PL_1109408]_Colors: %1$s</item>
+        <item quantity="many">[PL_1109413]_Colors: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">[PL_1109432]_%1$s colors</item>
+        <item quantity="zero">[PL_1109433]_%1$s colors</item>
+        <item quantity="one">[PL_1109407]_%1$s color</item>
+        <item quantity="two">[PL_1109434]_%1$s colors</item>
+        <item quantity="few">[PL_1109412]_%1$s colors</item>
+        <item quantity="many">[PL_1109431]_%1$s colors</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">[PL_1101903]_%1$s brushes</item>
+        <item quantity="zero">[PL_1101898]_%1$s brushes</item>
+        <item quantity="one">[PL_1101901]_%1$s brush</item>
+        <item quantity="two">[PL_1101902]_%1$s brushes</item>
+        <item quantity="few">[PL_1101899]_%1$s brushes</item>
+        <item quantity="many">[PL_1101900]_%1$s brushes</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">[PL_1109420]_%1$s items</item>
+        <item quantity="zero">[PL_1109423]_%1$s items</item>
+        <item quantity="one">[PL_1109429]_%1$s item</item>
+        <item quantity="two">[PL_1109416]_%1$s items</item>
+        <item quantity="few">[PL_1109417]_%1$s items</item>
+        <item quantity="many">[PL_1109421]_%1$s items</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">[PL_1109411]_Total: %1$s</item>
+        <item quantity="zero">[PL_1109418]_Total: %1$s</item>
+        <item quantity="one">[PL_1109424]_Total: %1$s</item>
+        <item quantity="two">[PL_1109419]_Total: %1$s</item>
+        <item quantity="few">[PL_1109426]_Total: %1$s</item>
+        <item quantity="many">[PL_1109427]_Total: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">[PL_1109406]_Textures: %1$s</item>
+        <item quantity="zero">[PL_1109428]_Textures: %1$s</item>
+        <item quantity="one">[PL_1109409]_Textures: %1$s</item>
+        <item quantity="two">[PL_1109425]_Textures: %1$s</item>
+        <item quantity="few">[PL_1109415]_Textures: %1$s</item>
+        <item quantity="many">[PL_1109435]_Textures: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">[PL_1100025]_%1$s downloads</item>
+        <item quantity="zero">[PL_1100031]_%1$s downloads</item>
+        <item quantity="one">[PL_1100019]_%1$s download</item>
+        <item quantity="two">[PL_1100028]_%1$s downloads</item>
+        <item quantity="few">[PL_1100032]_%1$s downloads</item>
+        <item quantity="many">[PL_1100034]_%1$s downloads</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">[PL_1098542]_Waiting for server (Est. %1$d min)…</item>
+        <item quantity="zero">[PL_1098539]_Waiting for server (Est. %1$d min)…</item>
+        <item quantity="one">[PL_1098544]_Waiting for server (Est. %1$d min)…</item>
+        <item quantity="two">[PL_1098541]_Waiting for server (Est. %1$d min)…</item>
+        <item quantity="few">[PL_1098543]_Waiting for server (Est. %1$d min)…</item>
+        <item quantity="many">[PL_1098538]_Waiting for server (Est. %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">[PL_1076747]_%d selected</item>
+        <item quantity="zero">[PL_1076136]_%d selected</item>
+        <item quantity="one">[PL_1076514]_%d selected</item>
+        <item quantity="two">[PL_1076104]_%d selected</item>
+        <item quantity="few">[PL_1076287]_%d selected</item>
+        <item quantity="many">[PL_1076223]_%d selected</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">[PL_1078110]_Total: %1$d</item>
+        <item quantity="zero">[PL_1078099]_Total: %1$d</item>
+        <item quantity="one">[PL_1078098]_Total: %1$d</item>
+        <item quantity="two">[PL_1078074]_Total: %1$d</item>
+        <item quantity="few">[PL_1078106]_Total: %1$d</item>
+        <item quantity="many">[PL_1078069]_Total: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">[PL_758281]_of %1$d</item>
+        <item quantity="zero">[PL_758279]_of %1$d</item>
+        <item quantity="one">[PL_758286]_of %1$d</item>
+        <item quantity="two">[PL_758282]_of %1$d</item>
+        <item quantity="few">[PL_758278]_of %1$d</item>
+        <item quantity="many">[PL_758276]_of %1$d</item>
+    </plurals>
+</resources>

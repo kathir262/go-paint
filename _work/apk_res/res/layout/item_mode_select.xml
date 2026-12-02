@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout" android:tag="layout/item_mode_select_0" android:background="@drawable/mode_icon_select_selector_center" android:paddingTop="@dimen/dimen_4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dimen_0.5dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwprogressbar.widget.HwProgressBar android:id="@id/mode_progress_bar" android:tag="binding_1" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:layout_marginTop="@dimen/dimen_4dp" />
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/mode_icon" android:tag="binding_2" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:layout_marginTop="@dimen/dimen_4dp" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorSecondary" android:gravity="center" android:id="@id/mode_description" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="@dimen/text_height_large" android:layout_marginTop="@dimen/dimen_4dp" app:hwAutoSizeMinTextSize="@dimen/textSizeBody4" app:hwAutoSizeStepGranularity="1.0sp" />
+</LinearLayout>

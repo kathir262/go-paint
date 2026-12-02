@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="false">
+        <shape android:shape="oval">
+            <solid android:color="@color/filter_curve_red" />
+            <size android:height="@dimen/dimen_24dp" android:width="@dimen/dimen_24dp" />
+        </shape>
+    </item>
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <stroke android:width="@dimen/dimen_1dp" android:color="@color/filter_curve_checked" />
+                    <solid android:color="@color/transparent" />
+                    <size android:height="@dimen/dimen_24dp" android:width="@dimen/dimen_24dp" />
+                </shape>
+            </item>
+            <item android:top="@dimen/dimen_3dp" android:bottom="@dimen/dimen_3dp" android:start="@dimen/dimen_3dp" android:end="@dimen/dimen_3dp">
+                <shape android:shape="oval">
+                    <solid android:color="@color/filter_curve_red" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

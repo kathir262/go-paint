@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_44dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/group_bg_item" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_36dp" android:paddingStart="@dimen/dimen_8dp" android:paddingEnd="@dimen/dimen_8dp">
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/group_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_id_customization_group" />
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/brush_group_name_uncheck" android:ellipsize="end" android:id="@id/group_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="3" android:maxLength="128" android:layout_marginStart="@dimen/dimen_8dp" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" />
+    </LinearLayout>
+</LinearLayout>

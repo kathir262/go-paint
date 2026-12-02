@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Není připojení k WLAN. Pokud používáte mobilní data, mohou být účtovány poplatky za přenesení dat. Chcete pokračovat s využitím mobilních dat?</string>
+    <string name="gopaint_stop_no_network">K vypnutí služby je vyžadováno připojení k síti Internet. Chcete-li pokračovat, zapněte mobilní data nebo se připojte k síti WLAN.</string>
+    <string name="hiai_mobile_network_download">Připojení WLAN není k dispozici. Při stahování aktualizace prostřednictvím mobilní sítě mohou být přenesená data zpoplatněna. Pokračovat?</string>
+    <string name="hiai_selection_download_tip">Nepodařilo se stáhnout modul plug-in. Zapněte „Automaticky aktualizovat přes WLAN“ v Nastavení > HUAWEI Assistant > Více > Vylepšení zážitku.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Stahování bylo přerušeno. Nejste v síti WLAN. Pokračovat ve stahování přednastaveného obsahu pomocí mobilních dat (%1$s zbývá)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Chcete-li grafiku zobrazit, stáhněte si přednastavenou grafiku (%1$s). Nejste připojeni k WLAN. Pokud budete nyní stahovat, mohou vám být účtovány poplatky za data. Přesto stáhnout?</string>
+    <string name="preset_resource_download_msg_without_wlan">Chcete-li používat %1$s, musíte si stáhnout balíček předvoleb, který obsahuje %2$s. V současné době nejste připojeni k síti WLAN, takže vám budou účtovány poplatky za přenos dat. Přesto stáhnout?</string>
+    <string name="rc_download_not_wifi_hint">Žádné připojení k síti WLAN. Stáhnout prostřednictvím mobilních dat?</string>
+</resources>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d resultater</item>
+        <item quantity="one">%1$d resultat</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d resultater</item>
+        <item quantity="one">%1$d resultat</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d pensler kunne ikke importeres.</item>
+        <item quantity="one">%1$s. %2$d pensel kunne ikke importeres.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d pensler blev importeret</item>
+        <item quantity="one">%1$d pensel blev importeret</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Kan ikke importere %1$d pensler.</item>
+        <item quantity="one">Kan ikke importere %1$d pensel.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Kan ikke eksportere %1$d pensler.</item>
+        <item quantity="one">Kan ikke eksportere %1$d pensel.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d lag</item>
+        <item quantity="one">%1$d lag</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Slet %1$d ressourcer?</item>
+        <item quantity="one">Slet %1$d ressource?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dage til sletning</item>
+        <item quantity="one">%d dag til sletning</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Slet %1$d mapper?</item>
+        <item quantity="one">Slet %1$d mappe?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Slet %1$d kunstværker?</item>
+        <item quantity="one">Slet %1$d kunstværk?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Slet %1$d mapper permanent?</item>
+        <item quantity="one">Slet %1$d mappe permanent?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Slet %1$d kunstværker permanent?</item>
+        <item quantity="one">Slet %1$d kunstværk permanent?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Kan ikke importere %2$d billeder.</item>
+        <item quantity="one">%1$s Kan ikke importere %2$d billede.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Importerede %1$d billeder.</item>
+        <item quantity="one">Importerede %1$d billede.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d elementer valgt</item>
+        <item quantity="one">%1$d element valgt</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Beskrivelsen skal være på mindst %d tegn. Tilføj skærmbilleder, hvis det er muligt.</item>
+        <item quantity="one">Beskrivelsen skal være på mindst %d tegn. Tilføj skærmbilleder, hvis det er muligt.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Kan ikke dele. Mere end %d filer valgt.</item>
+        <item quantity="one">Kan ikke dele. Mere end %d fil valgt.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementer</item>
+        <item quantity="one">%d element</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementer</item>
+        <item quantity="one">%d element</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nye notifikationer</item>
+        <item quantity="one">%d ny notifikation</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Side%1$d</item>
+        <item quantity="one">Side%1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Farver: %1$s</item>
+        <item quantity="one">Farver: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s farver</item>
+        <item quantity="one">%1$s farve</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pensler</item>
+        <item quantity="one">%1$s pensel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementer</item>
+        <item quantity="one">%1$s element</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">I alt: %1$s</item>
+        <item quantity="one">I alt: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Teksturer: %1$s</item>
+        <item quantity="one">Teksturer: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s downloads</item>
+        <item quantity="one">%1$s download</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Venter på serveren (omtrent %1$d min)…</item>
+        <item quantity="one">Venter på serveren (omtrent %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d valgt</item>
+        <item quantity="one">%d valgt</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">I alt: %1$d</item>
+        <item quantity="one">I alt: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">af%1$d</item>
+        <item quantity="one">af%1$d</item>
+    </plurals>
+</resources>

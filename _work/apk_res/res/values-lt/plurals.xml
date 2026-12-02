@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d rezultatų</item>
+        <item quantity="one">%1$d rezultatas</item>
+        <item quantity="few">%1$d rezultatai</item>
+        <item quantity="many">%1$d rezultato</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d rezultatų</item>
+        <item quantity="one">%1$d rezultatas</item>
+        <item quantity="few">%1$d rezultatai</item>
+        <item quantity="many">%1$d rezultato</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d teptukų nepavyko importuoti.</item>
+        <item quantity="one">%1$s. %2$d teptuko nepavyko importuoti.</item>
+        <item quantity="few">%1$s. %2$d teptukų nepavyko importuoti.</item>
+        <item quantity="many">%1$s. %2$d teptuko nepavyko importuoti.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d teptukų sėkmingai importuota</item>
+        <item quantity="one">%1$d teptukas sėkmingai importuotas</item>
+        <item quantity="few">%1$d teptukai sėkmingai importuoti</item>
+        <item quantity="many">%1$d teptuko sėkmingai importuota</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Nepavyksta importuoti %1$d teptukų.</item>
+        <item quantity="one">Nepavyksta importuoti %1$d teptuko.</item>
+        <item quantity="few">Nepavyksta importuoti %1$d teptukų.</item>
+        <item quantity="many">Nepavyksta importuoti %1$d teptuko.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Nepavyksta eksportuoti %1$d teptukų.</item>
+        <item quantity="one">Nepavyksta eksportuoti %1$d teptuko.</item>
+        <item quantity="few">Nepavyksta eksportuoti %1$d teptukų.</item>
+        <item quantity="many">Nepavyksta eksportuoti %1$d teptuko.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d sluoksnių</item>
+        <item quantity="one">%1$d sluoksnis</item>
+        <item quantity="few">%1$d sluoksniai</item>
+        <item quantity="many">%1$d sluoksnio</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Ar panaikinti %1$d išteklių?</item>
+        <item quantity="one">Ar panaikinti %1$d išteklių?</item>
+        <item quantity="few">Ar panaikinti %1$d išteklius?</item>
+        <item quantity="many">Ar panaikinti %1$d ištekliaus?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dienų iki panaikinimo</item>
+        <item quantity="one">%d diena iki panaikinimo</item>
+        <item quantity="few">%d dienos iki panaikinimo</item>
+        <item quantity="many">%d dienos iki panaikinimo</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Ar panaikinti %1$d aplankų?</item>
+        <item quantity="one">Ar panaikinti %1$d aplanką?</item>
+        <item quantity="few">Ar panaikinti %1$d aplankus?</item>
+        <item quantity="many">Ar panaikinti %1$d aplanko?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Ar panaikinti %1$d kūrinių?</item>
+        <item quantity="one">Ar panaikinti %1$d kūrinį?</item>
+        <item quantity="few">Ar panaikinti %1$d kūrinius?</item>
+        <item quantity="many">Ar panaikinti %1$d kūrinio?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Ar visam laikui panaikinti %1$d aplankų?</item>
+        <item quantity="one">Ar visam laikui panaikinti %1$d aplanką?</item>
+        <item quantity="few">Ar visam laikui panaikinti %1$d aplankus?</item>
+        <item quantity="many">Ar visam laikui panaikinti %1$d aplanko?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Ar visam laikui panaikinti %1$d kūrinių?</item>
+        <item quantity="one">Ar visam laikui panaikinti %1$d kūrinį?</item>
+        <item quantity="few">Ar visam laikui panaikinti %1$d kūrinius?</item>
+        <item quantity="many">Ar visam laikui panaikinti %1$d kūrinio?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Nepavyksta importuoti %2$d vaizdų.</item>
+        <item quantity="one">%1$s Nepavyksta importuoti %2$d vaizdo.</item>
+        <item quantity="few">%1$s Nepavyksta importuoti %2$d vaizdų.</item>
+        <item quantity="many">%1$s Nepavyksta importuoti %2$d vaizdų.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Importuota %1$d vaizdų.</item>
+        <item quantity="one">Importuotas %1$d vaizdas.</item>
+        <item quantity="few">Importuoti %1$d vaizdai.</item>
+        <item quantity="many">Importuota %1$d vaizdų.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Pasirinkta %1$d elemento</item>
+        <item quantity="one">Pasirinktas %1$d elementas</item>
+        <item quantity="few">Pasirinkti %1$d elementai</item>
+        <item quantity="many">Pasirinkta %1$d elementų</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Aprašymas turi būti bent %d ženklo ilgio. Jei įmanoma, įtraukite ekrano kopijų.</item>
+        <item quantity="one">Aprašymas turi būti bent %d ženklo ilgio. Jei įmanoma, įtraukite ekrano kopijų.</item>
+        <item quantity="few">Aprašymas turi būti bent %d ženklų ilgio. Jei įmanoma, įtraukite ekrano kopijų.</item>
+        <item quantity="many">Aprašymas turi būti bent %d ženklų ilgio. Jei įmanoma, įtraukite ekrano kopijų.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Bendrinti negalima. Pasirinkta daugiau nei %d failų.</item>
+        <item quantity="one">Bendrinti negalima. Pasirinktas daugiau nei %d failas.</item>
+        <item quantity="few">Bendrinti negalima. Pasirinkti daugiau nei %d failai.</item>
+        <item quantity="many">Bendrinti negalima. Pasirinkta daugiau nei %d failo.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementų</item>
+        <item quantity="one">%d elementas</item>
+        <item quantity="few">%d elementai</item>
+        <item quantity="many">%d elemento</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementų</item>
+        <item quantity="one">%d elementas</item>
+        <item quantity="few">%d elementai</item>
+        <item quantity="many">%d elemento</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d naujų pranešimų</item>
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d iš</item>
+        <item quantity="one">%1$d iš</item>
+        <item quantity="few">%1$d iš</item>
+        <item quantity="many">%1$d iš</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Spalvų: %1$s</item>
+        <item quantity="one">Spalvų: %1$s</item>
+        <item quantity="few">Spalvų: %1$s</item>
+        <item quantity="many">Spalvų: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s spalvų</item>
+        <item quantity="one">%1$s spalva</item>
+        <item quantity="few">%1$s spalvos</item>
+        <item quantity="many">%1$s spalvos</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s teptukų</item>
+        <item quantity="one">%1$s teptukas</item>
+        <item quantity="few">%1$s teptukai</item>
+        <item quantity="many">%1$s teptuko</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementų</item>
+        <item quantity="one">%1$s elementas</item>
+        <item quantity="few">%1$s elementai</item>
+        <item quantity="many">%1$s elemento</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Iš viso: %1$s</item>
+        <item quantity="one">Iš viso: %1$s</item>
+        <item quantity="few">Iš viso: %1$s</item>
+        <item quantity="many">Iš viso: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Tekstūrų: %1$s</item>
+        <item quantity="one">Tekstūrų: %1$s</item>
+        <item quantity="few">Tekstūrų: %1$s</item>
+        <item quantity="many">Tekstūrų: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s atsisiuntimų</item>
+        <item quantity="one">%1$s atsisiuntimas</item>
+        <item quantity="few">%1$s atsisiuntimai</item>
+        <item quantity="many">%1$s atsisiuntimų</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Laukiama serverio (maždaug %1$d min.)…</item>
+        <item quantity="one">Laukiama serverio (maždaug %1$d min.)…</item>
+        <item quantity="few">Laukiama serverio (maždaug %1$d min.)…</item>
+        <item quantity="many">Laukiama serverio (maždaug %1$d min.)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Pasirinkta %d</item>
+        <item quantity="one">Pasirinktas %d</item>
+        <item quantity="few">Pasirinkti %d</item>
+        <item quantity="many">Pasirinkta %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Iš viso: %1$d</item>
+        <item quantity="one">Iš viso: %1$d</item>
+        <item quantity="few">Iš viso: %1$d</item>
+        <item quantity="many">Iš viso: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d psl.</item>
+        <item quantity="one">%1$d psl.</item>
+        <item quantity="few">%1$d psl.</item>
+        <item quantity="many">%1$d psl.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <huawei.android.widget.ImageView android:id="@id/detection_img_arrow_left" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/layer_detection_arrow_left" />
+    <RelativeLayout android:id="@id/layer_detection_layout" android:background="@color/colorDialogBg" android:layout_width="@dimen/layer_detection_popup_width" android:layout_height="wrap_content">
+        <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:scrollbarStyle="insideInset" android:id="@id/layer_detection_recyclerview" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.huawei.uikit.hwscrollbarview.widget.HwScrollbarView android:layout_gravity="end" android:id="@id/layer_detection_scroll_bar" android:paddingTop="@dimen/layer_detection_scrollbar_margin_top" android:paddingBottom="@dimen/layer_detection_scrollbar_margin_top" android:layout_width="@dimen/layer_detection_scrollbar_width" android:layout_height="fill_parent" android:layout_alignBottom="@id/layer_detection_recyclerview" android:layout_alignParentEnd="true" style="@style/Widget.Emui.HwScrollbarView.Dark" />
+    </RelativeLayout>
+    <huawei.android.widget.ImageView android:id="@id/detection_img_arrow_right" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/layer_detection_arrow_right" />
+</LinearLayout>

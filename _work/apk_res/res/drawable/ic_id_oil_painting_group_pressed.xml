@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="22.0dip" android:width="24.0dip" android:autoMirrored="true" android:viewportWidth="24.0" android:viewportHeight="22.0" xmlns:aapt="http://schemas.android.com/aapt"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h24v21.331h-24z" />
+        <path android:fillColor="#ffffffff" android:pathData="M2.604,13.594L-10.667,14.574L-10.667,6.712L2.705,7.7C5.679,7.892 8.634,7.114 11.127,5.482L11.148,5.468L11.148,5.468L11.148,15.731C8.638,14.149 5.692,13.399 2.731,13.586L2.604,13.594L2.604,13.594Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M2.604,13.594L-10.667,14.574L-10.667,6.712L2.705,7.7C5.679,7.892 8.634,7.114 11.127,5.482L11.148,5.468L11.148,5.468L11.148,15.731C8.638,14.149 5.692,13.399 2.731,13.586L2.604,13.594L2.604,13.594Z" />
+            <path android:fillColor="#ff5f5f5f" android:pathData="M10.14,5.46h1v10.402h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        </group>
+        <group>
+            <clip-path android:pathData="M2.604,13.594L-10.667,14.574L-10.667,6.712L2.705,7.7C5.679,7.892 8.634,7.114 11.127,5.482L11.148,5.468L11.148,5.468L11.148,15.731C8.638,14.149 5.692,13.399 2.731,13.586L2.604,13.594L2.604,13.594Z" />
+            <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__0" android:pathData="M2.604,13.594L-10.667,14.574L-10.667,6.712L2.706,7.7C5.679,7.892 8.634,7.114 11.127,5.482L11.149,5.468L11.149,5.468L11.149,15.731C8.638,14.149 5.693,13.398 2.731,13.586L2.604,13.594L2.604,13.594Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.2" android:fillAlpha="0.2" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="#ffffffff" android:pathData="M11.149,15.722L11.149,5.46L11.74,5.46C11.881,5.379 11.986,5.338 12.057,5.338C12.127,5.338 12.219,5.379 12.332,5.46L12.332,15.722C12.2,15.815 12.102,15.861 12.036,15.861C11.97,15.861 11.872,15.815 11.74,15.722L11.149,15.722ZM17.133,15.861C16.971,15.861 16.727,15.815 16.402,15.722C16.271,15.815 16.172,15.861 16.107,15.861C16.041,15.861 15.942,15.815 15.811,15.722C15.038,15.815 14.458,15.861 14.071,15.861C13.685,15.861 13.105,15.815 12.332,15.722L12.332,5.46C13.159,5.379 13.78,5.338 14.194,5.338C14.607,5.338 15.146,5.379 15.811,5.46C15.952,5.379 16.057,5.338 16.127,5.338C16.198,5.338 16.289,5.379 16.402,5.46C16.75,5.379 17.011,5.338 17.184,5.338C17.358,5.338 17.585,5.379 17.864,5.46C17.98,5.379 18.066,5.338 18.124,5.338C18.182,5.338 18.258,5.379 18.351,5.46C18.467,5.379 18.554,5.338 18.611,5.338C18.669,5.338 18.745,5.379 18.838,5.46L18.838,15.722C18.73,15.815 18.648,15.861 18.594,15.861C18.54,15.861 18.459,15.815 18.351,15.722C18.243,15.815 18.161,15.861 18.107,15.861C18.053,15.861 17.972,15.815 17.864,15.722C17.539,15.815 17.295,15.861 17.133,15.861Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__1" android:pathData="M11.149,5.46h1v10.263h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <path android:fillColor="#ffd8d8d8" android:pathData="M11.74,5.46C11.881,5.379 11.986,5.338 12.057,5.338C12.127,5.338 12.219,5.379 12.331,5.46L12.331,15.722C12.2,15.815 12.101,15.861 12.036,15.861C11.97,15.861 11.871,15.815 11.74,15.722L11.74,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M11.74,5.46C11.881,5.379 11.986,5.338 12.057,5.338C12.127,5.338 12.219,5.379 12.331,5.46L12.331,15.722C12.2,15.815 12.101,15.861 12.036,15.861C11.97,15.861 11.871,15.815 11.74,15.722L11.74,5.46Z" />
+            <path android:fillColor="#ff000000" android:pathData="M11.74,5.286h1v10.819h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__2" android:pathData="M11.74,5.46C11.881,5.379 11.986,5.338 12.057,5.338C12.127,5.338 12.219,5.379 12.331,5.46L12.331,15.722C12.2,15.815 12.101,15.861 12.036,15.861C11.97,15.861 11.871,15.815 11.74,15.722L11.74,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.89909613" android:fillAlpha="0.89909613" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M11.74,5.46C11.881,5.379 11.986,5.338 12.057,5.338C12.127,5.338 12.219,5.379 12.331,5.46L12.331,15.722C12.2,15.815 12.101,15.861 12.036,15.861C11.97,15.861 11.871,15.815 11.74,15.722L11.74,5.46Z" />
+            <path android:fillColor="#ff000000" android:pathData="M11.74,5.286h1v10.819h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__3" android:pathData="M15.811,5.46C15.952,5.379 16.057,5.338 16.128,5.338C16.198,5.338 16.29,5.379 16.402,5.46L16.402,15.722C16.271,15.815 16.172,15.861 16.107,15.861C16.041,15.861 15.942,15.815 15.811,15.722L15.811,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M15.811,5.46C15.952,5.379 16.057,5.338 16.128,5.338C16.198,5.338 16.29,5.379 16.402,5.46L16.402,15.722C16.271,15.815 16.172,15.861 16.107,15.861C16.041,15.861 15.942,15.815 15.811,15.722L15.811,5.46Z" />
+            <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__4" android:pathData="M15.811,5.094h1v11.759h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__5" android:pathData="M17.829,5.46C17.97,5.379 18.075,5.338 18.146,5.338C18.216,5.338 18.308,5.379 18.42,5.46L18.42,15.722C18.289,15.815 18.19,15.861 18.125,15.861C18.059,15.861 17.96,15.815 17.829,15.722L17.829,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M17.829,5.46C17.97,5.379 18.075,5.338 18.146,5.338C18.216,5.338 18.308,5.379 18.42,5.46L18.42,15.722C18.289,15.815 18.19,15.861 18.125,15.861C18.059,15.861 17.96,15.815 17.829,15.722L17.829,5.46Z" />
+            <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__6" android:pathData="M17.829,5.094h1v11.759h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__7" android:pathData="M18.316,5.46C18.457,5.379 18.562,5.338 18.633,5.338C18.703,5.338 18.795,5.379 18.907,5.46L18.907,15.722C18.776,15.815 18.677,15.861 18.612,15.861C18.546,15.861 18.447,15.815 18.316,15.722L18.316,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M18.316,5.46C18.457,5.379 18.562,5.338 18.633,5.338C18.703,5.338 18.795,5.379 18.907,5.46L18.907,15.722C18.776,15.815 18.677,15.861 18.612,15.861C18.546,15.861 18.447,15.815 18.316,15.722L18.316,5.46Z" />
+            <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__8" android:pathData="M18.316,5.094h1v11.759h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__9" android:pathData="M12.332,5.46C13.159,5.379 13.78,5.338 14.194,5.338C14.607,5.338 15.146,5.379 15.811,5.46L15.811,15.722C15.038,15.815 14.458,15.861 14.071,15.861C13.685,15.861 13.105,15.815 12.332,15.722L12.332,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__10" android:pathData="M16.402,5.46C16.75,5.379 17.011,5.338 17.184,5.338C17.358,5.338 17.585,5.379 17.864,5.46L17.864,15.722C17.539,15.815 17.295,15.861 17.133,15.861C16.971,15.861 16.727,15.815 16.402,15.722L16.402,5.46Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__11" android:pathData="M16.402,5.338h1v10.611h-1z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.55402887" android:fillAlpha="0.55402887" android:fillType="evenOdd" />
+        <path android:fillColor="#ffc7c7c7" android:pathData="M18.838,5.564l4.627,-0.281l0,10.65l-4.627,-0.281z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <path android:fillColor="@drawable/$ic_id_oil_painting_group_pressed__12" android:pathData="M18.838,5.564l4.627,-0.281l0,10.65l-4.627,-0.281z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.49411792" android:fillAlpha="0.49411792" android:fillType="evenOdd" />
+    </group>
+</vector>

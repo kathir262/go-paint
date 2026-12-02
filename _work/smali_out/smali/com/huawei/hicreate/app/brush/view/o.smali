@@ -1,0 +1,40 @@
+.class public final synthetic Lcom/huawei/hicreate/app/brush/view/o;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# instance fields
+.field public final synthetic a:Lcom/huawei/hicreate/app/brush/view/BrushDetailsGeneralFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/huawei/hicreate/app/brush/view/BrushDetailsGeneralFragment;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/huawei/hicreate/app/brush/view/o;->a:Lcom/huawei/hicreate/app/brush/view/BrushDetailsGeneralFragment;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
+
+    iget-object p0, p0, Lcom/huawei/hicreate/app/brush/view/o;->a:Lcom/huawei/hicreate/app/brush/view/BrushDetailsGeneralFragment;
+
+    check-cast p1, Lcom/huawei/hicreate/nativelib/brushengine/attributes/BrushAttributeEntity;
+
+    check-cast p2, Lcom/huawei/hicreate/nativelib/brushengine/attributes/BrushAttributeEntity;
+
+    invoke-static {p0, p1, p2}, Lcom/huawei/hicreate/app/brush/view/BrushDetailsGeneralFragment;->F(Lcom/huawei/hicreate/app/brush/view/BrushDetailsGeneralFragment;Lcom/huawei/hicreate/nativelib/brushengine/attributes/BrushAttributeEntity;Lcom/huawei/hicreate/nativelib/brushengine/attributes/BrushAttributeEntity;)I
+
+    move-result p0
+
+    return p0
+.end method

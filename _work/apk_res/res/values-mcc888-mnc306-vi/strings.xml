@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Không có kết nối WLAN. Có thể áp dụng phí sử dụng dữ liệu nếu bạn sử dụng dữ liệu di động. Tiếp tục bằng dữ liệu di động?</string>
+    <string name="gopaint_stop_no_network">Cần có kết nối Internet để tắt dịch vụ. Bật dữ liệu di động hoặc kết nối với mạng WLAN để tiếp tục.</string>
+    <string name="hiai_mobile_network_download">Không có kết nối WLAN. Nếu tải về bản cập nhật này bằng dữ liệu di động, bạn có thể mất phí sử dụng dữ liệu. Tiếp tục?</string>
+    <string name="hiai_selection_download_tip">Không tải được trình cắm xuống. Hãy bật \"Cập nhật tự động qua WLAN\" trong mục Cài đặt > HUAWEI Assistant > Thêm > Nâng cao trải nghiệm.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Quá trình tải xuống bị gián đoạn. Bạn chưa kết nối với mạng WLAN. Tiếp tục tải xuống nội dung cài đặt sẵn bằng dữ liệu di động (còn lại %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Tải xuống thiết kế cài đặt sẵn (%1$s) để xem. Bạn chưa kết nối WLAN. Nếu tải xuống ngay thì có thể bị tính phí dữ liệu. Vẫn tải xuống?</string>
+    <string name="preset_resource_download_msg_without_wlan">Để sử dụng %1$s, bạn cần tải xuống gói cài đặt sẵn, bao gồm %2$s. Bạn hiện không kết nối với mạng WLAN nên sẽ phát sinh phí lưu lượng dữ liệu. Vẫn tải xuống?</string>
+    <string name="rc_download_not_wifi_hint">Không có kết nối WLAN. Tải xuống bằng dữ liệu di động?</string>
+</resources>

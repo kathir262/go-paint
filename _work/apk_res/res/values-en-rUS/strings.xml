@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feedback_sdk_inconsistent">"The site you're currently logged into doesn't match the one you're providing feedback for. Switch sites and try again."</string>
+</resources>

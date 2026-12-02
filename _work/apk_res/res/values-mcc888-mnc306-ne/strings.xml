@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN जडान छैन । तपाईंले मोबाइल डाटा प्रयोग गर्नुभयो भने डाटा उपयोग शुल्कहरू लाग्न सक्छ । मोबाइल डाटा प्रयोग गरेर जारी राख्ने हो ?</string>
+    <string name="gopaint_stop_no_network">सेवा असक्षम गर्न इन्टरनेट जडान हुनुपर्छ । जारी राख्न मोबाइल डाटा सक्षम गर्नुहोस् वा WLAN सञ्जालमा जडान गर्नुहोस् ।</string>
+    <string name="hiai_mobile_network_download">कुनै WLAN जडान छैन । तपाईंले मोबाइल डाटा प्रयोग गरेर अद्यावधिक डाउनलोड गर्नुभयो भने डाटा उपयोग शुल्क लाग्न सक्छ । जारी राख्ने हो ?</string>
+    <string name="hiai_selection_download_tip">प्लग इन डाउनलोड गर्न सकिएन । सेटिङहरू > HUAWEI सहायक > थप > अनुभव बढाउने मा गएर \"WLAN मार्फत स्वतः अद्यावधिक गर्नुहोस्\" लाई सक्षम गर्नुहोस् ।</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">डाउनलोड अवरुद्ध भयो । तपाईं WLAN सञ्जालमा हुनुहुन्न । मोबाइल डाटा प्रयोग गरी पहिले सेट गरिएको सामग्री (%1$s बाँकी) डाउनलोड पुनः आरम्भ गर्ने हो ?</string>
+    <string name="hicreate_works_resource_download_without_wlan">पहिले सेट गरिएको कलाकृति (%1$s) हेर्नका लागि डाउनलोड गर्नुहोस् । तपाईं WLAN मा जडान हुनुहुन्न । अहिले डाउनलोड गरियो भने डाटा शुल्कहरू लाग्न सक्छन् । तैपनि डाउनलोड गर्ने हो ?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s प्रयोग गर्न, तपाईंले %2$s सहित पहिले सेट गरिएको प्याकेज डाउनलोड गर्न आवश्यक छ । तपाईं हाल WLAN नेटवर्कमा जडान हुनुहुन्न, त्यसैले डाटा ट्राफिक शुल्क लाग्ने छ । तैपनि डाउनलोड गर्ने हो ?</string>
+    <string name="rc_download_not_wifi_hint">WLAN जडान छैन । मोबाइल डाटा प्रयोग गरी डाउनलोड गर्ने हो ?</string>
+</resources>

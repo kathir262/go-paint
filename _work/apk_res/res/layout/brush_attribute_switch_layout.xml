@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:tag="layout/brush_attribute_switch_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:id="@id/generalTv" android:tag="binding_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/dimen_3dp" />
+        <huawei.android.widget.ImageView android:id="@id/tips" android:tag="binding_2" android:layout_width="@dimen/icon_width_less" android:layout_height="@dimen/icon_width_less" android:src="@drawable/ic_public_help" android:layout_marginStart="@dimen/elementsMarginS" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.huawei.uikit.hwswitch.widget.HwSwitch android:id="@id/generalSwitch" android:tag="binding_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Emui.HwSwitch.Dark" />
+            <View android:id="@id/switch_mask" android:tag="binding_4" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/generalSwitch" app:layout_constraintEnd_toEndOf="@id/generalSwitch" app:layout_constraintStart_toStartOf="@id/generalSwitch" app:layout_constraintTop_toTopOf="@id/generalSwitch" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</LinearLayout>

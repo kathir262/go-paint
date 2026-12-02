@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d આઇટમો પસંદ કરી</item>
+        <item quantity="one">%1$d આઇટમ પસંદ કરી</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">વર્ણન ઓછામાં ઓછું %d અક્ષર લાંબું હોવું જોઈએ. જો શક્ય હોય તો સ્ક્રીનશૉટ ઉમેરો.</item>
+        <item quantity="one">વર્ણન ઓછામાં ઓછું %d અક્ષર લાંબું હોવું જોઈએ. જો શક્ય હોય તો સ્ક્રીનશૉટ ઉમેરો.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d નવા નોટિફિકેશન</item>
+        <item quantity="one">%d નવું નોટિફિકેશન</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">પૃષ્ઠ %1$d</item>
+        <item quantity="one">પૃષ્ઠ %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">નું %1$d</item>
+        <item quantity="one">નું %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Ne postoji WLAN veza. Mogu da se primene troškovi za korišćenje podataka ako koristite prenos podataka. Nastaviti pomoću prenosa podataka?</string>
+    <string name="gopaint_stop_no_network">Za onemogućavanje usluge potrebna je internet veza. Omogućite prenos podataka ili se povežite na WLAN mrežu da biste nastavili.</string>
+    <string name="hiai_mobile_network_download">Ne postoji WLAN veza. Moguća je primena naknada za korišćenje podataka ako preuzmete ažuriranje pomoću prenosa podataka. Nastaviti?</string>
+    <string name="hiai_selection_download_tip">Preuzimanje dodatne komponente nije moguće. Omogućite opciju „Automatsko ažuriranje preko WLAN veze“ u opciji Podešavanja > HUAWEI Assistant > Još > Unapređenje iskustva.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Preuzimanje je prekinuto. Niste povezani na WLAN mrežu. Nastaviti preuzimanje unapred podešenog sadržaja pomoću prenosa podataka (preostalo %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Preuzmite unapred podešena umetnička dela (%1$s) da biste ih prikazali. Niste povezani na WLAN mrežu. Ako preuzimanje izvršite sada, može doći do troškova korišćenja podataka. Ipak preuzeti?</string>
+    <string name="preset_resource_download_msg_without_wlan">Da biste koristili %1$s, morate da preuzmete unapred podešeni paket, koji uključuje %2$s. Trenutno niste povezani na WLAN mrežu, tako da će se obračunati troškovi prenosa podataka. Ipak preuzeti?</string>
+    <string name="rc_download_not_wifi_hint">Ne postoji WLAN veza. Preuzeti pomoću prenosa podataka?</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/label" android:tag="layout/work_label_layout_0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/works_mark_min_width"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/textSizeCaption" android:id="@id/label_text" android:background="@drawable/bg_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oobe_work_name_mark" android:paddingHorizontal="@dimen/elementsMarginTiny" android:paddingVertical="@dimen/divider_line_height" />
+    <View android:background="@drawable/triangles" android:layout_width="@dimen/dimen_oobe_label_triangles_width" android:layout_height="@dimen/dimen_oobe_label_triangles_height" />
+</LinearLayout>

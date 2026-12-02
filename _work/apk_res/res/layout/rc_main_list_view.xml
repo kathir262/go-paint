@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/rc_column_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/white" android:id="@id/rc_column_header_title" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_56dp" android:fontFamily="@string/emui_text_font_family_medium" android:textAlignment="viewStart" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center" android:id="@id/rc_column_header_select" android:background="@drawable/icon_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="@id/rc_column_content_layout" app:layout_constraintTop_toTopOf="parent">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/white_60" android:id="@id/rc_column_header_select_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rc_most_downloads" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/rc_column_header_select_icon" android:background="@drawable/ic_public_ok" android:layout_width="@dimen/dimen_folder_icon_to_title" android:layout_height="@dimen/dimen_folder_icon_to_title" android:alpha="0.6" android:layout_marginStart="@dimen/elementsMarginM" />
+    </LinearLayout>
+    <com.huawei.hicreate.app.resourcescenter.base.ContentLayout android:id="@id/rc_column_content_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constrainedHeight="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_min="@dimen/dimen_360dp" app:layout_constraintTop_toBottomOf="@id/rc_column_header_title">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:id="@id/rc_main_list_recycle" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/rc_layout_footer_more_loading" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_160dp">
+                <com.huawei.uikit.hwprogressbar.widget.HwProgressBar android:id="@id/rc_layout_footer_load_more_loading" android:layout_width="@dimen/item_progress_button_width" android:layout_height="@dimen/dimen_24dp" />
+                <TextView android:textColor="@color/white" android:id="@id/rc_layout_footer_load_more_load" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading" android:layout_marginStart="@dimen/margin_m" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/rc_layout_footer_error_loading" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_160dp">
+                <TextView android:textColor="@color/white" android:id="@id/rc_layout_footer_load_error_load" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rc_load_more_error" android:layout_marginStart="@dimen/dimen_8dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.huawei.hicreate.app.resourcescenter.base.ContentLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Ingen WLAN-forbindelse. Der kan opkræves gebyrer for databrug, hvis du bruger mobildata. Fortsæt med mobildata?</string>
+    <string name="gopaint_stop_no_network">Der kræves internetforbindelse for at deaktivere tjenesten. Aktiver mobildata, eller opret forbindelse til et WLAN-netværk for at fortsætte.</string>
+    <string name="hiai_mobile_network_download">Ingen WLAN-forbindelse tilgængelig. Gebyrer for databrug kan påløbe, hvis du henter opdateringen med mobildata. Fortsæt?</string>
+    <string name="hiai_selection_download_tip">"Plugin'et kan ikke hentes. Aktiver \"Automatisk opdatering via WLAN\" under Indstillinger > HUAWEI Assistant > Mere > Forbedring af oplevelsen."</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Download afbrudt. Du er ikke på et WLAN-netværk. Genoptag download af forudindstillet indhold ved hjælp af mobildata (%1$s tilbage)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Hent forudindstillede kunstværker (%1$s) for at se dem. Du har ikke forbindelse til WLAN. Hvis du henter dem nu, medfører det datagebyrer. Hent alligevel?</string>
+    <string name="preset_resource_download_msg_without_wlan">For at bruge %1$s skal du hente den forudindstillede pakke, der inkluderer %2$s. Du er i øjeblikket ikke forbundet til et WLAN-netværk, så der vil påløbe datatrafikgebyrer. Hent alligevel?</string>
+    <string name="rc_download_not_wifi_hint">Ingen WLAN-forbindelse. Hent med mobildata?</string>
+</resources>

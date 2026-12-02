@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/background">
+        <inset android:drawable="@drawable/slider_track_bg_dark_emui" />
+    </item>
+    <item android:gravity="fill_horizontal|center|clip_horizontal" android:id="@android:id/progress">
+        <scale android:scaleWidth="100%" android:useIntrinsicSizeAsMinimum="true">
+            <inset android:drawable="@drawable/slider_track_progress_enable_emui" />
+        </scale>
+    </item>
+</layer-list>

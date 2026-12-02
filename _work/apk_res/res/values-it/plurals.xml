@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d risultati</item>
+        <item quantity="one">%1$d risultato</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d risultati</item>
+        <item quantity="one">%1$d risultato</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Impossibile importare %2$d pennelli.</item>
+        <item quantity="one">%1$s. Impossibile importare %2$d pennello.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d pennelli importati</item>
+        <item quantity="one">%1$d pennello importato</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Impossibile importare %1$d pennelli.</item>
+        <item quantity="one">Impossibile importare %1$d pennello.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Impossibile esportare %1$d pennelli.</item>
+        <item quantity="one">Impossibile esportare %1$d pennello.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d livelli</item>
+        <item quantity="one">%1$d livello</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Vuoi eliminare %1$d risorse?</item>
+        <item quantity="one">Vuoi eliminare %1$d risorsa?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Eliminazione tra %d giorni</item>
+        <item quantity="one">Eliminazione tra %d giorno</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Vuoi eliminare %1$d cartelle?</item>
+        <item quantity="one">Vuoi eliminare %1$d cartella?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Vuoi eliminare %1$d grafiche?</item>
+        <item quantity="one">Vuoi eliminare %1$d grafica?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Vuoi eliminare in modo permanente %1$d cartelle?</item>
+        <item quantity="one">Vuoi eliminare in modo permanente %1$d cartella?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Vuoi eliminare in modo permanente %1$d grafiche?</item>
+        <item quantity="one">Vuoi eliminare in modo permanente %1$d grafica?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Impossibile importare %2$d immagini.</item>
+        <item quantity="one">%1$s Impossibile importare %2$d immagine.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d immagini importate.</item>
+        <item quantity="one">%1$d immagine importata.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d elementi selezionati</item>
+        <item quantity="one">%1$d elemento selezionato</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">La descrizione deve essere composta da almeno %d caratteri. Aggiungi degli screenshot se possibile.</item>
+        <item quantity="one">La descrizione deve essere composta da almeno %d carattere. Aggiungi degli screenshot se possibile.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Impossibile condividere. Più di %d file selezionati.</item>
+        <item quantity="one">Impossibile condividere. Più di %d file selezionato.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementi</item>
+        <item quantity="one">%d elemento</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementi</item>
+        <item quantity="one">%d elemento</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nuove notifiche</item>
+        <item quantity="one">%d nuova notifica</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Pagina %1$d</item>
+        <item quantity="one">Pagina %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Colori: %1$s</item>
+        <item quantity="one">Colori: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s colori</item>
+        <item quantity="one">%1$s colore</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pennelli</item>
+        <item quantity="one">%1$s pennello</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementi</item>
+        <item quantity="one">%1$s elemento</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Totali: %1$s</item>
+        <item quantity="one">Totale: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Trame: %1$s</item>
+        <item quantity="one">Trame: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s download</item>
+        <item quantity="one">%1$s download</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">In attesa del server (%1$d min stimati)…</item>
+        <item quantity="one">In attesa del server (%1$d min stimato)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d selezionati</item>
+        <item quantity="one">%d selezionato</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Totale: %1$d</item>
+        <item quantity="one">Totale: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">di %1$d</item>
+        <item quantity="one">di %1$d</item>
+    </plurals>
+</resources>

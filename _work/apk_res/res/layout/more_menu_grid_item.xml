@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/more_menu_grid_item_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/elementsMarginM"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorSecondary" android:gravity="start|center" android:id="@id/sub_title" android:layout_width="fill_parent" android:layout_height="@dimen/item_height_standard" />
+    <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:id="@id/sub_recycler" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

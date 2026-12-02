@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN कनेक्शन नहीं है। अगर आप मोबाइल डेटा का उपयोग करते हैं, तो डेटा उपयोग शुल्क लागू हो सकते हैं। मोबाइल डेटा से जारी रखें?</string>
+    <string name="gopaint_stop_no_network">सेवा को अक्षम करने के लिए इंटरनेट कनेक्शन की आवश्यकता है। जारी रखने के लिए, मोबाइल डेटा सक्षम करें या WLAN नेटवर्क से कनेक्ट करें।</string>
+    <string name="hiai_mobile_network_download">WLAN कनेक्शन नहीं है। अगर आप मोबाइल डेटा द्वारा अद्यतन डाउनलोड करते हैं, तो डेटा उपयोग शुल्क लागू हो सकते हैं। जारी रखें?</string>
+    <string name="hiai_selection_download_tip">प्लग-इन डाउनलोड करने में असमर्थ। सेटिंग्स > HUAWEI Assistant > अधिक > अनुभव में वृद्धि में जाकर \"WLAN पर स्वतः अद्यतन करें\" सक्षम करें।</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">डाउनलोड बाधित हुआ। आप WLAN नेटवर्क पर नहीं हैं। मोबाइल डेटा का उपयोग करके प्रीसेट सामग्री का डाउनलोड (%1$s शेष हैं) पुनः प्रारंभ करें?</string>
+    <string name="hicreate_works_resource_download_without_wlan">उन्हें देखने के लिए प्रीसेट आर्टवर्क (%1$s) डाउनलोड करें। आप WLAN से कनेक्ट नहीं हैं। अभी डाउनलोड करने पर डेटा शुल्क लगेगा। फिर भी डाउनलोड करें?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s का उपयोग करने के लिए, आपको प्रीसेट पैकेज डाउनलोड करना होगा, जिसमें %2$s भी शामिल है। आप वर्तमान में WLAN नेटवर्क से कनेक्ट नहीं हैं, इसलिए डेटा ट्रैफ़िक शुल्क लगेगा। फिर भी डाउनलोड करें?</string>
+    <string name="rc_download_not_wifi_hint">WLAN कनेक्शन मौजूद नहीं है। मोबाइल डेटा द्वारा डाउनलोड करें?</string>
+</resources>

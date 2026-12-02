@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN tarmoqqa ulanmagansiz. Agar mobil internetdan foydalansangiz, mobil internetdan foydalanish toʻlovlari olinishi mumkin. Mobil internet bilan davom etasizmi?</string>
+    <string name="gopaint_stop_no_network">Xizmatni faolsizlantirish uchun Internet aloqasi talab qilinadi. Davom etish uchun mobil internetni yoqing yoki WLAN tarmoqqa ulaning.</string>
+    <string name="hiai_mobile_network_download">WLAN aloqasi mavjud emas. Agar mikrodasturni mobil tarmoq orqali yuklab olsangiz, mobil internetdan foydalanish uchun toʻlov olinishi mumkin. Davom etilsinmi?</string>
+    <string name="hiai_selection_download_tip">Plagin yuklab olinmadi. Sozlamalar > HUAWEI Assistant > Yana > Foydalanish taassurotini yaxshilash ruknida “WLAN orqali avtomatik yangilash” bandini yoqing.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Yuklab olish jarayoni uzildi. WLAN tarmoqqa ulanmagansiz. Tayyor kontentni (%1$s qolgan) mobil internet orqali yuklab olish davom ettirilsinmi?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Tayyor asarlarni (%1$s) koʻrish uchun ularni yuklab oling. WLAN tarmoqqa ulanmagansiz. Hozir yuklab olinsa, mobil internet toʻlovlari olinishi mumkin. Baribir yuklab olasizmi?</string>
+    <string name="preset_resource_download_msg_without_wlan">Siz %1$s ishlatish uchun tayyor paketni yuklab olishingiz kerak, unga %2$s kiradi. Hozir WLAN tarmoqqa ulanmaganingiz sababli, mobil internet toʻlovlari olinadi. Baribir yuklab olasizmi?</string>
+    <string name="rc_download_not_wifi_hint">WLAN tarmoqqa ulanmagansiz. Mobil internet orqali yuklab olasizmi?</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/color_popup" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.hicreate.app.colorpicker.view.widget.ColorPickerScrollView android:id="@id/scroll_bar_container" android:background="@drawable/color_pick_background" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:id="@id/mini_popup_picker" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ViewStub android:id="@id/standard_picker" android:layout="@layout/layout_standard_color_picker" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/mini_picker" android:layout="@layout/layout_mini_popup_color_picker" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/papar_texture" android:layout="@layout/layout_paper_texture" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/bottom_selector" android:layout="@layout/color_bottom_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/elementsMarginS" android:layout_marginHorizontal="@dimen/elementsMarginL" />
+        </LinearLayout>
+    </com.huawei.hicreate.app.colorpicker.view.widget.ColorPickerScrollView>
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:id="@id/arrow" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_tips_arrow_down" />
+</LinearLayout>

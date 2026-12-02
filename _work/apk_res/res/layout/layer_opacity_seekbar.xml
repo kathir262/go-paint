@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_80dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/layer_settings_item_text_size" android:textColor="@color/textColorPrimary" android:id="@id/alpha_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layer_settings_alpha_margin_top" android:text="@string/layer_opacity" android:layout_marginStart="@dimen/dimen_2dp" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/white_60" android:id="@id/alpha_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layer_settings_alpha_margin_top" android:layout_marginEnd="@dimen/dimen_2dp" android:layout_alignParentEnd="true" />
+    <com.huawei.hicreate.app.workedit.view.widget.PreciseSeekBar android:id="@id/opacity_seekbar" android:layout_width="fill_parent" android:layout_height="@dimen/slider_bar_height" android:layout_below="@id/alpha_title" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" app:valueFrom="0" app:valueTo="100" style="@style/Slider" />
+</RelativeLayout>

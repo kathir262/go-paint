@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Ni povezave WLAN. Če uporabite mobilne podatke, lahko nastanejo stroški uporabe podatkov. Ali želite nadaljevati z mobilnimi podatki?</string>
+    <string name="gopaint_stop_no_network">Za onemogočanje storitve je potrebna internetna povezava. Za nadaljevanje omogočite mobilne podatke ali vzpostavite povezavo z omrežjem WLAN.</string>
+    <string name="hiai_mobile_network_download">Povezava WLAN ni na voljo. Če posodobitev prenesete prek mobilnega omrežja, lahko pride do stroškov uporabe podatkov. Ali želite nadaljevati?</string>
+    <string name="hiai_selection_download_tip">Vtičnika ni mogoče prenesti. Omogočite možnost »Samodejna posodobitev prek omrežja WLAN« v meniju Nastavitve > HUAWEI Assistant > Več > Izboljšanje izkušnje.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Prenašanje je prekinjeno. Niste povezani z omrežjem WLAN. Želite prenašanje vnaprej nastavljene vsebine nadaljevati prek uporabe mobilnih podatkov (še %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Če si želite ogledati vnaprej nastavljeno umetnino (%1$s), jo prenesite. Niste povezani z omrežjem WLAN. Če posodobitev prenesete zdaj, bodo morda nastali stroški za mobilne podatke. Ali želite vseeno prenesti?</string>
+    <string name="preset_resource_download_msg_without_wlan">Če želite uporabiti %1$s, morate prenesti prednastavljeni paket, ki vključuje %2$s. Trenutno niste povezani z omrežjem WLAN, zaradi česar bodo nastali stroški prenosa podatkov. Ali želite vseeno prenesti?</string>
+    <string name="rc_download_not_wifi_hint">Ni povezave z omrežjem WLAN. Ali želite prenesti z uporabo mobilnih podatkov?</string>
+</resources>

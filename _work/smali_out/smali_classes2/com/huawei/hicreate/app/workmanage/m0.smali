@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/huawei/hicreate/app/workmanage/m0;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
+
+
+# instance fields
+.field public final synthetic a:Lcom/huawei/hicreate/app/workmanage/HomeActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/huawei/hicreate/app/workmanage/HomeActivity;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/huawei/hicreate/app/workmanage/m0;->a:Lcom/huawei/hicreate/app/workmanage/HomeActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/huawei/hicreate/app/workmanage/m0;->a:Lcom/huawei/hicreate/app/workmanage/HomeActivity;
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-static {p0, p1}, Lcom/huawei/hicreate/app/workmanage/HomeActivity;->m0(Lcom/huawei/hicreate/app/workmanage/HomeActivity;Ljava/lang/Boolean;)V
+
+    return-void
+.end method

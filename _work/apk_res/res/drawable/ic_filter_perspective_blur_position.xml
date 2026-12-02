@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <size android:height="@dimen/dimen_72dp" android:width="@dimen/dimen_72dp" />
+            <solid android:color="@color/colorMaskThin" />
+            <stroke android:width="@dimen/dimen_1dp" android:color="@color/colorTertiary" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:drawable="@drawable/ic_brush_location" />
+</layer-list>

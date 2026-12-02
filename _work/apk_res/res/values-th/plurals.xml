@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d ผลลัพธ์</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d ผลลัพธ์</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s การนำเข้า %2$d แปรงล้มเหลว</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">การนำเข้า %1$d แปรงสำเร็จ</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">ไม่สามารถนำเข้า %1$d แปรงได้</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">ไม่สามารถส่งออก %1$d แปรงได้</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d เลเยอร์</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">ลบทรัพยากร %1$d รายการหรือไม่</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">จะถูกลบในอีก %d วัน</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">ลบ %1$d โฟลเดอร์หรือไม่</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">ลบ %1$d งานศิลปะหรือไม่</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">ลบ %1$d โฟลเดอร์อย่างถาวรหรือไม่</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">ลบ %1$d งานศิลปะอย่างถาวรหรือไม่</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s ไม่สามารถนำเข้า %2$d รูปภาพได้</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">นำเข้า %1$d รูปภาพแล้ว</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">เลือกแล้ว %1$d รายการ</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">รายละเอียดต้องมีความยาวอย่างน้อย %d อักขระ ให้เพิ่มภาพหน้าจอ หากเป็นไปได้</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">ไม่สามารถแบ่งปันได้ เพราะเลือกเกิน %d ไฟล์</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d รายการ</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d รายการ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">หน้า %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">จำนวนสี: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s สี</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s แปรง</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s รายการ</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">ทั้งหมด: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">จำนวนพื้นผิว: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">ดาวน์โหลด %1$s ครั้ง</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">กำลังรอเซิร์ฟเวอร์ (ประมาณ %1$d นาที)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">เลือกแล้ว %d รายการ</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">ทั้งหมด: %1$d รายการ</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">จาก %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.hicreate.app.workedit.view.widget.ShadowLayout android:id="@id/unit_pop" android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_shadowColor="@color/defaultShadowM"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:id="@id/unit_size_list" android:background="@drawable/size_unit_pop_bg" android:padding="@dimen/dimen_4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+</com.huawei.hicreate.app.workedit.view.widget.ShadowLayout>

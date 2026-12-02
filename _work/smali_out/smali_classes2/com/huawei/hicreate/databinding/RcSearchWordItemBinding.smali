@@ -1,0 +1,37 @@
+.class public final Lcom/huawei/hicreate/databinding/RcSearchWordItemBinding;
+.super Ljava/lang/Object;
+.source "RcSearchWordItemBinding.java"
+
+# interfaces
+.implements Landroidx/viewbinding/ViewBinding;
+
+
+# instance fields
+.field private final a:Landroidx/cardview/widget/CardView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+
+# virtual methods
+.method public a()Landroidx/cardview/widget/CardView;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    iget-object p0, p0, Lcom/huawei/hicreate/databinding/RcSearchWordItemBinding;->a:Landroidx/cardview/widget/CardView;
+
+    return-object p0
+.end method
+
+.method public bridge synthetic getRoot()Landroid/view/View;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/huawei/hicreate/databinding/RcSearchWordItemBinding;->a()Landroidx/cardview/widget/CardView;
+
+    move-result-object p0
+
+    return-object p0
+.end method

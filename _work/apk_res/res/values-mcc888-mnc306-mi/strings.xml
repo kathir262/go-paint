@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Kāore he tūhononga WLAN. Ka pā pea ngā utu whakamahi raraunga mēnā ka whakapau raraunga koe. Me haere tonu mā ngā raraunga pūkoro?</string>
+    <string name="gopaint_stop_no_network">E hiahiatia ana tētahi tūhononga Ipurangi hei mono ratonga. Whakahohe raraunga pūkoro, tūhono rānei ki tētahi whatunga WLAN kia haere tonu.</string>
+    <string name="hiai_mobile_network_download">Kāore he tūhononga WLAN. Ka pā pea ngā utu whakamahinga raraunga mēnā ka tikiake koe i te whakahōu mā ngā raraunga pūkoro. Haere tonu?</string>
+    <string name="hiai_selection_download_tip">Kāore e taea te tikiake i te mono-mai. Whakahohe i te \"Whakahōu-aunoa mā te WLAN\" i roto i Ngā Tautuhinga > HUAWEI Assistant > Ētahi anō > Whakarei ake wheako.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">I whakararua te tikiake. Kāore koe i runga i tētahi whatunga WLAN. Me haere tonu te tikiake o ngā ihirangi kua tatūkētia mā te whakamahi raraunga pūkoro (%1$s e toe ana)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Tīkina ake ngā mahi toi tatūkē (%1$s) hei tiro. Kāore koe i te tūhono ki te WLAN. Ki te tikiake ināianei, ka hua ake pea ngā utu raraunga. Me tikiake tonu?</string>
+    <string name="preset_resource_download_msg_without_wlan">Hei whakamahi i te %1$s, me tikiake e koe te kāpuni tatūkē, e whakauru ana i te %2$s. Kāore koe i te hono ki tētahi whatunga WLAN i tēnei wā, nō reira ka utua ngā utu mō te whakamahi raraunga. Me tikiake tonu?</string>
+    <string name="rc_download_not_wifi_hint">Kāore he tūhononga WLAN. Tikiake me ngā raraunga pūkoro?</string>
+</resources>

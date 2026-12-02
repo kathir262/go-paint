@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d आयटम्स निवडले</item>
+        <item quantity="one">%1$d आयटम निवडला</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">वर्णन किमान %d वर्ण लांब असायला हवे. शक्‍य असल्‍यास स्‍क्रीनशॉट्स जोडा.</item>
+        <item quantity="one">वर्णन किमान %d वर्ण लांब असायला हवे. शक्‍य असल्‍यास स्‍क्रीनशॉट्स जोडा.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d नवीन सूचना</item>
+        <item quantity="one">%d नवीन सूचना</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">पृष्ठ %1$d</item>
+        <item quantity="one">पृष्ठ %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d पैकी</item>
+        <item quantity="one">%1$d पैकी</item>
+    </plurals>
+</resources>

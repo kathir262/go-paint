@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d sonuç</item>
+        <item quantity="one">%1$d sonuç</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d sonuç</item>
+        <item quantity="one">%1$d sonuç</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d fırça içe aktarılamadı.</item>
+        <item quantity="one">%1$s. %2$d fırça içe aktarılamadı.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d fırça başarıyla içe aktarıldı</item>
+        <item quantity="one">%1$d fırça başarıyla içe aktarıldı</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d fırça içe aktarılamıyor.</item>
+        <item quantity="one">%1$d fırça içe aktarılamıyor.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d fırça dışa aktarılamıyor.</item>
+        <item quantity="one">%1$d fırça dışa aktarılamıyor.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d katman</item>
+        <item quantity="one">%1$d katman</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d kaynak silinsin mi?</item>
+        <item quantity="one">%1$d kaynak silinsin mi?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d gün sonra silinecek</item>
+        <item quantity="one">%d gün sonra silinecek</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d klasör silinsin mi?</item>
+        <item quantity="one">%1$d klasör silinsin mi?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d çizim silinsin mi?</item>
+        <item quantity="one">%1$d çizim silinsin mi?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d klasör kalıcı olarak silinsin mi?</item>
+        <item quantity="one">%1$d klasör kalıcı olarak silinsin mi?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d çizim kalıcı olarak silinsin mi?</item>
+        <item quantity="one">%1$d çizim kalıcı olarak silinsin mi?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d görsel içe aktarılamıyor.</item>
+        <item quantity="one">%1$s %2$d görsel içe aktarılamıyor.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d görsel içe aktarıldı.</item>
+        <item quantity="one">%1$d görsel içe aktarıldı.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d öğe seçildi</item>
+        <item quantity="one">%1$d öğe seçildi</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Açıklama en az %d karakter uzunluğunda olmalıdır. Varsa ekran görüntüsü ekleyin.</item>
+        <item quantity="one">Açıklama en az %d karakter uzunluğunda olmalıdır. Varsa ekran görüntüsü ekleyin.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Paylaşılamıyor. Seçili dosya sayısı şundan fazla: %d.</item>
+        <item quantity="one">Paylaşılamıyor. Seçili dosya sayısı şundan fazla: %d.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d öğe</item>
+        <item quantity="one">%d öğe</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d öğe</item>
+        <item quantity="one">%d öğe</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d yeni bildirim</item>
+        <item quantity="one">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d. Sayfa</item>
+        <item quantity="one">%1$d. Sayfa</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Renkler: %1$s</item>
+        <item quantity="one">Renkler: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s renk</item>
+        <item quantity="one">%1$s renk</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s fırça</item>
+        <item quantity="one">%1$s fırça</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s öğe</item>
+        <item quantity="one">%1$s öğe</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Toplam: %1$s</item>
+        <item quantity="one">Toplam: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Dokular: %1$s</item>
+        <item quantity="one">Dokular: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s indirme</item>
+        <item quantity="one">%1$s indirme</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Sunucu bekleniyor (Yakl. %1$d dk)...</item>
+        <item quantity="one">Sunucu bekleniyor (Yakl. %1$d dk)...</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d seçili</item>
+        <item quantity="one">%d seçili</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Toplam: %1$d</item>
+        <item quantity="one">Toplam: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/%1$d</item>
+        <item quantity="one">/%1$d</item>
+    </plurals>
+</resources>

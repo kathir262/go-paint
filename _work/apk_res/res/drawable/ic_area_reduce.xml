@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:autoMirrored="true" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/colorPrimary" android:pathData="M8,8.8L8,13.5C8,14.881 9.119,16 10.5,16L15.1,15.999L15.1,19.4C15.1,20.505 14.205,21.4 13.1,21.4L4.5,21.4C3.395,21.4 2.5,20.505 2.5,19.4L2.5,10.8C2.5,9.695 3.395,8.8 4.5,8.8L8,8.8Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#00000000" android:pathData="M11.55,3.15L18.65,3.15A2,2 0,0 1,20.65 5.15L20.65,12.25A2,2 0,0 1,18.65 14.25L11.55,14.25A2,2 0,0 1,9.55 12.25L9.55,5.15A2,2 0,0 1,11.55 3.15z" android:strokeColor="@color/colorPrimary" android:strokeWidth="1.5" android:fillType="evenOdd" />
+</vector>

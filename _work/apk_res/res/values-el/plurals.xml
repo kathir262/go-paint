@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d αποτελέσματα</item>
+        <item quantity="one">%1$d αποτέλεσμα</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d αποτελέσματα</item>
+        <item quantity="one">%1$d αποτέλεσμα</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Απέτυχε η εισαγωγή %2$d πινέλων.</item>
+        <item quantity="one">%1$s. Απέτυχε η εισαγωγή %2$d πινέλου.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d πινέλα εισάχθηκαν με επιτυχία</item>
+        <item quantity="one">%1$d πινέλο εισάχθηκε με επιτυχία</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Δεν είναι δυνατή η εισαγωγή %1$d πινέλων.</item>
+        <item quantity="one">Δεν είναι δυνατή η εισαγωγή %1$d πινέλου.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Δεν είναι δυνατή η εξαγωγή %1$d πινέλων.</item>
+        <item quantity="one">Δεν είναι δυνατή η εξαγωγή %1$d πινέλου.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d επίπεδα</item>
+        <item quantity="one">%1$d επίπεδο</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Διαγραφή %1$d πόρων;</item>
+        <item quantity="one">Διαγραφή %1$d πόρου;</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d ημέρες μέχρι τη διαγραφή</item>
+        <item quantity="one">%d ημέρα μέχρι τη διαγραφή</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Διαγραφή %1$d φακέλων;</item>
+        <item quantity="one">Διαγραφή %1$d φακέλου;</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Διαγραφή %1$d εικονογραφήσεων;</item>
+        <item quantity="one">Διαγραφή %1$d εικονογράφησης;</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Μόνιμη διαγραφή %1$d φακέλων;</item>
+        <item quantity="one">Μόνιμη διαγραφή %1$d φακέλου;</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Μόνιμη διαγραφή %1$d εικονογραφήσεων;</item>
+        <item quantity="one">Μόνιμη διαγραφή %1$d εικονογράφησης;</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Δεν είναι δυνατή η εισαγωγή %2$d εικόνων.</item>
+        <item quantity="one">%1$s Δεν είναι δυνατή η εισαγωγή %2$d εικόνας.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Εισήχθησαν %1$d εικόνες.</item>
+        <item quantity="one">Εισήχθη %1$d εικόνα.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Επιλέχτηκαν %1$d στοιχεία</item>
+        <item quantity="one">Επιλέχτηκε %1$d στοιχείο</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Η περιγραφή πρέπει να έχει τουλάχιστον %d χαρακτήρες. Προσθέστε στιγμιότυπα οθόνης, αν είναι δυνατόν.</item>
+        <item quantity="one">Η περιγραφή πρέπει να έχει τουλάχιστον %d χαρακτήρα. Προσθέστε στιγμιότυπα οθόνης, αν είναι δυνατόν.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Δεν είναι δυνατή η κοινή χρήση. Επιλέχθηκαν περισσότερα από %d αρχεία.</item>
+        <item quantity="one">Δεν είναι δυνατή η κοινή χρήση. Επιλέχθηκαν περισσότερα από %d αρχείο.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d στοιχεία</item>
+        <item quantity="one">%d στοιχείο</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d στοιχεία</item>
+        <item quantity="one">%d στοιχείο</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d νέες ειδοποιήσεις</item>
+        <item quantity="one">%d νέα ειδοποίηση</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Σελίδα %1$d</item>
+        <item quantity="one">Σελίδα %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Χρώματα: %1$s</item>
+        <item quantity="one">Χρώματα: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s χρώματα</item>
+        <item quantity="one">%1$s χρώμα</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s πινέλα</item>
+        <item quantity="one">%1$s πινέλο</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s στοιχεία</item>
+        <item quantity="one">%1$s στοιχείο</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Σύνολο: %1$s</item>
+        <item quantity="one">Σύνολο: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Υφές: %1$s</item>
+        <item quantity="one">Υφές: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s λήψεις</item>
+        <item quantity="one">%1$s λήψη</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Αναμονή για διακομιστή (Εκτιμ. %1$d λεπ.)…</item>
+        <item quantity="one">Αναμονή για διακομιστή (Εκτιμ. %1$d λεπ.)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Επιλέχθηκαν %d</item>
+        <item quantity="one">Επιλέχθηκε %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Σύνολο: %1$d</item>
+        <item quantity="one">Σύνολο: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">από %1$d</item>
+        <item quantity="one">από %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">លទ្ធផល %1$d</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">លទ្ធផល %1$d</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s។ មិនអាចនាំចូលជក់ %2$d បានទេ។</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">បាននាំចូលជក់ %1$d ដោយជោគជ័យ</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">មិនអាចនាំចូលជក់ %1$d បានទេ។</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">មិនអាច​នាំចេញជក់ %1$d បានទេ។</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d ស្រទាប់</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">លុបធនធាន %1$d ឬ?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d ថ្ងៃរហូតដល់ពេលលុប</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">លុបថតដាក់ឯកសារ %1$d ឬ?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">លុបស្នាដៃសិល្បៈ %1$d ឬ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">លុបថតដាក់ឯកសារ %1$d ជាអចិន្ត្រៃយ៍ឬ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">លុបស្នាដៃសិល្បៈ %1$d អចិន្ត្រៃយ៍ឬ?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s មិនអាចនាំចូលរូបភាព %2$d បានទេ។</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">បាននាំចូលរូបភាព %1$d។</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">បានជ្រើសយកធាតុចំនួន %1$d</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">ការពណ៌នាត្រូវតែ​មានតួអក្សរយ៉ាងហោចណាស់ %d តួ។ បន្ថែម​រូបថតអេក្រង់ បើអាច។</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">មិនអាចចែករំលែកបានទេ។ បានជ្រើសរើសឯកសារច្រើនជាង %d។</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">ធាតុ %d</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">ធាតុ %d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">ការជូនដំណឹងថ្មី %d</item>
+        <item quantity="one">ការជូនដំណឹងថ្មី %d</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">ទំព័រទី %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">ពណ៌៖ %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s ពណ៌</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">ជក់ %1$s</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">វត្ថុ %1$s</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">សរុប៖ %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">ផ្ទៃ៖ %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">ចំនួនទាញយក %1$s</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">កំពុងរង់ចាំម៉ាស៊ីនមេ (ប៉ាន់ស្មាន %1$d នាទី)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">បានជ្រើសរើស %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">សរុប៖ %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">នៃ %1$d</item>
+    </plurals>
+</resources>

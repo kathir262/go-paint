@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d výsledků</item>
+        <item quantity="one">%1$d výsledek</item>
+        <item quantity="few">%1$d výsledky</item>
+        <item quantity="many">,%1$d výsledků</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d výsledků</item>
+        <item quantity="one">%1$d výsledek</item>
+        <item quantity="few">%1$d výsledky</item>
+        <item quantity="many">%1$d výsledků</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d štětců se nepodařilo importovat.</item>
+        <item quantity="one">%1$s. %2$d štětec se nepodařilo importovat.</item>
+        <item quantity="few">%1$s. %2$d štětce se nepodařilo importovat.</item>
+        <item quantity="many">%1$s. %2$d štětců se nepodařilo importovat.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d štětců úspěšně importováno</item>
+        <item quantity="one">%1$d štětec úspěšně importován</item>
+        <item quantity="few">%1$d štětce úspěšně importovány</item>
+        <item quantity="many">%1$d štětců úspěšně importováno</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Nebylo možné provést import %1$d štětců.</item>
+        <item quantity="one">Nebylo možné importovat %1$d štětec.</item>
+        <item quantity="few">Nebylo možné provést import %1$d štětců.</item>
+        <item quantity="many">Nebylo možné provést import %1$d štětců.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Nebylo možné exportovat %1$d štětců.</item>
+        <item quantity="one">Nebylo možné exportovat %1$d štětec.</item>
+        <item quantity="few">Nebylo možné exportovat %1$d štětce.</item>
+        <item quantity="many">Nebylo možné exportovat %1$d štětců.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d vrstev</item>
+        <item quantity="one">%1$d vrstva</item>
+        <item quantity="few">%1$d vrstvy</item>
+        <item quantity="many">%1$d vrstev</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Odstranit %1$d zdrojů?</item>
+        <item quantity="one">Odstranit %1$d zdroj?</item>
+        <item quantity="few">Odstranit %1$d zdroje?</item>
+        <item quantity="many">Odstranit %1$d zdrojů?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dní do odstranění</item>
+        <item quantity="one">%d den do odstranění</item>
+        <item quantity="few">%d dny do odstranění</item>
+        <item quantity="many">%d dní do odstranění</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Odstranit %1$d složek?</item>
+        <item quantity="one">Odstranit %1$d složku?</item>
+        <item quantity="few">Odstranit %1$d složky?</item>
+        <item quantity="many">Odstranit %1$d složek?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Odstranit %1$d kreseb?</item>
+        <item quantity="one">Odstranit %1$d kresbu?</item>
+        <item quantity="few">Odstranit %1$d kresby?</item>
+        <item quantity="many">Odstranit %1$d kreseb?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Trvale odstranit %1$d složek?</item>
+        <item quantity="one">Trvale odstranit %1$d složku?</item>
+        <item quantity="few">Trvale odstranit %1$d složky?</item>
+        <item quantity="many">Trvale odstranit %1$d složek?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Trvale odstranit %1$d kreseb?</item>
+        <item quantity="one">Trvale odstranit %1$d kresbu?</item>
+        <item quantity="few">Trvale odstranit %1$d kresby?</item>
+        <item quantity="many">Trvale odstranit %1$d kreseb?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d obrázků se nepodařilo importovat.</item>
+        <item quantity="one">%1$s %2$d obrázek se nepodařilo importovat.</item>
+        <item quantity="few">%1$s %2$d obrázky se nepodařilo importovat.</item>
+        <item quantity="many">%1$s %2$d obrázků se nepodařilo importovat.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Importováno %1$d obrázků.</item>
+        <item quantity="one">Importován %1$d obrázek.</item>
+        <item quantity="few">Importovány %1$d obrázky.</item>
+        <item quantity="many">Importováno %1$d obrázků.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Vybrané položky: %1$d</item>
+        <item quantity="one">Vybrané položky: %1$d</item>
+        <item quantity="few">Vybrané položky: %1$d</item>
+        <item quantity="many">Vybrané položky: %1$d</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Popis musí obsahovat alespoň %d znaků. Pokud je to možné, přidejte snímky obrazovky.</item>
+        <item quantity="one">Popis musí obsahovat alespoň %d znak. Pokud je to možné, přidejte snímky obrazovky.</item>
+        <item quantity="few">Popis musí obsahovat alespoň %d znaků. Pokud je to možné, přidejte snímky obrazovky.</item>
+        <item quantity="many">Popis musí obsahovat alespoň %d znaků. Pokud je to možné, přidejte snímky obrazovky.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Sdílení není možné. Vybráno více než %d souborů.</item>
+        <item quantity="one">Sdílení není možné. Vybrán více než %d soubor.</item>
+        <item quantity="few">Sdílení není možné. Vybrány více než %d soubory.</item>
+        <item quantity="many">Sdílení není možné. Vybráno více než %d souborů.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d položky</item>
+        <item quantity="one">%d položka</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položek</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d položek</item>
+        <item quantity="one">%d položka</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položek</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nových oznámení</item>
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nového oznámení</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Strana %1$d</item>
+        <item quantity="one">Strana %1$d</item>
+        <item quantity="few">Strana %1$d</item>
+        <item quantity="many">Strana %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Barvy: %1$s</item>
+        <item quantity="one">Barvy: %1$s</item>
+        <item quantity="few">Barvy: %1$s</item>
+        <item quantity="many">Barvy: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s barev</item>
+        <item quantity="one">%1$s barva</item>
+        <item quantity="few">%1$s barvy</item>
+        <item quantity="many">%1$s barev</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s štětců</item>
+        <item quantity="one">%1$s štětec</item>
+        <item quantity="few">%1$s štětce</item>
+        <item quantity="many">%1$s štětců</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s položek</item>
+        <item quantity="one">%1$s položka</item>
+        <item quantity="few">%1$s položky</item>
+        <item quantity="many">%1$s položek</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Celkem: %1$s</item>
+        <item quantity="one">Celkem: %1$s</item>
+        <item quantity="few">Celkem: %1$s</item>
+        <item quantity="many">Celkem: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Textury: %1$s</item>
+        <item quantity="one">Textury: %1$s</item>
+        <item quantity="few">Textury: %1$s</item>
+        <item quantity="many">Textury: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s stažení</item>
+        <item quantity="one">%1$s stažení</item>
+        <item quantity="few">%1$s stažení</item>
+        <item quantity="many">%1$s stažení</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Čekání na server (odhad %1$d min)…</item>
+        <item quantity="one">Čekání na server (odhad %1$d min)…</item>
+        <item quantity="few">Čekání na server (odhad %1$d min)…</item>
+        <item quantity="many">Čekání na server (odhad %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d vybraných položek</item>
+        <item quantity="one">%d vybraná položka</item>
+        <item quantity="few">%d vybrané položky</item>
+        <item quantity="many">%d vybraných položek</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Celkem: %1$d</item>
+        <item quantity="one">Celkem: %1$d</item>
+        <item quantity="few">Celkem: %1$d</item>
+        <item quantity="many">Celkem: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">z %1$d</item>
+        <item quantity="one">z %1$d</item>
+        <item quantity="few">z %1$d</item>
+        <item quantity="many">z %1$d</item>
+    </plurals>
+</resources>

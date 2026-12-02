@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Nėra „WLAN“ ryšio. Jei naudosite mobiliojo ryšio duomenis, gali būti taikomi duomenų sąnaudų mokesčiai. Ar toliau naudoti mobiliojo ryšio duomenis?</string>
+    <string name="gopaint_stop_no_network">Norint išjungti paslaugą, reikalingas interneto ryšys. Norėdami tęsti, įjunkite mobiliojo ryšio duomenis arba prisijunkite prie „WLAN“ tinklo.</string>
+    <string name="hiai_mobile_network_download">Nėra „WLAN“ ryšio. Jei atsisiųsite naujinį mobiliuoju ryšiu, gali būti paskaičiuota papildomų mokesčių už mobiliojo ryšio duomenų sąnaudas. Ar tęsti?</string>
+    <string name="hiai_selection_download_tip">Nepavyko atsisiųsti įskiepio. Įjunkite „Automatiškai naujinti naudojant „WLAN“ nuėję į „Nuostatos > „HUAWEI Assistant“ > Daugiau > Naudojimo patirties gerinimas“.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Atsisiuntimas pertrauktas. Nesate prisijungę prie „WLAN“ tinklo. Ar tęsti išankstinių nuostatų turinio atsisiuntimą naudojant mobiliojo ryšio duomenis (liko %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Atsisiųskite iš anksto nustatytus meno kūrinius (%1$s) ir juos peržiūrėkite. Nesate prisijungę prie „WLAN“. Atsisiunčiant dabar gali būti paskaičiuota mokesčių už perduotus duomenis. Ar vis tiek atsisiųsti?</string>
+    <string name="preset_resource_download_msg_without_wlan">Norėdami naudotis funkcija (%1$s), atsisiųskite iš anksto įdiegtą paketą, kuriame yra %2$s. Šiuo metu nesate prisijungę prie „WLAN“ tinklo, todėl bus taikomi duomenų srauto mokesčiai. Vis tiek atsisiųsti?</string>
+    <string name="rc_download_not_wifi_hint">Nėra „WLAN“ ryšio. Ar atsisiųsti naudojant mobiliojo ryšio duomenis?</string>
+</resources>

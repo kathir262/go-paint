@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/item_view" android:background="@drawable/canvas_list_item_bg" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_48dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon_iv" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_share_source" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_8dp" android:layout_alignParentStart="true" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white_86" android:ellipsize="end" android:id="@id/item_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:fontFamily="@null" android:textDirection="locale" android:layout_toEndOf="@id/icon_iv" />
+    <View android:id="@id/small_divider" android:background="@color/listDivider" android:layout_width="fill_parent" android:layout_height="@dimen/emui_horizontal_divider_height" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/dimen_16dp" android:layout_toEndOf="@id/icon_iv" />
+</RelativeLayout>

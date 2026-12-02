@@ -1,0 +1,638 @@
+[
+  {
+    "colorBlocksList": [
+      {
+        "position": "0",
+        "value": "#fff5c4",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "1",
+        "value": "#ffd0af",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "2",
+        "value": "#ffc1ac",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "3",
+        "value": "#ffc7cd",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "4",
+        "value": "#ccbbff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "5",
+        "value": "#acc5ff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "6",
+        "value": "#aedeff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "7",
+        "value": "#b7fffa",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "8",
+        "value": "#a4ffd6",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "9",
+        "value": "#d7ff9c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "10",
+        "value": "#ffeda2",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "11",
+        "value": "#ffc3a4",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "12",
+        "value": "#ffb0a5",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "13",
+        "value": "#ffadc1",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "14",
+        "value": "#9b97ff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "15",
+        "value": "#6195ff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "16",
+        "value": "#93caff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "17",
+        "value": "#aae5ff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "18",
+        "value": "#6bfff5",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "19",
+        "value": "#bdffa4",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "20",
+        "value": "#ffe690",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "21",
+        "value": "#ffaf9c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "22",
+        "value": "#ff959c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "23",
+        "value": "#ff7fb6",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "24",
+        "value": "#7d6fff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "25",
+        "value": "#4377ff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "26",
+        "value": "#7dacff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "27",
+        "value": "#78ceff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "28",
+        "value": "#66e5ff",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "29",
+        "value": "#5bff91",
+        "colorSpace": "sRGB"
+      }
+    ],
+    "colorCardModel": {
+      "source": "0",
+      "nameStringId": "color_card_springrain",
+      "id": "f22b5dcf-152b-4b61-0795-4ce2a30c496b"
+    }
+  },
+  {
+    "colorBlocksList": [
+      {
+        "position": "0",
+        "value": "#f7eb91",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "1",
+        "value": "#e1e173",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "2",
+        "value": "#ecd26a",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "3",
+        "value": "#f0c068",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "4",
+        "value": "#f5ac70",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "5",
+        "value": "#f59b79",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "6",
+        "value": "#f1847a",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "7",
+        "value": "#ea747f",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "8",
+        "value": "#e26c85",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "9",
+        "value": "#d76b7b",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "10",
+        "value": "#b8ee9d",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "11",
+        "value": "#b8e397",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "12",
+        "value": "#d0d4a1",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "13",
+        "value": "#dfc4ac",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "14",
+        "value": "#e6b4af",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "15",
+        "value": "#e59eb6",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "16",
+        "value": "#dd85bb",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "17",
+        "value": "#d674c1",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "18",
+        "value": "#c081db",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "19",
+        "value": "#ac5add",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "20",
+        "value": "#9cefcf",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "21",
+        "value": "#6adfc4",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "22",
+        "value": "#6bcece",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "23",
+        "value": "#73a6c9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "24",
+        "value": "#739fc9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "25",
+        "value": "#7382c9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "26",
+        "value": "#7376c9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "27",
+        "value": "#7a73c9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "28",
+        "value": "#8b74e5",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "29",
+        "value": "#8656cd",
+        "colorSpace": "sRGB"
+      }
+    ],
+    "colorCardModel": {
+      "source": "0",
+      "nameStringId": "color_card_softwind",
+      "id": "89e5c634-fbef-f721-1070-6caf5b9d3e31"
+    }
+  },
+  {
+    "colorBlocksList": [
+      {
+        "position": "0",
+        "value": "#fcbaa9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "1",
+        "value": "#fae6df",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "2",
+        "value": "#af7773",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "3",
+        "value": "#f8d6ae",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "4",
+        "value": "#fffaf5",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "5",
+        "value": "#9b8f85",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "6",
+        "value": "#de774f",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "7",
+        "value": "#babef8",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "8",
+        "value": "#a2cbe2",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "9",
+        "value": "#f7e9ee",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "10",
+        "value": "#fd9c96",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "11",
+        "value": "#fec2b7",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "12",
+        "value": "#a55c5e",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "13",
+        "value": "#e6b088",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "14",
+        "value": "#fff3e0",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "15",
+        "value": "#9d7e7b",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "16",
+        "value": "#cfbbc6",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "17",
+        "value": "#d4745c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "18",
+        "value": "#7b99d9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "19",
+        "value": "#683ebd",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "20",
+        "value": "#b8758c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "21",
+        "value": "#e49a86",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "22",
+        "value": "#83414e",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "23",
+        "value": "#d7997e",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "24",
+        "value": "#fdd1ad",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "25",
+        "value": "#8e6b60",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "26",
+        "value": "#b6a0a8",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "27",
+        "value": "#c66b4d",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "28",
+        "value": "#6a69b1",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "29",
+        "value": "#511a9a",
+        "colorSpace": "sRGB"
+      }
+    ],
+    "colorCardModel": {
+      "source": "0",
+      "nameStringId": "color_card_character",
+      "id": "2c9f6020-2381-0fcc-180a-549a96523eca"
+    }
+  },
+  {
+    "colorBlocksList": [
+      {
+        "position": "0",
+        "value": "#56b6d4",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "1",
+        "value": "#49a3c2",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "2",
+        "value": "#3b8099",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "3",
+        "value": "#3885a6",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "4",
+        "value": "#165769",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "5",
+        "value": "#6c88a3",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "6",
+        "value": "#a3bcd9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "7",
+        "value": "#a1aac6",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "8",
+        "value": "#8f8fae",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "9",
+        "value": "#787aa9",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "10",
+        "value": "#72db84",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "11",
+        "value": "#59ce77",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "12",
+        "value": "#3cb65e",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "13",
+        "value": "#33a55c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "14",
+        "value": "#329965",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "15",
+        "value": "#6caa89",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "16",
+        "value": "#51a482",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "17",
+        "value": "#478a67",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "18",
+        "value": "#419a8c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "19",
+        "value": "#469f7f",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "20",
+        "value": "#cece78",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "21",
+        "value": "#d5d074",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "22",
+        "value": "#d2c260",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "23",
+        "value": "#c8bd63",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "24",
+        "value": "#c5b160",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "25",
+        "value": "#d2982c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "26",
+        "value": "#d19434",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "27",
+        "value": "#c7802c",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "28",
+        "value": "#bc7b33",
+        "colorSpace": "sRGB"
+      },
+      {
+        "position": "29",
+        "value": "#bc6b25",
+        "colorSpace": "sRGB"
+      }
+    ],
+    "colorCardModel": {
+      "source": "0",
+      "nameStringId": "color_card_scenes",
+      "id": "8e707c17-2c12-7cff-21e4-12e844d9453d"
+    }
+  }
+]

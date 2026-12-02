@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d (na) resulta</item>
+        <item quantity="one">%1$d resulta</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d (na) resulta</item>
+        <item quantity="one">%1$d resulta</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Hindi na-import ang %2$d (na) brush.</item>
+        <item quantity="one">%1$s. Hindi na-import ang %2$d brush.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">Matagumpay na na-import ang %1$d (na) brush</item>
+        <item quantity="one">Matagumpay na na-import ang %1$d brush</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Hindi ma-import %1$d (na) brush.</item>
+        <item quantity="one">Hindi ma-import %1$d brush.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Hindi ma-export %1$d (na) brush.</item>
+        <item quantity="one">Hindi ma-export %1$d brush.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d (na) layer</item>
+        <item quantity="one">%1$d layer</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">I-delete ang %1$d (na) resource?</item>
+        <item quantity="one">I-delete ang %1$d resource?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d (na) araw hanggang sa i-delete</item>
+        <item quantity="one">%d araw hanggang sa i-delete</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">I-delete ang %1$d (na) folder?</item>
+        <item quantity="one">I-delete ang %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">I-delete ang %1$d (na) artwork?</item>
+        <item quantity="one">I-delete ang %1$d artwork?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Permanenteng i-delete ang %1$d (na) folder?</item>
+        <item quantity="one">Permanenteng i-delete ang %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Permanenteng i-delete ang %1$d (na) artwork?</item>
+        <item quantity="one">Permanenteng i-delete ang %1$d artwork?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Hindi ma-import ang %2$d (na) larawan.</item>
+        <item quantity="one">%1$s Hindi ma-import ang %2$d larawan.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Na-import na ang %1$d (na) larawan.</item>
+        <item quantity="one">Na-import na ang %1$d larawan.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d (na) item ang napili</item>
+        <item quantity="one">%1$d item ang napili</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Hindi dapat bababa sa %d (na) character ang paglalarawan. Magdagdag ng mga screenshot kung posible.</item>
+        <item quantity="one">Hindi dapat bababa sa %d character ang paglalarawan. Magdagdag ng mga screenshot kung posible.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Hindi maibahagi. Higit sa %d (na) file ang napili.</item>
+        <item quantity="one">Hindi maibahagi. Higit sa %d file ang napili.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d (na) item</item>
+        <item quantity="one">%d item</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d (na) item</item>
+        <item quantity="one">%d item</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d na bagong notification</item>
+        <item quantity="one">%d bagong notification</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Page %1$d</item>
+        <item quantity="one">Page %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Mga Kulay: %1$s</item>
+        <item quantity="one">Mga Kulay: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s (na) kulay</item>
+        <item quantity="one">%1$s kulay</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s (na) brush</item>
+        <item quantity="one">%1$s brush</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s (na) item</item>
+        <item quantity="one">%1$s item</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Kabuuan: %1$s</item>
+        <item quantity="one">Kabuuan: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Mga Texture: %1$s</item>
+        <item quantity="one">Mga Texture: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s (na) pag-download</item>
+        <item quantity="one">%1$s pag-download</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Hinihintay ang server (Tinantyang %1$d min)…</item>
+        <item quantity="one">Hinihintay ang server (Tinantyang %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d ang napili</item>
+        <item quantity="one">%d ang napili</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Kabuuan: %1$d</item>
+        <item quantity="one">Kabuuan: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">ng %1$d</item>
+        <item quantity="one">ng %1$d</item>
+    </plurals>
+</resources>

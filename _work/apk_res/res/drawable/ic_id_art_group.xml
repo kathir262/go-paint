@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="22.0dip" android:width="24.0dip" android:autoMirrored="true" android:viewportWidth="24.0" android:viewportHeight="22.0" xmlns:aapt="http://schemas.android.com/aapt"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <path android:fillColor="#ffffffff" android:pathData="M22.202,11.176L9.67,14.526L9.67,14.526L9.67,6.827L22.203,10.21C22.47,10.282 22.627,10.557 22.555,10.823C22.509,10.996 22.374,11.13 22.202,11.176Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.6" android:fillAlpha="0.6" android:fillType="evenOdd" />
+        <path android:fillColor="#ff8b8b8b" android:pathData="M9.67,10.963L12.481,13.774L11.365,14.072L9.67,12.377L9.67,10.963ZM9.67,7.962L14.848,13.141L13.732,13.439L9.67,9.378L9.67,7.962ZM10.285,6.993L12.224,7.516L17.215,12.508L16.099,12.806L10.285,6.993ZM14.394,8.102L16.333,8.626L19.582,11.875L18.466,12.174L14.394,8.102ZM18.503,9.212L20.442,9.735L21.949,11.242L20.833,11.541L18.503,9.212Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.6" android:fillAlpha="0.6" android:fillType="evenOdd" />
+        <path android:fillColor="@drawable/$ic_id_art_group__0" android:pathData="M22.202,11.176L9.67,14.526L9.67,14.526L9.67,6.827L22.203,10.21C22.47,10.282 22.627,10.557 22.555,10.823C22.509,10.996 22.374,11.13 22.202,11.176Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.34459665" android:fillAlpha="0.34459665" android:fillType="evenOdd" />
+        <path android:fillColor="#ffffffff" android:pathData="M-12.13,5.106C-8.571,4.829 -4.938,4.829 -1.23,5.106C2.478,5.383 6.111,5.927 9.67,6.736L9.67,14.623C5.962,15.444 2.329,15.988 -1.23,16.254C-4.789,16.52 -8.422,16.52 -12.13,16.254L-12.13,5.106Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.6" android:fillAlpha="0.6" android:fillType="nonZero" />
+        <path android:fillColor="@drawable/$ic_id_art_group__1" android:pathData="M-12.13,5.106C-8.571,4.829 -4.938,4.829 -1.23,5.106C2.478,5.383 6.111,5.927 9.67,6.736L9.67,14.623C5.962,15.444 2.329,15.988 -1.23,16.254C-4.789,16.52 -8.422,16.52 -12.13,16.254L-12.13,5.106Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.40487728" android:fillAlpha="0.40487728" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <path android:fillColor="@drawable/$ic_id_art_group__2" android:pathData="M0,-0h12v21.331h-12z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.4" android:fillAlpha="0.4" android:fillType="evenOdd" />
+    </group>
+</vector>

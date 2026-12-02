@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:start="@dimen/dimen_4dp" android:end="@dimen/dimen_4dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/default_corner_radius" />
+            <solid android:color="@color/white_10" />
+        </shape>
+    </item>
+    <item android:top="@dimen/dimen_4dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/default_corner_radius" />
+            <solid android:color="@color/white_20" />
+        </shape>
+    </item>
+</layer-list>

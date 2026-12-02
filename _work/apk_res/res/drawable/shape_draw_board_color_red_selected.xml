@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="ring" android:thicknessRatio="6.0" android:useLevel="false" android:innerRadius="@dimen/dimen_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/dimen_24dp" android:width="@dimen/dimen_24dp" />
+    <solid android:color="@color/emui_color_8" />
+</shape>

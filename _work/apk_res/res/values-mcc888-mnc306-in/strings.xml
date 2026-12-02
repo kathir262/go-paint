@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Tidak ada koneksi WLAN. Biaya penggunaan data dapat berlaku jika Anda menggunakan data seluler. Lanjutkan dengan data seluler?</string>
+    <string name="gopaint_stop_no_network">Koneksi Internet diperlukan untuk menonaktifkan layanan. Aktifkan data seluler atau hubungkan ke jaringan WLAN untuk melanjutkan.</string>
+    <string name="hiai_mobile_network_download">Tidak ada koneksi WLAN. Biaya penggunaan data dapat berlaku jika Anda mengunduh pembaruan menggunakan data seluler. Lanjutkan?</string>
+    <string name="hiai_selection_download_tip">Tidak dapat mengunduh plug-in. Aktifkan \"Perbarui otomatis melalui WLAN\" di Pengaturan > HUAWEI Assistant > Lainnya > Peningkatan pengalaman.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Pengunduhan diinterupsi. Anda tidak menggunakan jaringan WLAN. Lanjutkan pengunduhan konten praatur menggunakan data seluler (tersisa %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Unduh karya seni praatur (%1$s) untuk melihatnya. Anda tidak terhubung ke WLAN. Mengunduh sekarang dapat menimbulkan biaya data. Tetap unduh?</string>
+    <string name="preset_resource_download_msg_without_wlan">Untuk menggunakan %1$s, Anda perlu mengunduh paket praatur, yang meliputi %2$s. Anda saat ini tidak terhubung ke jaringan WLAN, sehingga biaya lalu lintas data akan dikenakan. Tetap unduh?</string>
+    <string name="rc_download_not_wifi_hint">Tidak ada koneksi WLAN. Unduh dengan data seluler?</string>
+</resources>

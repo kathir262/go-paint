@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Sin conexión WLAN. Es posible que se apliquen tarifas por uso de datos si utilizas datos móviles. ¿Continuar con datos móviles?</string>
+    <string name="gopaint_stop_no_network">Se requiere conexión a Internet para deshabilitar el servicio. Habilita los datos móviles o conéctate a una red WLAN para continuar.</string>
+    <string name="hiai_mobile_network_download">No hay conexión WLAN. Es posible que se apliquen cargos por uso de datos si descargas la actualización mediante datos móviles. ¿Deseas continuar?</string>
+    <string name="hiai_selection_download_tip">No se puede descargar el plug-in. Habilita la opción “Actualizar automáticamente vía WLAN” en Ajustes > HUAWEI Assistant > Más > Mejora de la experiencia.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Descarga interrumpida. No estás usando una red WLAN. ¿Reanudar la descarga del contenido preestablecido usando datos móviles (%1$s restante/s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Descarga las ilustraciones preestablecidas (%1$s) para verlas. No estás conectado a WLAN. Si descargas ahora, se pueden generar cargos por uso de datos. ¿Deseas descargar de todos modos?</string>
+    <string name="preset_resource_download_msg_without_wlan">Para usar %1$s, debes descargar el paquete preestablecido, que incluye %2$s. No estás conectado a ninguna red WLAN, por lo que se generarán cargos por tráfico de datos. ¿Descargar de todos modos?</string>
+    <string name="rc_download_not_wifi_hint">Sin conexión WLAN. ¿Descargar con datos móviles?</string>
+</resources>

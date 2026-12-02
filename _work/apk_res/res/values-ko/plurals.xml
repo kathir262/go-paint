@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d개 결과</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d개 결과</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. 브러시 %2$d개를 가져오지 못했습니다.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d개 브러시 가져오기 성공</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">브러시 %1$d개를 가져올 수 없습니다.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">브러시 %1$d개를 내보낼 수 없습니다.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d개 레이어</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d개의 리소스를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d일 후 삭제</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">폴더 %1$d개를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">아트워크 %1$d개를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">폴더 %1$d개를 영구적으로 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">아트워크 %1$d개를 영구적으로 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d개 이미지를 가져올 수 없습니다.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d개 이미지를 가져왔습니다.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d개 선택됨</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">설명은 %d자 이상이어야 합니다. 가능하다면 스크린샷을 추가하십시오.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">공유할 수 없습니다. %d개가 넘는 파일을 선택했습니다.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d개 항목</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d개 항목</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">새 알림 %d개</item>
+        <item quantity="one">새 알림 %d개</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d페이지</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">색상: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s개 색상</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">브러시 %1$s개</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s개 항목</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">총: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">질감: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s회 다운로드</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">서버 대기 중(예상 %1$d분)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d개 선택됨</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">총 %1$d개</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/%1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">اتصال WLAN برقرار نیست. در صورت استفاده از دادۀ تلفن همراه، ممکن است هزینۀ مصرف داده اعمال شود. با استفاده از دادۀ تلفن همراه ادامه یابد؟</string>
+    <string name="gopaint_stop_no_network">برای غیرفعال کردن سرویس، به اتصال اینترنت نیاز است. برای ادامه کار، دادۀ تلفن همراه را فعال کنید با به یک شبکۀ WLAN متصل شوید.</string>
+    <string name="hiai_mobile_network_download">اتصال WLAN برقرار نیست. اگر به‌روزرسانی را با استفاده از دادۀ تلفن همراه دانلود کنید، ممکن است مشمول هزینۀ مصرف داده شوید. ادامه می‌دهید؟</string>
+    <string name="hiai_selection_download_tip">افزایه دانلود نشد. «به‌روزرسانی خودکار از طریق WLAN» را در «تنظیمات > ‏HUAWEI Assistant > بیشتر > بهبود تجربه» فعال کنید.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">دانلود قطع شد. به شبکۀ WLAN متصل نیستید. دانلود محتوای از پیش تنظیم‌شده با استفاده از دادۀ تلفن همراه ادامه یابد (%1$s باقی مانده است)؟</string>
+    <string name="hicreate_works_resource_download_without_wlan">اثر هنری از پیش تنظیم‌شده (%1$s) را دانلود کنید تا آنها را مشاهده کنید. به WLAN متصل نیستید. اگر اکنون دانلود کنید، ممکن است منجر به تحمیل هزینه‌های داده شود. درهرصورت دانلود شود؟</string>
+    <string name="preset_resource_download_msg_without_wlan">برای استفاده از %1$s، باید بسته پیش‌فرض را دانلود کنید که شامل %2$s است. در حال حاضر به شبکه WLAN متصل نیستید، بنابراین هزینه مصرف داده محاسبه خواهد شد. به‌هرحال دانلود شود؟</string>
+    <string name="rc_download_not_wifi_hint">اتصال به WLAN برقرار نیست. با استفاده از دادۀ تلفن همراه دانلود شود؟</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.hicreate.app.workmanage.view.HomeDragLayout android:id="@id/home_drag_layout" android:background="@color/home_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/content_main" layout="@layout/content_main" />
+    <include android:id="@id/no_works_hint" layout="@layout/layout_no_works" />
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar" android:id="@id/app_bar_layout" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <RelativeLayout android:id="@id/status_bar_space" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        <com.huawei.hicreate.app.workmanage.view.MenuToolbar android:theme="@style/Theme.AppBarOverlay" android:id="@id/tool_bar" android:layout_width="fill_parent" android:layout_height="@dimen/works_home_action_bar_size" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.huawei.hicreate.app.workmanage.view.WorksDragView android:id="@id/drag_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.huawei.hicreate.app.workmanage.view.HomeDragLayout>

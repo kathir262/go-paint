@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d आइटम चुनल गेल</item>
+        <item quantity="zero">%1$d आइटम चुनल गेल</item>
+        <item quantity="one">%1$d आइटम चुनल गेल</item>
+        <item quantity="two">%1$d आइटम चुनल गेल</item>
+        <item quantity="few">%1$d आइटम चुनल गेल</item>
+        <item quantity="many">%1$d आइटम चुनल गेल</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">"विवरण आवश्यक रूप सँ %d वर्णक होयबाक चाही। यदि संभव होअय, त' स्क्रीनशॉट सभ जोड़ू।"</item>
+        <item quantity="zero">"विवरण आवश्यक रूप सँ %d वर्णक होयबाक चाही। यदि संभव होअय, त' स्क्रीनशॉट सभ जोड़ू।"</item>
+        <item quantity="one">"विवरण आवश्यक रूप सँ %d अक्षरक होयबाक चाही। यदि संभव होअय, त' स्क्रीनशॉट सभ जोड़ू।"</item>
+        <item quantity="two">"विवरण आवश्यक रूप सँ %d वर्णक होयबाक चाही। यदि संभव होअय, त' स्क्रीनशॉट सभ जोड़ू।"</item>
+        <item quantity="few">"विवरण आवश्यक रूप सँ %d वर्णक होयबाक चाही। यदि संभव होअय, त' स्क्रीनशॉट सभ जोड़ू।"</item>
+        <item quantity="many">"विवरण आवश्यक रूप सँ %d वर्णक होयबाक चाही। यदि संभव होअय, त' स्क्रीनशॉट सभ जोड़ू।"</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">पेज %1$d</item>
+        <item quantity="zero">पेज %1$d</item>
+        <item quantity="one">पेज %1$d</item>
+        <item quantity="two">पेज %1$d</item>
+        <item quantity="few">पेज %1$d</item>
+        <item quantity="many">पेज %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d मे</item>
+        <item quantity="zero">%1$d मे</item>
+        <item quantity="one">%1$d मे</item>
+        <item quantity="two">%1$d मे</item>
+        <item quantity="few">%1$d मे</item>
+        <item quantity="many">%1$d मे</item>
+    </plurals>
+</resources>

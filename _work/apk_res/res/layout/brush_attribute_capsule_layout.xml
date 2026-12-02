@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:tag="layout/brush_attribute_capsule_layout_0" android:paddingTop="@dimen/elementsMarginL" android:paddingBottom="@dimen/dimen_3dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.hicreate.app.workedit.view.widget.HiCreateSelector android:layout_gravity="center_horizontal" android:id="@id/selector" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="@string/emui_text_font_family_regular" app:indicatorColor="@color/colorSubheaderDivider" />
+</LinearLayout>

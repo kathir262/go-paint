@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d ngā otinga</item>
+        <item quantity="zero">%1$d he otinga</item>
+        <item quantity="one">%1$d te otinga</item>
+        <item quantity="two">%1$d ngā otinga</item>
+        <item quantity="few">%1$d ngā otinga</item>
+        <item quantity="many">%1$d ngā otinga</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d ngā otinga</item>
+        <item quantity="zero">%1$d ngā otinga</item>
+        <item quantity="one">%1$d te otinga</item>
+        <item quantity="two">%1$d ngā otinga</item>
+        <item quantity="few">%1$d ngā otinga</item>
+        <item quantity="many">%1$d ngā otinga</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d ngā parāhe i rahua te kawemai.</item>
+        <item quantity="zero">%1$s. %2$d ngā parāhe i rahua te kawemai.</item>
+        <item quantity="one">%1$s. %2$d te parāhe i rahua te kawemai.</item>
+        <item quantity="two">%1$s. %2$d ngā parāhe i rahua te kawemai.</item>
+        <item quantity="few">%1$s. %2$d ngā parāhe i rahua te kawemai.</item>
+        <item quantity="many">%1$s. %2$d ngā parāhe i rahua te kawemai.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">Kua %1$d ngā paraihe i tutuki pai te kawemai</item>
+        <item quantity="zero">Kua %1$d ngā paraihe i tutuki pai te kawemai</item>
+        <item quantity="one">Kua %1$d te paraihe i tutuki pai te kawemai</item>
+        <item quantity="two">Kua %1$d ngā paraihe i tutuki pai te kawemai</item>
+        <item quantity="few">Kua %1$d ngā paraihe i tutuki pai te kawemai</item>
+        <item quantity="many">Kua %1$d ngā paraihe i tutuki pai te kawemai</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Kua %1$d parāhe tē taea te kawemai.</item>
+        <item quantity="zero">Kua %1$d parāhe tē taea te kawemai.</item>
+        <item quantity="one">Kua %1$d parāhe tē taea te kawemai.</item>
+        <item quantity="two">Kua %1$d parāhe tē taea te kawemai.</item>
+        <item quantity="few">Kua %1$d parāhe tē taea te kawemai.</item>
+        <item quantity="many">Kua %1$d parāhe tē taea te kawemai.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Kua %1$d parāhe tē taea te kaweake.</item>
+        <item quantity="zero">Kua %1$d parāhe tē taea te kaweake.</item>
+        <item quantity="one">Kua %1$d parāhe tē taea te kaweake.</item>
+        <item quantity="two">Kua %1$d parāhe tē taea te kaweake.</item>
+        <item quantity="few">Kua %1$d parāhe tē taea te kaweake.</item>
+        <item quantity="many">Kua %1$d parāhe tē taea te kaweake.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d ngā apa</item>
+        <item quantity="zero">%1$d he apa</item>
+        <item quantity="one">%1$d te apa</item>
+        <item quantity="two">%1$d ngā apa</item>
+        <item quantity="few">%1$d ngā apa</item>
+        <item quantity="many">%1$d ngā apa</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Mukua ngā rauemi e %1$d?</item>
+        <item quantity="zero">Mukua ngā rauemi e %1$d?</item>
+        <item quantity="one">Mukua rauemi e %1$d?</item>
+        <item quantity="two">Mukua ngā rauemi e %1$d?</item>
+        <item quantity="few">Mukua ngā rauemi e %1$d?</item>
+        <item quantity="many">Mukua ngā rauemi e %1$d?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Kia %d rā ki te mukutanga</item>
+        <item quantity="zero">Kia %d rā ki te mukutanga</item>
+        <item quantity="one">Kia %d rā ki te mukutanga</item>
+        <item quantity="two">Kia %d rā ki te mukutanga</item>
+        <item quantity="few">Kia %d rā ki te mukutanga</item>
+        <item quantity="many">Kia %d rā ki te mukutanga</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Kia %1$d kōpaki me muku ai?</item>
+        <item quantity="zero">Kia %1$d kōpaki me muku ai?</item>
+        <item quantity="one">Kia %1$d kōpaki me muku ai?</item>
+        <item quantity="two">Kia %1$d kōpaki me muku ai?</item>
+        <item quantity="few">Kia %1$d kōpaki me muku ai?</item>
+        <item quantity="many">Kia %1$d kōpaki me muku ai?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Kia %1$d mahi toi me muku ai?</item>
+        <item quantity="zero">Kia %1$d mahi toi me muku ai?</item>
+        <item quantity="one">Kia %1$d mahi toi me muku ai?</item>
+        <item quantity="two">Kia %1$d mahi toi me muku ai?</item>
+        <item quantity="few">Kia %1$d mahi toi me muku ai?</item>
+        <item quantity="many">Kia %1$d mahi toi me muku ai?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Kia %1$d kōpaki me muku tūturu ai?</item>
+        <item quantity="zero">Kia %1$d kōpaki me muku tūturu ai?</item>
+        <item quantity="one">Kia %1$d kōpaki me muku tūturu ai?</item>
+        <item quantity="two">Kia %1$d kōpaki me muku tūturu ai?</item>
+        <item quantity="few">Kia %1$d kōpaki me muku tūturu ai?</item>
+        <item quantity="many">Kia %1$d kōpaki me muku tūturu ai?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Kia %1$d mahi toi me muku tūturu ai?</item>
+        <item quantity="zero">Kia %1$d mahi toi me muku tūturu ai?</item>
+        <item quantity="one">Kia %1$d mahi toi me muku tūturu ai?</item>
+        <item quantity="two">Kia %1$d mahi toi me muku tūturu ai?</item>
+        <item quantity="few">Kia %1$d mahi toi me muku tūturu ai?</item>
+        <item quantity="many">Kia %1$d mahi toi me muku tūturu ai?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Kāore e taea te kawemai i %2$d ngā atahanga.</item>
+        <item quantity="zero">%1$s Kāore e taea te kawemai i %2$d ngā atahanga.</item>
+        <item quantity="one">%1$s Kāore e taea te kawemai i %2$d atahanga.</item>
+        <item quantity="two">%1$s Kāore e taea te kawemai i %2$d ngā atahanga.</item>
+        <item quantity="few">%1$s Kāore e taea te kawemai i %2$d ngā atahanga.</item>
+        <item quantity="many">%1$s Kāore e taea te kawemai i %2$d ngā atahanga.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">I kawemai i %1$d ngā atahanga.</item>
+        <item quantity="zero">I kawemai i %1$d ngā atahanga.</item>
+        <item quantity="one">I kawemai i %1$d atahanga.</item>
+        <item quantity="two">I kawemai i %1$d ngā atahanga.</item>
+        <item quantity="few">I kawemai i %1$d ngā atahanga.</item>
+        <item quantity="many">I kawemai i %1$d ngā atahanga.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">E %1$d ngā tuemi i tīpakohia</item>
+        <item quantity="zero">E %1$d ngā tuemi i tīpakohia</item>
+        <item quantity="one">%1$d te tuemi i tīpakohia</item>
+        <item quantity="two">E %1$d ngā tuemi i tīpakohia</item>
+        <item quantity="few">E %1$d ngā tuemi i tīpakohia</item>
+        <item quantity="many">E %1$d ngā tuemi i tīpakohia</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Me %d pūāhua te roa o te whakaahuatanga i te itinga rawa. Tāpirihia ngā tirohangamata mēnā ka taea.</item>
+        <item quantity="zero">Me %d pūāhua te roa o te whakaahuatanga i te itinga rawa. Tāpirihia ngā tirohangamata mēnā ka taea.</item>
+        <item quantity="one">Me %d pūāhua te roa o te whakaahuatanga i te itinga rawa. Tāpirihia ngā tirohangamata mēnā ka taea.</item>
+        <item quantity="two">Me %d pūāhua te roa o te whakaahuatanga i te itinga rawa. Tāpirihia ngā tirohangamata mēnā ka taea.</item>
+        <item quantity="few">Me %d pūāhua te roa o te whakaahuatanga i te itinga rawa. Tāpirihia ngā tirohangamata mēnā ka taea.</item>
+        <item quantity="many">Me %d pūāhua te roa o te whakaahuatanga i te itinga rawa. Tāpirihia ngā tirohangamata mēnā ka taea.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Tē taea te tiri. Neke atu i te %d kōnae kua tīpakohia.</item>
+        <item quantity="zero">Tē taea te tiri. Neke atu i te %d kōnae kua tīpakohia.</item>
+        <item quantity="one">Tē taea te tiri. Neke atu i te %d kōnae kua tīpakohia.</item>
+        <item quantity="two">Tē taea te tiri. Neke atu i te %d kōnae kua tīpakohia.</item>
+        <item quantity="few">Tē taea te tiri. Neke atu i te %d kōnae kua tīpakohia.</item>
+        <item quantity="many">Tē taea te tiri. Neke atu i te %d kōnae kua tīpakohia.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d ngā tuemi</item>
+        <item quantity="zero">%d ngā tuemi</item>
+        <item quantity="one">%d te tuemi</item>
+        <item quantity="two">%d ngā tuemi</item>
+        <item quantity="few">%d ngā tuemi</item>
+        <item quantity="many">%d ngā tuemi</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d ngā tuemi</item>
+        <item quantity="zero">%d he tuemi</item>
+        <item quantity="one">%d te tuemi</item>
+        <item quantity="two">%d ngā tuemi</item>
+        <item quantity="few">%d ngā tuemi</item>
+        <item quantity="many">%d ngā tuemi</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Whārangi %1$d</item>
+        <item quantity="zero">Whārangi %1$d</item>
+        <item quantity="one">Whārangi %1$d</item>
+        <item quantity="two">Whārangi %1$d</item>
+        <item quantity="few">Whārangi %1$d</item>
+        <item quantity="many">Whārangi %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Ngā tae: %1$s</item>
+        <item quantity="zero">Ngā tae: %1$s</item>
+        <item quantity="one">Ngā tae: %1$s</item>
+        <item quantity="two">Ngā tae: %1$s</item>
+        <item quantity="few">Ngā tae: %1$s</item>
+        <item quantity="many">Ngā tae: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s ngā tae</item>
+        <item quantity="zero">%1$s ngā tae</item>
+        <item quantity="one">%1$s tae</item>
+        <item quantity="two">%1$s ngā tae</item>
+        <item quantity="few">%1$s ngā tae</item>
+        <item quantity="many">%1$s ngā tae</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s ngā parāhe</item>
+        <item quantity="zero">%1$s ngā parāhe</item>
+        <item quantity="one">%1$s parāhe</item>
+        <item quantity="two">%1$s ngā parāhe</item>
+        <item quantity="few">%1$s ngā parāhe</item>
+        <item quantity="many">%1$s ngā parāhe</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s ngā tuemi</item>
+        <item quantity="zero">%1$s ngā tuemi</item>
+        <item quantity="one">%1$s tuemi</item>
+        <item quantity="two">%1$s ngā tuemi</item>
+        <item quantity="few">%1$s ngā tuemi</item>
+        <item quantity="many">%1$s ngā tuemi</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Tapeke: %1$s</item>
+        <item quantity="zero">Tapeke: %1$s</item>
+        <item quantity="one">Tapeke: %1$s</item>
+        <item quantity="two">Tapeke: %1$s</item>
+        <item quantity="few">Tapeke: %1$s</item>
+        <item quantity="many">Tapeke: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Ngā kanokano: %1$s</item>
+        <item quantity="zero">Ngā kanokano: %1$s</item>
+        <item quantity="one">Ngā kanokano: %1$s</item>
+        <item quantity="two">Ngā kanokano: %1$s</item>
+        <item quantity="few">Ngā kanokano: %1$s</item>
+        <item quantity="many">Ngā kanokano: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s ngā tikiake</item>
+        <item quantity="zero">%1$s ngā tikiake</item>
+        <item quantity="one">%1$s tikiake</item>
+        <item quantity="two">%1$s ngā tikiake</item>
+        <item quantity="few">%1$s ngā tikiake</item>
+        <item quantity="many">%1$s ngā tikiake</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">E tāria ana te tūmau (%1$d meneti whakatautata)…</item>
+        <item quantity="zero">E tāria ana te tūmau (%1$d meneti whakatautata)…</item>
+        <item quantity="one">E tāria ana te tūmau (%1$d meneti whakatautata)…</item>
+        <item quantity="two">E tāria ana te tūmau (%1$d meneti whakatautata)…</item>
+        <item quantity="few">E tāria ana te tūmau (%1$d meneti whakatautata)…</item>
+        <item quantity="many">E tāria ana te tūmau (%1$d meneti whakatautata)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Kua %d tīpakonga</item>
+        <item quantity="zero">Kua %d tīpakonga</item>
+        <item quantity="one">Kua %d tīpakonga</item>
+        <item quantity="two">Kua %d tīpakonga</item>
+        <item quantity="few">Kua %d tīpakonga</item>
+        <item quantity="many">Kua %d tīpakonga</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Tapeke: %1$d</item>
+        <item quantity="zero">Tapeke: %1$d</item>
+        <item quantity="one">Tapeke: %1$d</item>
+        <item quantity="two">Tapeke: %1$d</item>
+        <item quantity="few">Tapeke: %1$d</item>
+        <item quantity="many">Tapeke: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">o te %1$d</item>
+        <item quantity="zero">o te %1$d</item>
+        <item quantity="one">o te %1$d</item>
+        <item quantity="two">o te %1$d</item>
+        <item quantity="few">o te %1$d</item>
+        <item quantity="many">o te %1$d</item>
+    </plurals>
+</resources>

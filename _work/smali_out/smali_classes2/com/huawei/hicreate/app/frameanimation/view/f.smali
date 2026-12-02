@@ -1,0 +1,42 @@
+.class public final synthetic Lcom/huawei/hicreate/app/frameanimation/view/f;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/huawei/hicreate/app/workedit/view/widget/HiCreateSelector$OnTabSelectListener;
+
+
+# static fields
+.field public static final synthetic a:Lcom/huawei/hicreate/app/frameanimation/view/f;
+
+
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/huawei/hicreate/app/frameanimation/view/f;
+
+    invoke-direct {v0}, Lcom/huawei/hicreate/app/frameanimation/view/f;-><init>()V
+
+    sput-object v0, Lcom/huawei/hicreate/app/frameanimation/view/f;->a:Lcom/huawei/hicreate/app/frameanimation/view/f;
+
+    return-void
+.end method
+
+.method private synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final n(IZ)V
+    .locals 0
+
+    invoke-static {p1, p2}, Lcom/huawei/hicreate/app/frameanimation/view/FrameSettingsPopup;->c(IZ)V
+
+    return-void
+.end method

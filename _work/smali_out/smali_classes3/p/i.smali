@@ -1,0 +1,38 @@
+.class public final synthetic Lp/i;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/util/function/Predicate;
+
+
+# instance fields
+.field public final synthetic a:Lcom/huawei/hicreate/nativelib/dataengine/FolderModel;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/huawei/hicreate/nativelib/dataengine/FolderModel;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lp/i;->a:Lcom/huawei/hicreate/nativelib/dataengine/FolderModel;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final test(Ljava/lang/Object;)Z
+    .locals 0
+
+    iget-object p0, p0, Lp/i;->a:Lcom/huawei/hicreate/nativelib/dataengine/FolderModel;
+
+    check-cast p1, Lcom/huawei/hicreate/nativelib/dataengine/WorksModel;
+
+    invoke-static {p0, p1}, Lcom/huawei/hicreate/app/workmanage/data/viewmodel/HomeModel;->s(Lcom/huawei/hicreate/nativelib/dataengine/FolderModel;Lcom/huawei/hicreate/nativelib/dataengine/WorksModel;)Z
+
+    move-result p0
+
+    return p0
+.end method

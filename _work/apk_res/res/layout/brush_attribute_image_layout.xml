@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_image_container" android:tag="layout/brush_attribute_image_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/brush_child_name_checked" android:id="@id/tv_title" android:tag="binding_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:id="@id/split_view" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_image" android:tag="binding_2" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/shape_shape_source_default_image" />
+        <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorAccent" android:id="@id/tv_text" android:tag="binding_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/brush_detail_edit" />
+    </LinearLayout>
+    <huawei.android.widget.ImageView android:id="@id/source_image" android:tag="binding_4" android:background="@drawable/brush_image_popup_content_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_brush_sizes_preview_width" android:layout_marginTop="@dimen/dimen_7dp" android:src="@drawable/shape_shape_source_default_image" />
+    <View android:id="@id/blanc_view" android:background="@color/white_10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_0.5dp" android:layout_marginTop="@dimen/elementsMarginM" />
+</LinearLayout>

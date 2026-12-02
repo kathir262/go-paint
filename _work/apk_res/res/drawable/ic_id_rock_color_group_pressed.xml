@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="22.0dip" android:width="24.0dip" android:autoMirrored="true" android:viewportWidth="24.0" android:viewportHeight="22.0" xmlns:aapt="http://schemas.android.com/aapt"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffc7c7c7" android:pathData="M12.991,12.216l10.031,-0.216l0,3.728l-10.031,-0.728z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_rock_color_group_pressed__0" android:pathData="M12.991,12.216l10.031,-0.216l0,3.728l-10.031,-0.728z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.49411792" android:fillAlpha="0.49411792" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffc7c7c7" android:pathData="M12.991,9.001l10.031,-0.216l0,3.232l-10.031,-0.232z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_rock_color_group_pressed__1" android:pathData="M12.991,9.001l10.031,-0.216l0,3.232l-10.031,-0.232z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.49411792" android:fillAlpha="0.49411792" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffc7c7c7" android:pathData="M12.991,5.819l10.031,-0.819l0,3.834l-10.031,-0.232z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_rock_color_group_pressed__2" android:pathData="M12.991,5.819l10.031,-0.819l0,3.834l-10.031,-0.232z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.49411792" android:fillAlpha="0.49411792" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffffffff" android:pathData="M-4,5.686l17.079,0l0,3.182l-17.079,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillAlpha="0.9" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffffffff" android:pathData="M-11,8.868l24.079,0l0,3.182l-24.079,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillAlpha="0.9" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffffffff" android:pathData="M-4,12.05l17.079,0l0,3.182l-17.079,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillAlpha="0.9" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_rock_color_group_pressed__3" android:pathData="M-4,5.686l17.079,0l0,3.182l-17.079,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_rock_color_group_pressed__4" android:pathData="M-11,8.868l24.079,0l0,3.182l-24.079,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_rock_color_group_pressed__5" android:pathData="M-4,12.05l17.079,0l0,3.182l-17.079,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+</vector>

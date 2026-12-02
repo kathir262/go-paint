@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/elementsMarginS1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/title_back" android:background="@drawable/shape_icon_around_background" android:padding="@dimen/elementsMarginTiny" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:src="@drawable/ic_back" android:layout_marginStart="@dimen/elementsMarginS" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/textColorPrimary" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/front_onion_skins_color" android:layout_marginStart="@dimen/elementsMarginS" />
+</LinearLayout>

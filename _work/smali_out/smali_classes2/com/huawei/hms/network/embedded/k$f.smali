@@ -1,0 +1,30 @@
+.class public final Lcom/huawei/hms/network/embedded/k$f;
+.super Ljava/lang/Object;
+.source ""
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/huawei/hms/network/embedded/k;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "f"
+.end annotation
+
+
+# static fields
+.field public static final a:Ljava/lang/String; = "serial"
+
+.field public static final b:Ljava/lang/String; = "none"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

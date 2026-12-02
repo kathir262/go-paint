@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN සම්බන්ධතාවයක් නැත. ඔබ ජංගම දත්ත භාවිතා කරන්නේ නම් දත්ත භාවිත ගාස්තු අදාළ වීමට ඉඩ ඇත. ජංගම දත්ත සමගින් ඉදිරියට යන්න ද?</string>
+    <string name="gopaint_stop_no_network">සේවාව අක්‍රිය කිරීමට අන්තර්ජාල සම්බන්ධතාවයක් අවශ්‍ය වේ. ඉදිරියට යාමට ජංගම දත්ත සක්‍රිය කරන්න නැතහොත් WLAN ජාලයකට සම්බන්ධ කරන්න.</string>
+    <string name="hiai_mobile_network_download">WLAN සම්බන්ධතාවයක් නොමැත. ඔබ ජංගම දත්ත භාවිතයෙන් යාවත්කාලය බාගතහොත් දත්ත භාවිත ගාස්තු අදාළවීමට ඉඩ ඇත. ඉදිරියට යන්න ද?</string>
+    <string name="hiai_selection_download_tip">ප්ලගිනය බාගැනීමට නොහැක. සැකසුම් > HUAWEI Assistant > තවත් > අත්දැකීම වැඩිදියුණු කිරීම තුළ \"WLAN හරහා ස්වයංක්‍රීයව යාවත් කරන්න\" සක්‍රිය කරන්න.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">බාගැනීමට බාධා විය. ඔබ WLAN ජාලයක නොසිටී. ජංගම දත්ත භාවිතා කර පෙර ස්ථාපිත අන්තර්ගතය (%1$s ඉතිරි වී ඇත) බාගැනීම නැවත පටන් ගන්න ද?</string>
+    <string name="hicreate_works_resource_download_without_wlan">පෙර ස්ථාපිත කලා කෘතිය (%1$s) බැලීමට ඒවා බාගන්න. ඔබ WLAN වෙත සම්බන්ධ වී නැත. දැන් බාගැනීමෙන් දත්ත ගාස්තු ගෙවීමට සිදු වීමට ඉඩ ඇත. කෙසේ වෙතත් බාගන්න ද?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s භාවිත කිරීමට, ඔබ %2$s ඇතුළත් පෙර ස්ථාපිත පැකේජය බාගන්නට අවශ්‍ය වේ. ඔබ වර්තමානයේ WLAN ජාලයකට සම්බන්ධ වී නොසිටී, එබැවින් දත්ත ගමනාගමන ගාස්තු අය කෙරෙනු ඇත. කෙසේවුවත් බාගන්න ද?</string>
+    <string name="rc_download_not_wifi_hint">WLAN සම්බන්ධතාවයක් නැත. ජංගම දත්ත මගින් බාගන්න ද?</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/layout_feather_popup_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwbubblelayout.widget.HwBubbleLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:hwArrowDirection="bottom" app:hwBubbleColor="@color/selector_view_popup_bg">
+        <LinearLayout android:orientation="vertical" android:layout_width="@dimen/selection_feather_width" android:layout_height="wrap_content">
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/sb_feathering" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="@dimen/selection_feather_bar_height" android:layout_marginBottom="@dimen/elementsMarginTiny" android:layout_marginHorizontal="@dimen/elementsMarginS" app:max="100" app:min="0" app:progressType="Percent" app:title="@string/selection_feathering" />
+        </LinearLayout>
+    </com.huawei.uikit.hwbubblelayout.widget.HwBubbleLayout>
+</FrameLayout>

@@ -1,0 +1,204 @@
+.class public Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+.super Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$CommonLocalModifyBuilder;
+.source "EntitiesCommonBuilder.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "LocalUpdateBuilder"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$CommonLocalModifyBuilder;-><init>(Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$1;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic build()Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonOperation$EntitiesCommonModifyOperation;
+    .locals 0
+
+    invoke-super {p0}, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonModifyBuilder;->build()Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonOperation$EntitiesCommonModifyOperation;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method protected setArgs()V
+    .locals 1
+
+    const-string v0, "local"
+
+    iput-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mArgs:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public setCallingUid(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsEntitiesMetadataBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsEntitiesMetadata$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsEntitiesMetadata$Builder;->setCallingUid(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsEntitiesMetadata$Builder;
+
+    return-object p0
+.end method
+
+.method public setEncryptMode(I)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsControlsBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;->setEncryptedMode(I)Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;
+
+    return-object p0
+.end method
+
+.method public setExSpecialJson(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setExSpecialJson(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setExkey1(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setExkey1(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setExkey2(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setExkey2(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setExkey3(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setExkey3(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setExtensionControlsJson(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsControlsBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;->setExtensionJson(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;
+
+    return-object p0
+.end method
+
+.method public setExtensionValueJson(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsDataValues:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$IdsDataValues;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$IdsDataValues;->setExtensionJson(Ljava/lang/String;)V
+
+    return-object p0
+.end method
+
+.method public setKey(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setKey(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setLang(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setLang(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setLocation(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setLocation(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method protected setMethod()V
+    .locals 1
+
+    const-string v0, "ids_kv_local_update"
+
+    iput-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mMethod:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public setOwnerId(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$AbsCommonBuilder;->mEntitiesCommonKeysBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;->setOwnerId(Ljava/lang/String;)Lcom/huawei/hiai/pdk/dataservice/IdsMainData$EntitiesCommonKeys$Builder;
+
+    return-object p0
+.end method
+
+.method public setTtlTime(J)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsControlsBuilder:Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;
+
+    invoke-virtual {v0, p1, p2}, Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;->setTTL(J)Lcom/huawei/hiai/pdk/dataservice/IdsControls$Builder;
+
+    return-object p0
+.end method
+
+.method public setValue(Ljava/lang/String;I)Lcom/huawei/hiai/pdk/dataservice/kv/impl/EntitiesCommonBuilder$LocalUpdateBuilder;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsDataValues:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$IdsDataValues;
+
+    invoke-virtual {v0, p1}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$IdsDataValues;->setValue(Ljava/lang/String;)V
+
+    .line 2
+    iget-object p1, p0, Lcom/huawei/hiai/pdk/dataservice/kv/BaseBuilder;->mIdsDataValues:Lcom/huawei/hiai/pdk/dataservice/IdsMainData$IdsDataValues;
+
+    invoke-virtual {p1, p2}, Lcom/huawei/hiai/pdk/dataservice/IdsMainData$IdsDataValues;->setDataVersion(I)V
+
+    return-object p0
+.end method

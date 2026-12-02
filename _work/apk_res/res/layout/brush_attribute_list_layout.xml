@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/blend_mode_layout" android:tag="layout/brush_attribute_list_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorSecondary" android:gravity="center_vertical" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" />
+    <huawei.android.widget.ImageView android:id="@id/tips" android:tag="binding_2" android:layout_width="@dimen/iconSizeNormal" android:layout_height="@dimen/icon_width_less" android:src="@drawable/ic_public_help" android:paddingStart="@dimen/elementsMarginS" android:paddingEnd="@dimen/elementsMarginS" />
+    <View android:layout_width="0.0dip" android:layout_height="@dimen/dimen_1dp" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/belong_layout" android:tag="binding_3" android:background="@drawable/brush_belong_group_bg_selector" android:layout_width="@dimen/dimen_edit_mode_width" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/elementsMarginL" android:paddingVertical="@dimen/elementsMarginS">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorPrimary" android:gravity="end" android:id="@id/mode_text" android:layout_width="@dimen/dimen_edit_mode_text_width" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginEnd="@dimen/elementsMarginS" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/belong_arrow" android:background="@drawable/ic_public_spinner" android:layout_width="@dimen/dimen_12dp" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+# --- Files over GitHub's 100 MB hard limit — cannot be pushed ---
+# The input/output APKs (~210 MB each) stay local; the built APK is distributed
+# via MediaFire (see the Android Art Club site).
+*.apk
+base_patched.apk*
+
+# jadx decompiler — third-party tool, >100 MB. Get it from github.com/skylot/jadx
+_work/tools/jadx/
+_work/tools/jadx.zip
+
+# build output & temp dirs
+**/tmp_build/
+**/old_builds/

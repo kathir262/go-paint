@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d resultat</item>
+        <item quantity="one">%1$d resultat</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d resultat</item>
+        <item quantity="one">%1$d resultat</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Det gick inte att importera %2$d penslar.</item>
+        <item quantity="one">%1$s. Det gick inte att importera %2$d pensel.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d penslar importerade</item>
+        <item quantity="one">%1$d pensel importerad</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Kan inte importera %1$d penslar.</item>
+        <item quantity="one">Kan inte importera %1$d pensel.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Kan inte exportera %1$d penslar.</item>
+        <item quantity="one">Kan inte exportera %1$d pensel.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d lager</item>
+        <item quantity="one">%1$d lager</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Vill du radera %1$d resurser?</item>
+        <item quantity="one">Vill du radera %1$d resurs?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Raderas om %d dagar</item>
+        <item quantity="one">Raderas om %d dag</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Vill du radera %1$d mappar?</item>
+        <item quantity="one">Vill du radera %1$d mapp?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Vill du radera %1$d konstverk?</item>
+        <item quantity="one">Vill du radera %1$d konstverk?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Vill du radera %1$d mappar permanent?</item>
+        <item quantity="one">Vill du radera %1$d mapp permanent?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Vill du radera %1$d konstverk permanent?</item>
+        <item quantity="one">Vill du radera %1$d konstverk permanent?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Kan inte importera %2$d bilder.</item>
+        <item quantity="one">%1$s Kan inte importer %2$d bild.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Importerade %1$d bilder.</item>
+        <item quantity="one">Importerade %1$d bild.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d objekt har valts</item>
+        <item quantity="one">%1$d objekt har valts</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Beskrivningen måste vara minst %d tecken lång. Lägg till skärmdumpar om det går.</item>
+        <item quantity="one">Beskrivningen måste vara minst %d tecken lång. Lägg till skärmdumpar om det går.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Kan inte dela. Fler än %d filer valda.</item>
+        <item quantity="one">Kan inte dela. Fler än %d fil valda.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d objekt</item>
+        <item quantity="one">%d objekt</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d objekt</item>
+        <item quantity="one">%d objekt</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nya aviseringar</item>
+        <item quantity="one">%d ny avisering</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Sida %1$d</item>
+        <item quantity="one">Sida %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Färger: %1$s</item>
+        <item quantity="one">Färger: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s färger</item>
+        <item quantity="one">%1$s färg</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s penslar</item>
+        <item quantity="one">%1$s pensel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s objekt</item>
+        <item quantity="one">%1$s objekt</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Totalt: %1$s</item>
+        <item quantity="one">Totalt: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Texturer: %1$s</item>
+        <item quantity="one">Texturer: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s nedladdningar</item>
+        <item quantity="one">%1$s nedladdning</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Väntar på server (ca %1$d min) …</item>
+        <item quantity="one">Väntar på server (ca %1$d min) …</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d valda</item>
+        <item quantity="one">%d vald</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Totalt: %1$d</item>
+        <item quantity="one">Totalt: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">av %1$d</item>
+        <item quantity="one">av %1$d</item>
+    </plurals>
+</resources>

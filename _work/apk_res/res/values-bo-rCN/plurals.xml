@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">ཁྲ་རིས་རྐང་ %1$d རྙེད།</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">གཟུགས་དབྱིབས་རྐང་ %1$d རྙེད།</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s པིར་རྐང་ %2$d འདྲེན་འཇུག་བྱེད་མ་ཐུབ།</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">པིར་རྐང་ %1$d འདྲེན་འཇུག་བྱེད་ཐུབ་སོང་།</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">པིར་རྐང་ %1$d འདྲེན་འཇུག་བྱེད་མ་ཐུབ།</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">པིར་རྐང་ %1$d ཕྱིར་འདྲེན་བྱེད་མ་ཐུབ།</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">བང་རིམ་ %1$d</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">ཐོན་ཁུངས་ %1$d སུབ་ཀྱི་ཡིན་ནམ།</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">ཉིན་ %d</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">ཡིག་ཁུག་ %1$d སུབ་ཀྱི་ཡིན་ནམ།</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">བརྩམས་ཆོས་ %1$d སུབ་ཀྱི་ཡིན་ནམ།</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">བདམས་པའི་ཡིག་ཁུག་ %1$d གཏན་ནས་བསུབ་ཅིང་ནམ་ཡང་སླར་གསོ་བྱེད་མི་ཐུབ། བསུབ་རྒྱུ་གཏན་འཁེལ་ཡིན་ནམ།</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">བདམས་པའི་བརྩམས་ཆོས་ %1$d གཏན་ནས་བསུབ་ཅིང་ནམ་ཡང་སླར་གསོ་བྱེད་མི་ཐུབ། བསུབ་རྒྱུ་གཏན་འཁེལ་ཡིན་ནམ།</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s པར་རིས་ %2$d འདྲེན་འཇུག་བྱེད་མ་ཐུབ།</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">པར་རིས་ %1$d འདྲེན་འཇུག་བྱེད་ཐུབ་སོང་།</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">རྣམ་གྲངས་ %1$d བདམ་ཟིན།</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">ཉུང་མཐར་ཡང་ཡིག་འབྲུ་ %d བཀོལ་ནས་གནད་དོན་བརྗོད་པ་མ་ཟད་བཅད་པར་སྣོན་རོགས་གནང་། དེ་གནད་དོན་མགྱོགས་མྱུར་ངང་ཐག་གཅོད་པར་ཕན་པ་ཡིན།</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">ཡིག་ཆ %d ལས་བརྒལ་བས། གནས་སྐབས་སུ་མཉམ་སྤྱོད་བྱ་རྒྱུར་རྒྱབ་སྐྱོར་མི་བྱེད།</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">རྣམ་གྲངས་ %d</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">ཁྱོན་བསྡོམས་ཤོག་གྲངས་ %d</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">ངོས་ %1$d པ།</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">ཁ་དོག་ཁ་གྲངས། : %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">ཁ་དོག་ %1$s</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">རྐང་ %1$s</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">ཐིག་ཟིན་ཤོག་ལྷེ་ %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">ཤོག་རིས་ཤོག་ལྷེ་ %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">ཐེངས་ %1$s ཕབ་ལེན་བྱས།</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">རུ་སྒྲིག་བཞིན་ཡོད། སྐར་མ་ %1$d ཙམ་སྒུག་དགོས།</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d བདམས་ཟིན།</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">ཁྱོན་བསྡོམས་བརྩམས་ཆོས་ %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">ཁྱོན་ངོས་ %1$d ཡོད།</item>
+    </plurals>
+</resources>

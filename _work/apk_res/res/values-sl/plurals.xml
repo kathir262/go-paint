@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d rezultatov</item>
+        <item quantity="one">%1$d rezultat</item>
+        <item quantity="two">%1$d rezultata</item>
+        <item quantity="few">%1$d rezultati</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d rezultatov</item>
+        <item quantity="one">%1$d rezultat</item>
+        <item quantity="two">%1$d rezultata</item>
+        <item quantity="few">%1$d rezultati</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Uvoz %2$d čopičev ni uspel.</item>
+        <item quantity="one">%1$s. Uvoz %2$d čopiča ni uspel.</item>
+        <item quantity="two">%1$s. Uvoz %2$d čopičev ni uspel.</item>
+        <item quantity="few">%1$s. Uvoz %2$d čopičev ni uspel.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d čopičev je uspešno uvoženih</item>
+        <item quantity="one">%1$d čopič je uspešno uvožen</item>
+        <item quantity="two">%1$d čopiča sta uspešno uvožena</item>
+        <item quantity="few">%1$d čopiči so uspešno uvoženi</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Ni mogoče uvoziti %1$d čopičev.</item>
+        <item quantity="one">Ni mogoče uvoziti %1$d čopiča.</item>
+        <item quantity="two">Ni mogoče uvoziti %1$d čopičev.</item>
+        <item quantity="few">Ni mogoče uvoziti %1$d čopičev.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Ni mogoče izvoziti %1$d čopičev.</item>
+        <item quantity="one">Ni mogoče izvoziti %1$d čopiča.</item>
+        <item quantity="two">Ni mogoče izvoziti %1$d čopičev.</item>
+        <item quantity="few">Ni mogoče izvoziti %1$d čopičev.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d plasti</item>
+        <item quantity="one">%1$d plast</item>
+        <item quantity="two">%1$d plasti</item>
+        <item quantity="few">%1$d plasti</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Želite izbrisati %1$d virov?</item>
+        <item quantity="one">Želite izbrisati %1$d vir?</item>
+        <item quantity="two">Želite izbrisati %1$d vira?</item>
+        <item quantity="few">Želite izbrisati %1$d vire?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dni do izbrisa</item>
+        <item quantity="one">%d dan do izbrisa</item>
+        <item quantity="two">%d dneva do izbrisa</item>
+        <item quantity="few">%d dnevi do izbrisa</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Ali želite izbrisati %1$d map?</item>
+        <item quantity="one">Ali želite izbrisati %1$d mapo?</item>
+        <item quantity="two">Ali želite izbrisati %1$d mapi?</item>
+        <item quantity="few">Ali želite izbrisati %1$d mape?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Ali želite izbrisati %1$d umetnin?</item>
+        <item quantity="one">Ali želite izbrisati %1$d umetnino?</item>
+        <item quantity="two">Ali želite izbrisati %1$d umetnini?</item>
+        <item quantity="few">Ali želite izbrisati %1$d umetnine?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Ali želite trajno izbrisati %1$d map?</item>
+        <item quantity="one">Ali želite trajno izbrisati %1$d mapo?</item>
+        <item quantity="two">Ali želite trajno izbrisati %1$d mapi?</item>
+        <item quantity="few">Ali želite trajno izbrisati %1$d mape?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Ali želite trajno izbrisati %1$d umetnin?</item>
+        <item quantity="one">Ali želite trajno izbrisati %1$d umetnino?</item>
+        <item quantity="two">Ali želite trajno izbrisati %1$d umetnini?</item>
+        <item quantity="few">Ali želite trajno izbrisati %1$d umetnine?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Uvoz %2$d slik ni uspel.</item>
+        <item quantity="one">%1$s Uvoz %2$d slike ni uspel.</item>
+        <item quantity="two">%1$s Uvoz %2$d slik ni uspel.</item>
+        <item quantity="few">%1$s Uvoz %2$d slik ni uspel.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Uvoženih je %1$d slik.</item>
+        <item quantity="one">Uvožena je %1$d slika.</item>
+        <item quantity="two">Uvoženi sta %1$d sliki.</item>
+        <item quantity="few">Uvožene so %1$d slike.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Izbranih je %1$d elementov</item>
+        <item quantity="one">Izbran je %1$d element</item>
+        <item quantity="two">Izbrana sta %1$d elementa</item>
+        <item quantity="few">Izbrani so %1$d elementi</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Opis mora imeti vsaj %d znakov. Če je mogoče, dodajte posnetke zaslona.</item>
+        <item quantity="one">Opis mora imeti vsaj %d znak. Če je mogoče, dodajte posnetke zaslona.</item>
+        <item quantity="two">Opis mora imeti vsaj %d znaka. Če je mogoče, dodajte posnetke zaslona.</item>
+        <item quantity="few">Opis mora imeti vsaj %d znake. Če je mogoče, dodajte posnetke zaslona.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Skupna raba ni mogoča. Izbranih je več kot %d datotek.</item>
+        <item quantity="one">Skupna raba ni mogoča. Izbrana je več kot %d datoteka.</item>
+        <item quantity="two">Skupna raba ni mogoča. Izbrani sta več kot %d datoteki.</item>
+        <item quantity="few">Skupna raba ni mogoča. Izbrane so več kot %d datoteke.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementov</item>
+        <item quantity="one">%d element</item>
+        <item quantity="two">%d elementa</item>
+        <item quantity="few">%d elementi</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementov</item>
+        <item quantity="one">%d element</item>
+        <item quantity="two">%d elementa</item>
+        <item quantity="few">%d elementi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d novih obvestil</item>
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Stran %1$d</item>
+        <item quantity="one">Stran %1$d</item>
+        <item quantity="two">Stran %1$d</item>
+        <item quantity="few">Stran %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Barve: %1$s</item>
+        <item quantity="one">Barve: %1$s</item>
+        <item quantity="two">Barve: %1$s</item>
+        <item quantity="few">Barve: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s barv</item>
+        <item quantity="one">%1$s barva</item>
+        <item quantity="two">%1$s barvi</item>
+        <item quantity="few">%1$s barve</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s čopičev</item>
+        <item quantity="one">%1$s čopič</item>
+        <item quantity="two">%1$s čopiča</item>
+        <item quantity="few">%1$s čopiči</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementov</item>
+        <item quantity="one">%1$s element</item>
+        <item quantity="two">%1$s elementa</item>
+        <item quantity="few">%1$s elementi</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Skupno: %1$s</item>
+        <item quantity="one">Skupno: %1$s</item>
+        <item quantity="two">Skupno: %1$s</item>
+        <item quantity="few">Skupno: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Teksture: %1$s</item>
+        <item quantity="one">Teksture: %1$s</item>
+        <item quantity="two">Teksture: %1$s</item>
+        <item quantity="few">Teksture: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s prenesenih</item>
+        <item quantity="one">%1$s prenesen</item>
+        <item quantity="two">%1$s prenesena</item>
+        <item quantity="few">%1$s preneseni</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Čakanje na strežnik (pribl. %1$d min) …</item>
+        <item quantity="one">Čakanje na strežnik (pribl. %1$d min) …</item>
+        <item quantity="two">Čakanje na strežnik (pribl. %1$d min) …</item>
+        <item quantity="few">Čakanje na strežnik (pribl. %1$d min) …</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d izbranih</item>
+        <item quantity="one">%d izbran</item>
+        <item quantity="two">%d izbrana</item>
+        <item quantity="few">%d izbrani</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Skupno: %1$d</item>
+        <item quantity="one">Skupno: %1$d</item>
+        <item quantity="two">Skupno: %1$d</item>
+        <item quantity="few">Skupno: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">od %1$d</item>
+        <item quantity="one">od %1$d</item>
+        <item quantity="two">od %1$d</item>
+        <item quantity="few">od %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.uikit.hwbubblelayout.widget.HwBubbleLayout android:id="@id/filter_noise_bubble_layout" android:tag="layout/filter_noise_channel_selector_0" android:layout_width="wrap_content" android:layout_height="wrap_content" app:hwArrowDirection="bottom" app:hwArrowPositionCenter="false" app:hwBubbleColor="@color/filter_noise_channels_window" app:hwColumnEnabled="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/overlay_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_5dp">
+            <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorPrimary" android:id="@id/channels_overlay" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/additive" android:layout_weight="1.0" />
+            <com.huawei.uikit.hwswitch.widget.HwSwitch android:id="@id/overlay_switch" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Widget.Emui.HwSwitch.Dark" />
+        </LinearLayout>
+        <View android:id="@id/download_video_line" android:background="@color/listDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/plural_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_5dp">
+            <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorPrimary" android:id="@id/plural_selector" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/multi" android:layout_weight="1.0" />
+            <com.huawei.uikit.hwswitch.widget.HwSwitch android:enabled="true" android:id="@id/plural_switch" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Widget.Emui.HwSwitch.Dark" />
+        </LinearLayout>
+    </LinearLayout>
+</com.huawei.uikit.hwbubblelayout.widget.HwBubbleLayout>

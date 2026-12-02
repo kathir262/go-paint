@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">کوئی WLAN کنکشن نہیں۔ اگر آپ موبائل ڈیٹا استعمال کرتے ہیں تو ڈیٹا کے استعمال کی فیس لاگو ہو سکتی ہے۔ موبائل ڈیٹا کے ساتھ جاری رکھیں؟</string>
+    <string name="gopaint_stop_no_network">سروس کو غیر فعال کرنے کے لیے انٹرنیٹ کنکشن درکار ہے۔ جاری رکھنے کے لیے موبائل ڈیٹا فعال کریں یا WLAN نیٹ ورک سے مربوط ہوں۔</string>
+    <string name="hiai_mobile_network_download">کوئی WLAN کنیکشن نہیں ہے۔ اگر آپ موبائل ڈیٹا کا استعمال کر کے اپ ڈیٹ ڈاؤن لوڈ کرتے ہیں تو ڈیٹا کے استعمال کی فیس لاگو ہو سکتی ہے۔ جاری رکھیں؟</string>
+    <string name="hiai_selection_download_tip">پلگ ان ڈاؤن لوڈ کرنے سے قاصر ہیں۔ ترتیبات > HUAWEI Assistant > مزید > تجربے میں بہتری میں \"WLAN پر آٹو اپ ڈیٹ کریں\" کو فعال کریں۔</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">ڈاؤن لوڈ میں خلل آ گیا۔ آپ WLAN نیٹ ورک پر نہیں ہیں۔ موبائل ڈیٹا کا استعمال کر کے پہلے سے سیٹ مواد کا ڈاؤن لوڈ دوبارہ شروع کریں (%1$s باقی ہے)؟</string>
+    <string name="hicreate_works_resource_download_without_wlan">انہیں دیکھنے کے لیے پہلے سے سیٹ آرٹ ورک (%1$s) ڈاؤن لوڈ کریں۔ آپ WLAN سے مربوط نہیں ہیں۔ ابھی ڈاؤن لوڈ کرنے کے نتیجے میں ڈیٹا چارجز لگ سکتے ہیں۔ بہر حال ڈاؤن لوڈ کریں؟</string>
+    <string name="preset_resource_download_msg_without_wlan">‏%1$s استعمال کرنے کے لیے، آپ کو پہلے سے سیٹ پیکیج ڈاؤن لوڈ کرنے کی ضرورت ہے، جس میں %2$s شامل ہے۔ آپ فی الحال WLAN نیٹ ورک سے مربوط نہیں ہیں، اس لیے ڈیٹا ٹریفک چارجز لاگو ہوں گے۔ بہر حال ڈاؤن لوڈ کریں؟</string>
+    <string name="rc_download_not_wifi_hint">کوئی WLAN کنکشن نہیں۔ موبائل ڈیٹا کے ساتھ ڈاؤن لوڈ کریں؟</string>
+</resources>

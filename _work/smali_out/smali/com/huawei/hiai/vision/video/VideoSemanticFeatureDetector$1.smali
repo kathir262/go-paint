@@ -1,0 +1,38 @@
+.class Lcom/huawei/hiai/vision/video/VideoSemanticFeatureDetector$1;
+.super Lcom/google/gson/reflect/TypeToken;
+.source "VideoSemanticFeatureDetector.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/huawei/hiai/vision/video/VideoSemanticFeatureDetector;->stopDetect(Lcom/huawei/hiai/vision/visionkit/common/Video;Lcom/huawei/hiai/vision/visionkit/video/VideoSemantic;)I
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/reflect/TypeToken<",
+        "Lcom/huawei/hiai/vision/visionkit/video/VideoSemantic;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/huawei/hiai/vision/video/VideoSemanticFeatureDetector;
+
+
+# direct methods
+.method constructor <init>(Lcom/huawei/hiai/vision/video/VideoSemanticFeatureDetector;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/huawei/hiai/vision/video/VideoSemanticFeatureDetector$1;->this$0:Lcom/huawei/hiai/vision/video/VideoSemanticFeatureDetector;
+
+    invoke-direct {p0}, Lcom/google/gson/reflect/TypeToken;-><init>()V
+
+    return-void
+.end method

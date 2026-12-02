@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d ഇനങ്ങൾ തിരഞ്ഞെടുത്തു</item>
+        <item quantity="one">%1$d ഇനം തിരഞ്ഞെടുത്തു</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">വിവരണം %d അക്ഷരങ്ങളെങ്കിലും ദൈർഘ്യമുള്ളതായിരിക്കണം. സാദ്ധ്യമെങ്കിൽ, സ്‌ക്രീൻഷോട്ടുകൾ ചേർക്കുക.</item>
+        <item quantity="one">വിവരണം %d അക്ഷരമെങ്കിലും ദൈർഘ്യമുള്ളതായിരിക്കണം. സാദ്ധ്യമെങ്കിൽ, സ്‌ക്രീൻഷോട്ടുകൾ ചേർക്കുക.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d പുതിയ അറിയിപ്പുകൾ</item>
+        <item quantity="one">%d പുതിയ അറിയിപ്പ്</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">പേജ് %1$d</item>
+        <item quantity="one">പേജ് %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/ %1$d</item>
+        <item quantity="one">/ %1$d</item>
+    </plurals>
+</resources>

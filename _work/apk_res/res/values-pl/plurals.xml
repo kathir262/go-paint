@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d wyniku</item>
+        <item quantity="one">%1$d wynik</item>
+        <item quantity="few">%1$d wyniki</item>
+        <item quantity="many">%1$d wyników</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d wyniku</item>
+        <item quantity="one">%1$d wynik</item>
+        <item quantity="few">%1$d wyniki</item>
+        <item quantity="many">%1$d wyników</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Niepowodzenie importowania %2$d pędzla.</item>
+        <item quantity="one">%1$s. Niepowodzenie importowania %2$d pędzla.</item>
+        <item quantity="few">%1$s. Niepowodzenie importowania %2$d pędzli.</item>
+        <item quantity="many">%1$s. Niepowodzenie importowania %2$d pędzli.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">Zaimportowano %1$d pędzla</item>
+        <item quantity="one">Zaimportowano %1$d pędzel</item>
+        <item quantity="few">Zaimportowano %1$d pędzle</item>
+        <item quantity="many">Zaimportowano %1$d pędzli</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Nie można importować %1$d pędzla.</item>
+        <item quantity="one">Nie można importować %1$d pędzla.</item>
+        <item quantity="few">Nie można importować %1$d pędzli.</item>
+        <item quantity="many">Nie można importować %1$d pędzli.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Nie można eksportować %1$d pędzla.</item>
+        <item quantity="one">Nie można eksportować %1$d pędzla.</item>
+        <item quantity="few">Nie można eksportować %1$d pędzli.</item>
+        <item quantity="many">Nie można eksportować %1$d pędzli.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d warstwy</item>
+        <item quantity="one">%1$d warstwa</item>
+        <item quantity="few">%1$d warstwy</item>
+        <item quantity="many">%1$d warstw</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Usunąć %1$d elementu?</item>
+        <item quantity="one">Usunąć %1$d element?</item>
+        <item quantity="few">Usunąć %1$d elementy?</item>
+        <item quantity="many">Usunąć %1$d elementów?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dnia do usunięcia</item>
+        <item quantity="one">%d dzień do usunięcia</item>
+        <item quantity="few">%d dni do usunięcia</item>
+        <item quantity="many">%d dni do usunięcia</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Usunąć %1$d folderu?</item>
+        <item quantity="one">Usunąć %1$d folder?</item>
+        <item quantity="few">Usunąć %1$d foldery?</item>
+        <item quantity="many">Usunąć %1$d folderów?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Usunąć %1$d pracy?</item>
+        <item quantity="one">Usunąć %1$d pracę?</item>
+        <item quantity="few">Usunąć %1$d prace?</item>
+        <item quantity="many">Usunąć %1$d prac?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Usunąć trwale %1$d folderu?</item>
+        <item quantity="one">Usunąć trwale %1$d folder?</item>
+        <item quantity="few">Usunąć trwale %1$d foldery?</item>
+        <item quantity="many">Usunąć trwale %1$d folderów?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Usunąć trwale %1$d pracy?</item>
+        <item quantity="one">Usunąć trwale %1$d pracę?</item>
+        <item quantity="few">Usunąć trwale %1$d prace?</item>
+        <item quantity="many">Usunąć trwale %1$d prac?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Nie można importować %2$d obrazów.</item>
+        <item quantity="one">%1$s Nie można importować %2$d obrazu.</item>
+        <item quantity="few">%1$s Nie można importować %2$d obrazów.</item>
+        <item quantity="many">%1$s Nie można importować %2$d obrazów.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Zaimportowano obrazy (%1$d).</item>
+        <item quantity="one">Zaimportowano obrazy (%1$d).</item>
+        <item quantity="few">Zaimportowano obrazy (%1$d).</item>
+        <item quantity="many">Zaimportowano obrazy (%1$d).</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Wybrane elementy: %1$d</item>
+        <item quantity="one">Wybrano %1$d element</item>
+        <item quantity="few">Wybrano %1$d elementy</item>
+        <item quantity="many">Wybrano %1$d elementów</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Opis musi składać się z co najmniej %d znaku. Dodaj zrzuty ekranu, jeśli to możliwe.</item>
+        <item quantity="one">Opis musi składać się z co najmniej %d znaku. Dodaj zrzuty ekranu, jeśli to możliwe.</item>
+        <item quantity="few">Opis musi składać się z co najmniej %d znaków. Dodaj zrzuty ekranu, jeśli to możliwe.</item>
+        <item quantity="many">Opis musi składać się z co najmniej %d znaków. Dodaj zrzuty ekranu, jeśli to możliwe.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Nie można udostępnić. Wybrano więcej niż %d pliku.</item>
+        <item quantity="one">Nie można udostępnić. Wybrano więcej niż %d plik.</item>
+        <item quantity="few">Nie można udostępnić. Wybrano więcej niż %d pliki.</item>
+        <item quantity="many">Nie można udostępnić. Wybrano więcej niż %d plików.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementu</item>
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elementy</item>
+        <item quantity="many">%d elementów</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementu</item>
+        <item quantity="one">%d element</item>
+        <item quantity="few">%d elementy</item>
+        <item quantity="many">%d elementów</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nowego powiadomienia</item>
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Strona %1$d</item>
+        <item quantity="one">Strona %1$d</item>
+        <item quantity="few">Strona %1$d</item>
+        <item quantity="many">Strona %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Kolory: %1$s</item>
+        <item quantity="one">Kolory: %1$s</item>
+        <item quantity="few">Kolory: %1$s</item>
+        <item quantity="many">Kolory: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s kolory</item>
+        <item quantity="one">%1$s kolor</item>
+        <item quantity="few">%1$s kolorów</item>
+        <item quantity="many">%1$s kolorów</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pędzle</item>
+        <item quantity="one">%1$s pędzel</item>
+        <item quantity="few">%1$s pędzle</item>
+        <item quantity="many">%1$s pędzli</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementy</item>
+        <item quantity="one">%1$s element</item>
+        <item quantity="few">Elementy: %1$s</item>
+        <item quantity="many">%1$s elementów</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Ogółem: %1$s</item>
+        <item quantity="one">Ogółem: %1$s</item>
+        <item quantity="few">Ogółem: %1$s</item>
+        <item quantity="many">Ogółem: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Tekstury: %1$s</item>
+        <item quantity="one">Tekstury: %1$s</item>
+        <item quantity="few">Tekstury: %1$s</item>
+        <item quantity="many">Tekstury: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s pobrania</item>
+        <item quantity="one">%1$s pobranie</item>
+        <item quantity="few">%1$s pobrania</item>
+        <item quantity="many">%1$s pobrań</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Oczekiwanie na serwer (ok. %1$d min)…</item>
+        <item quantity="one">Oczekiwanie na serwer (ok. %1$d min)…</item>
+        <item quantity="few">Oczekiwanie na serwer (ok. %1$d min)…</item>
+        <item quantity="many">Oczekiwanie na serwer (ok. %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Wybrano %d</item>
+        <item quantity="one">Wybrano %d</item>
+        <item quantity="few">Wybrano %d</item>
+        <item quantity="many">Wybrano %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Łącznie: %1$d</item>
+        <item quantity="one">Łącznie: %1$d</item>
+        <item quantity="few">Łącznie: %1$d</item>
+        <item quantity="many">Łącznie: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">na %1$d</item>
+        <item quantity="one">na %1$d</item>
+        <item quantity="few">na %1$d</item>
+        <item quantity="many">na %1$d</item>
+    </plurals>
+</resources>

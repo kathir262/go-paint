@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Brak połączenia WLAN. Jeżeli użyjesz komórkowej transmisji danych, mogą zostać pobrane opłaty. Kontynuować przy użyciu komórkowej transmisji danych?</string>
+    <string name="gopaint_stop_no_network">Aby wyłączyć usługę, wymagane jest połączenie internetowe. Włącz komórkową transmisję danych lub połącz się z siecią WLAN, aby kontynuować.</string>
+    <string name="hiai_mobile_network_download">Brak połączenia z siecią WLAN. W przypadku pobrania aktualizacji przy użyciu komórkowej transmisji danych mogą zostać naliczone opłaty. Kontynuować?</string>
+    <string name="hiai_selection_download_tip">Nie można pobrać dodatku. Włącz opcję „Automatycznie aktualizuj przez WLAN” na ekranie Ustawienia > HUAWEI Assistant > Więcej > Poprawa komfortu.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Przerwano pobieranie. Nie połączono z siecią WLAN. Wznowić pobieranie treści wstępnych przy użyciu komórkowej transmisji danych (pozostało %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Pobierz prace wstępne (%1$s), aby wyświetlić. Brak połączenia z siecią WLAN. Pobieranie teraz może wiązać się z opłatami za transmisję danych. Pobrać mimo to?</string>
+    <string name="preset_resource_download_msg_without_wlan">Aby korzystać z następującego zasobu: %1$s, musisz pobrać wstępnie ustawiony pakiet, obejmujący takie %2$s. Nie ma połączenia z WLAN, więc zostaną naliczone opłaty za transmisję danych. Pobrać mimo to?</string>
+    <string name="rc_download_not_wifi_hint">Brak połączenia z siecią WLAN. Pobrać przez sieć komórkową?</string>
+</resources>

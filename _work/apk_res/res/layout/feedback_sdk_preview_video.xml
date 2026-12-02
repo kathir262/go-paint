@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <VideoView android:layout_gravity="center" android:id="@id/player" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.huawei.phoneservice.feedback.media.impl.wiget.pictureview.PictureView android:id="@id/preview_image" android:background="@color/feedback_sdk_common_white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateDrawable="@drawable/feedback_sdk_anim_progress" android:indeterminateBehavior="repeat" />
+    <ImageView android:layout_gravity="center" android:id="@id/iv_play_video" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/feedback_sdk_icon_video_play" />
+</FrameLayout>

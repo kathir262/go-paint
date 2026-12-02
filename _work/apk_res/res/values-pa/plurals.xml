@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d ਆਈਟਮਾਂ ਚੁਣੀਆਂ ਗਈਆਂ</item>
+        <item quantity="one">%1$d ਆਈਟਮ ਚੁਣੀ ਗਈ</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">ਵਰਣਨ ਦੀ ਲੰਬਾਈ ਘੱਟੋ-ਘੱਟ %d ਵਰਣਾਂ ਦੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ। ਜੇਕਰ ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਸਕ੍ਰੀਨਸ਼ੌਟ ਸ਼ਾਮਲ ਕਰੋ।</item>
+        <item quantity="one">ਵਰਣਨ ਦੀ ਲੰਬਾਈ ਘੱਟੋ-ਘੱਟ %d ਵਰਣ ਦੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ। ਜੇਕਰ ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਸਕ੍ਰੀਨਸ਼ੌਟ ਸ਼ਾਮਲ ਕਰੋ।</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d ਨਵੀਆਂ ਸੂਚਨਾਵਾਂ</item>
+        <item quantity="one">%d ਨਵੀਂ ਸੂਚਨਾ</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">ਪੰਨਾ %1$d</item>
+        <item quantity="one">ਪੰਨਾ %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d ਵਿੱਚੋਂ</item>
+        <item quantity="one">%1$d ਵਿੱਚੋਂ</item>
+    </plurals>
+</resources>

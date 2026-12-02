@@ -1,0 +1,34 @@
+.class public final synthetic Lh/e;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/huawei/hicreate/app/common/view/loading/LoadingTask;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/huawei/hicreate/app/common/view/loading/LoadingTask;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lh/e;->a:Lcom/huawei/hicreate/app/common/view/loading/LoadingTask;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    iget-object p0, p0, Lh/e;->a:Lcom/huawei/hicreate/app/common/view/loading/LoadingTask;
+
+    invoke-static {p0}, Lcom/huawei/hicreate/app/common/view/loading/LoadingTask;->d(Lcom/huawei/hicreate/app/common/view/loading/LoadingTask;)V
+
+    return-void
+.end method

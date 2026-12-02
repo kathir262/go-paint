@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:id="@id/toast_pattern_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/dimen_toast_max_width" android:minHeight="@dimen/dimen_toast_min_height" android:maxLines="2" android:paddingStart="@dimen/dimen_toast_margin" android:paddingEnd="@dimen/dimen_toast_margin" style="@style/Widget.Emui.HwToastView.Light"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

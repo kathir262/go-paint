@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.hicreate.app.workedit.view.widget.BottomParentLayout android:tag="layout/bottom_operation_view_parent_0" android:background="@drawable/float_operation_background" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginS" android:layout_marginHorizontal="@dimen/elementsMarginS" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:id="@id/cancel" android:tag="binding_1" android:layout_width="@dimen/iconSizeNormal" android:layout_height="@dimen/iconSizeNormal" android:layout_marginEnd="@dimen/elementsMarginTiny">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:background="@drawable/shape_icon_around_background" android:padding="@dimen/iconPaddingNormal" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:src="@drawable/ic_public_cancel" android:alpha="@dimen/normal_alpha" />
+        </FrameLayout>
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorPrimary" android:id="@id/operation_title" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/elementsMarginTiny" />
+        <FrameLayout android:id="@id/preview" android:tag="binding_3" android:layout_width="@dimen/iconSizeNormal" android:layout_height="@dimen/iconSizeNormal">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/preview_button" android:background="@drawable/shape_icon_around_background" android:padding="@dimen/iconPaddingNormal" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:src="@drawable/ic_filter_contrast" android:alpha="@dimen/normal_alpha" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/reset" android:tag="binding_4" android:layout_width="@dimen/iconSizeNormal" android:layout_height="@dimen/iconSizeNormal" android:layout_marginStart="@dimen/elementsMarginTiny">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/reset_button" android:background="@drawable/shape_icon_around_background" android:padding="@dimen/iconPaddingNormal" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:src="@drawable/ic_public_reset" android:alpha="@dimen/disable_alpha" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/confirm" android:tag="binding_5" android:layout_width="@dimen/iconSizeNormal" android:layout_height="@dimen/iconSizeNormal" android:layout_marginStart="@dimen/elementsMarginTiny">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:background="@drawable/shape_icon_around_background" android:padding="@dimen/iconPaddingNormal" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:src="@drawable/ic_public_ok" android:alpha="@dimen/normal_alpha" />
+        </FrameLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/content_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/elementsMarginM" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ll_title" />
+</com.huawei.hicreate.app.workedit.view.widget.BottomParentLayout>

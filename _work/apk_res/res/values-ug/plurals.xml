@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d توقۇلما تېپىلدى</item>
+        <item quantity="one">%1$d توقۇلما تېپىلدى</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d شەكىل بار</item>
+        <item quantity="one">%1$d شەكىل بار</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s، %2$d چوتكا كىرگۈزۈلمىدى.</item>
+        <item quantity="one">%1$s، %2$d چوتكا كىرگۈزۈلمىدى.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d چوتكا كىرگۈزۈلدى</item>
+        <item quantity="one">%1$d چوتكا كىرگۈزۈلدى</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d چوتكا كىرگۈزۈلمىدى.</item>
+        <item quantity="one">%1$d چوتكا كىرگۈزۈلمىدى.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d چوتكا چىقىرىلمىدى.</item>
+        <item quantity="one">%1$d چوتكا چىقىرىلمىدى.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d قاتلام</item>
+        <item quantity="one">%1$d قاتلام</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d مەنبەنى ئۆچۈرەمسىز؟</item>
+        <item quantity="one">%1$d مەنبەنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d كۈن</item>
+        <item quantity="one">%d كۈن</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d قىسقۇچنى ئۆچۈرەمسىز؟</item>
+        <item quantity="one">%1$d قىسقۇچنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d ئەسەرنى ئۆچۈرەمسىز؟</item>
+        <item quantity="one">%1$d ئەسەرنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">تاللىغان %1$d قىسقۇچ مەڭگۈلۈك ئۆچۈرۈلىدۇ، ئەسلىگە كەلمەيدۇ. ئۆچۈرەمسىز؟</item>
+        <item quantity="one">تاللىغان %1$d قىسقۇچ مەڭگۈلۈك ئۆچۈرۈلىدۇ، ئەسلىگە كەلمەيدۇ. ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">تاللىغان %1$d ئەسەر مەڭگۈلۈك ئۆچۈرۈلىدۇ، ئەسلىگە كەلمەيدۇ. ئۆچۈرەمسىز؟</item>
+        <item quantity="one">تاللىغان %1$d ئەسەر مەڭگۈلۈك ئۆچۈرۈلىدۇ، ئەسلىگە كەلمەيدۇ. ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d رەسىم كىرگۈزۈلمىدى.</item>
+        <item quantity="one">%1$s %2$d رەسىم كىرگۈزۈلمىدى.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d رەسىم كىرگۈزۈلدى.</item>
+        <item quantity="one">%1$d رەسىم كىرگۈزۈلدى.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d نەرسە تاللاندى</item>
+        <item quantity="one">%1$d تۈر تاللاندى</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">چۈشەندۈرۈش كەمىدە %d سۆز بولسۇن، ئېكران كۆرۈنۈشى قوشسىڭىز، مەسىلىنى ھەل قىلىش تېزلىشىدۇ.</item>
+        <item quantity="one">چۈشەندۈرۈش كەمىدە %d سۆز بولسۇن، ئېكران كۆرۈنۈشى قوشسىڭىز، مەسىلىنى ھەل قىلىش تېزلىشىدۇ.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">ھۆججەت %d دىن كۆپ، ئورتاقلانمايدۇ.</item>
+        <item quantity="one">ھۆججەت %d دىن كۆپ، ئورتاقلانمايدۇ.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d نەرسە</item>
+        <item quantity="one">%d نەرسە</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">جەمئىي %d نەرسە</item>
+        <item quantity="one">جەمئىي %d نەرسە</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d-بەت</item>
+        <item quantity="one">%1$d-بەت</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">رەڭ: %1$s</item>
+        <item quantity="one">رەڭ: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s رەڭ</item>
+        <item quantity="one">%1$s رەڭ</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s چوتكا</item>
+        <item quantity="one">%1$s چوتكا</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s پارچە</item>
+        <item quantity="one">%1$s پارچە</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">سىزىقلىق ئورىگىنال: %1$s</item>
+        <item quantity="one">سىزىقلىق ئورىگىنال: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">نۇسخا: %1$s</item>
+        <item quantity="one">نۇسخا: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s چۈشۈرۈلگەن</item>
+        <item quantity="one">%1$s چۈشۈرۈلگەن</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">ئۆچرەت تەخمىنەن %1$d مىنۇت...</item>
+        <item quantity="one">ئۆچرەت تەخمىنەن %1$d مىنۇت...</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">تاللاندى (%d)</item>
+        <item quantity="one">تاللاندى (%d)</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">جەمئىي: %1$d</item>
+        <item quantity="one">جەمئىي: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">جەمئىي %1$d بەت</item>
+        <item quantity="one">جەمئىي %1$d بەت</item>
+    </plurals>
+</resources>

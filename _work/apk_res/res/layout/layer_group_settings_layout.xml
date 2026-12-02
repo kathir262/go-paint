@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layer_group_settings_layout" android:tag="layout/layer_group_settings_layout_0" android:layout_width="wrap_content" android:layout_height="@dimen/layer_group_settings_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:background="@drawable/layer_item_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_4dp" android:layout_marginStart="@dimen/dimen_8dp" android:layout_marginEnd="@dimen/dimen_8dp">
+        <include android:id="@id/layer_group_opacity_seekbar" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_80dp" android:layout_marginStart="@dimen/layer_settings_blend_mode_margin_left" android:layout_marginEnd="@dimen/layer_settings_blend_mode_margin_left" layout="@layout/layer_opacity_seekbar" />
+    </LinearLayout>
+</RelativeLayout>

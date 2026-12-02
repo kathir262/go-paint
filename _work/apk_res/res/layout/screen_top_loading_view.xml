@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.hicreate.app.workedit.view.widget.ScreenTopLoadingView android:orientation="vertical" android:background="@color/work_load_view_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwprogressbar.widget.HwProgressBar android:layout_gravity="start|center|top" android:id="@id/loading_progress" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_10dp" style="@style/Widget.Emui.HwProgressBar.Horizontal.Translucent" />
+</com.huawei.hicreate.app.workedit.view.widget.ScreenTopLoadingView>

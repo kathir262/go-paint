@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Walang koneksyon sa WLAN. Maaaring malapat ang mga bayarin sa paggamit ng data kung gagamit ka ng mobile data. Magpatuloy sa mobile data?</string>
+    <string name="gopaint_stop_no_network">Kinakailangan ang koneksyon sa Internet para i-disable ang serbisyo. I-enable ang mobile data o kumonekta sa isang WLAN network para magpatuloy.</string>
+    <string name="hiai_mobile_network_download">Walang koneksyon sa WLAN. Maaaring may mga bayarin sa paggamit ng data kung ida-download mo ang update gamit ang mobile data. Magpatuloy?</string>
+    <string name="hiai_selection_download_tip">Hindi ma-download ang plug-in. I-enable ang \"Awtomatikong i-update sa pamamagitan ng WLAN\" sa Mga Setting > HUAWEI Assistant > Higit Pa > Pagpapahusay ng karanasan.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Naantala ang pag-download. Wala ka sa WLAN network. Ipagpatuloy ang pag-download ng preset na content gamit ang mobile data (%1$s ang natitira)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">I-download ang preset na artwork (%1$s) para matingnan ang mga ito. Hindi ka nakakonekta sa WLAN. Maaaring magresulta sa mga singil sa data ang pag-download ngayon. I-download pa rin?</string>
+    <string name="preset_resource_download_msg_without_wlan">Para magamit ang %1$s, kailangan mong i-download ang naka-preset na package kung saan kabilang ang %2$s. Kasalukuyan kang hindi nakakonekta sa WLAN network, kaya magkakaroon ng mga pagsingil para sa traffic ng data. I-download pa rin?</string>
+    <string name="rc_download_not_wifi_hint">Walang koneksyon sa WLAN. I-download gamit ang mobile data?</string>
+</resources>

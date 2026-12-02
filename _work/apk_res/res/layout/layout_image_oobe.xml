@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/full_screen" android:tag="layout/layout_image_oobe_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwbubblelayout.widget.HwBubbleLayout android:id="@id/bubble_layout1" android:layout_width="@dimen/dimen_oobe_old_width" android:layout_height="wrap_content" app:hwArrowDirection="top" app:hwArrowPositionCenter="false" app:hwBubbleColor="@color/colorDialogBg">
+        <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/elementsMarginM" android:paddingBottom="@dimen/elementsMarginTiny" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/elementsMarginM">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/colorPrimary" android:id="@id/title1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+                <huawei.android.widget.ImageView android:id="@id/close_img1" android:layout_width="@dimen/dimen_20dp" android:layout_height="@dimen/dimen_20dp" android:src="@drawable/ic_public_cancel_filled" />
+            </LinearLayout>
+            <huawei.android.widget.ImageView android:layout_gravity="center_horizontal" android:id="@id/image1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" />
+            <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorTertiary" android:id="@id/content1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_2dp" />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/colorAccent" android:id="@id/last_step1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oobe_last_step" android:textAllCaps="true" android:layout_marginEnd="@dimen/elementsMarginL" android:paddingVertical="@dimen/elementsMarginS" />
+                <TextView android:textColor="@color/colorAccent" android:id="@id/next_step1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" android:paddingVertical="@dimen/elementsMarginS" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.huawei.uikit.hwbubblelayout.widget.HwBubbleLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/bubble_layout2" android:visibility="gone" android:layout_width="@dimen/dimen_oobe_old_width" android:layout_height="wrap_content">
+        <huawei.android.widget.ImageView android:id="@id/img_arrow_left" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginXL" android:src="@drawable/ic_arrow_left" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/oobe_background" android:paddingTop="@dimen/elementsMarginM" android:paddingBottom="@dimen/elementsMarginTiny" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingHorizontal="@dimen/elementsMarginM">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/colorPrimary" android:id="@id/title2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+                <huawei.android.widget.ImageView android:id="@id/close_img2" android:layout_width="@dimen/dimen_20dp" android:layout_height="@dimen/dimen_20dp" android:src="@drawable/ic_public_cancel_filled" />
+            </LinearLayout>
+            <huawei.android.widget.ImageView android:layout_gravity="center_horizontal" android:id="@id/image2" android:layout_width="@dimen/dimen_oobe_old_img_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" />
+            <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/colorTertiary" android:id="@id/content2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_2dp" />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/colorAccent" android:id="@id/last_step2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oobe_last_step" android:textAllCaps="true" android:layout_marginEnd="@dimen/elementsMarginL" android:paddingVertical="@dimen/elementsMarginS" />
+                <TextView android:textColor="@color/colorAccent" android:id="@id/next_step2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" android:paddingVertical="@dimen/elementsMarginS" />
+            </LinearLayout>
+        </LinearLayout>
+        <huawei.android.widget.ImageView android:id="@id/img_arrow_right" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginXL" android:src="@drawable/ic_arrow_right" />
+    </LinearLayout>` </FrameLayout>

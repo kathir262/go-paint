@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/content_view" android:background="@color/colorMaskThin" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <huawei.android.widget.ScrollView android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/color_pick_background" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/recent_image_operate_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/group_title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginXL" android:layout_marginBottom="@dimen/elementsMarginS" android:layout_marginHorizontal="@dimen/elementsMarginL">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_back" android:background="@drawable/ai_icon_background" android:padding="@dimen/elementsMarginTiny" android:layout_width="@dimen/dimen_32dp" android:layout_height="@dimen/dimen_32dp" android:src="@drawable/ic_public_back" />
+                <TextView android:textSize="@dimen/title_size_default" android:textColor="@color/textColorPrimary" android:gravity="center_vertical" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/elementsMarginS" android:layout_toEndOf="@id/iv_back" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_close" android:background="@drawable/ai_icon_background" android:padding="@dimen/elementsMarginTiny" android:layout_width="@dimen/dimen_32dp" android:layout_height="@dimen/dimen_32dp" android:src="@drawable/ic_public_cancel" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/recent_picture" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.huawei.uikit.hwsubheader.widget.HwSubHeader android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/dimen_4dp" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                    <TextView android:textSize="@dimen/emui_text_size_body2" android:textColor="@color/colorSecondary" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/picture_recent" android:textDirection="locale" android:layout_marginStart="24.0dip" android:layout_marginEnd="@dimen/dimen_24dp" />
+                </com.huawei.uikit.hwsubheader.widget.HwSubHeader>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recent_picture_list" android:background="@drawable/popup_color_card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dip" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" />
+                <LinearLayout android:background="@color/white_3" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+            </LinearLayout>
+            <com.huawei.uikit.hwsubheader.widget.HwSubHeader android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <TextView android:textSize="@dimen/emui_text_size_body2" android:textColor="@color/colorSecondary" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/picture_select_text" android:layout_marginStart="24.0dip" android:layout_marginEnd="@dimen/dimen_24dp" />
+            </com.huawei.uikit.hwsubheader.widget.HwSubHeader>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/to_camera" android:background="@drawable/picture_list_menu_selector" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_56dp">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_public_camera" android:layout_marginStart="@dimen/dimen_24dp" />
+                <TextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/white_90" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/picture_select_camera" android:textDirection="locale" android:layout_marginStart="16.0dip" />
+            </LinearLayout>
+            <View android:background="@color/white_10" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginStart="64.0dip" android:layout_marginEnd="@dimen/dimen_24dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/to_gallery" android:background="@drawable/picture_list_menu_selector" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_56dp" android:layout_marginBottom="@dimen/dimen_4dp">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_select_picture" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_public_gallery" android:layout_marginStart="@dimen/dimen_24dp" />
+                <TextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/white_90" android:id="@id/tv_select_picture" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/picture_select_gallery" android:textDirection="locale" android:layout_marginStart="16.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </huawei.android.widget.ScrollView>
+</FrameLayout>

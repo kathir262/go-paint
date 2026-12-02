@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/item_content" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/thumbnail_space" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintEnd_toStartOf="@id/guideline_end" app:layout_constraintStart_toStartOf="@id/guideline_begin" app:layout_constraintTop_toTopOf="parent">
+        <com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView android:id="@id/fl_background" android:background="@drawable/shape_exercise_work_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/dimen_6dp">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_add_sketch" />
+                <TextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginS" android:text="@string/ai_line_draft_add_exercise" />
+            </LinearLayout>
+        </com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_begin" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_begin="@dimen/recycle_item_margin_horizontal" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_end" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_end="@dimen/recycle_item_margin_horizontal" />
+</androidx.constraintlayout.widget.ConstraintLayout>

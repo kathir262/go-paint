@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d вынікаў</item>
+        <item quantity="one">%1$d вынік</item>
+        <item quantity="few">%1$d вынікі</item>
+        <item quantity="many">%1$d вынікаў</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d вынікаў</item>
+        <item quantity="one">%1$d вынік</item>
+        <item quantity="few">%1$d вынікі</item>
+        <item quantity="many">%1$d вынікаў</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d пэндзляў не ўдалося імпартаваць.</item>
+        <item quantity="one">%1$s. %2$d пэндзаль не ўдалося імпартаваць.</item>
+        <item quantity="few">%1$s. %2$d пэндзлі не ўдалося імпартаваць.</item>
+        <item quantity="many">%1$s. %2$d пэндзляў не ўдалося імпартаваць.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">Паспяхова імпартавана %1$d пэндзляў</item>
+        <item quantity="one">Паспяхова імпартаваны %1$d пэндзаль</item>
+        <item quantity="few">Паспяхова імпартаваны %1$d пэндзлі</item>
+        <item quantity="many">Паспяхова імпартавана %1$d пэндзляў</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Немагчыма імпартаваць %1$d пэндзляў.</item>
+        <item quantity="one">Немагчыма імпартаваць %1$d пэндзаль.</item>
+        <item quantity="few">Немагчыма імпартаваць %1$d пэндзлі.</item>
+        <item quantity="many">Немагчыма імпартаваць %1$d пэндзляў.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Немагчыма экспартаваць %1$d пэндзляў.</item>
+        <item quantity="one">Немагчыма экспартаваць %1$d пэндзаль.</item>
+        <item quantity="few">Немагчыма экспартаваць %1$d пэндзлі.</item>
+        <item quantity="many">Немагчыма экспартаваць %1$d пэндзляў.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d слаёў</item>
+        <item quantity="one">%1$d слой</item>
+        <item quantity="few">%1$d слаі</item>
+        <item quantity="many">%1$d слаёў</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Сцерці %1$d рэсурсаў?</item>
+        <item quantity="one">Сцерці %1$d рэсурс?</item>
+        <item quantity="few">Сцерці %1$d рэсурсы?</item>
+        <item quantity="many">Сцерці %1$d рэсурсаў?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d дзён да выдалення</item>
+        <item quantity="one">%d дзень да выдалення</item>
+        <item quantity="few">%d дні да выдалення</item>
+        <item quantity="many">%d дзён да выдалення</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Сцерці %1$d папак?</item>
+        <item quantity="one">Сцерці %1$d папку?</item>
+        <item quantity="few">Сцерці %1$d папкі?</item>
+        <item quantity="many">Сцерці %1$d папак?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Сцерці %1$d малюнкаў?</item>
+        <item quantity="one">Сцерці %1$d малюнак?</item>
+        <item quantity="few">Сцерці %1$d малюнкі?</item>
+        <item quantity="many">Сцерці %1$d малюнкаў?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Хочаце незваротна сцерці %1$d папак?</item>
+        <item quantity="one">Хочаце незваротна сцерці %1$d папку?</item>
+        <item quantity="few">Хочаце незваротна сцерці %1$d папкі?</item>
+        <item quantity="many">Хочаце незваротна сцерці %1$d папак?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Хочаце незваротна сцерці %1$d малюнкаў?</item>
+        <item quantity="one">Хочаце незваротна сцерці %1$d малюнак?</item>
+        <item quantity="few">Хочаце незваротна сцерці %1$d малюнкі?</item>
+        <item quantity="many">Хочаце незваротна сцерці %1$d малюнкаў?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Немагчыма імпартаваць %2$d выяў.</item>
+        <item quantity="one">%1$s Немагчыма імпартаваць %2$d выяву.</item>
+        <item quantity="few">%1$s Немагчыма імпартаваць %2$d выявы.</item>
+        <item quantity="many">%1$s Немагчыма імпартаваць %2$d выяў.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Імпартавана %1$d выяў.</item>
+        <item quantity="one">Імпартавана %1$d выява.</item>
+        <item quantity="few">Імпартаваны %1$d выявы.</item>
+        <item quantity="many">Імпартавана %1$d выяў.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Выбрана %1$d элементаў</item>
+        <item quantity="one">Выбраны %1$d элемент</item>
+        <item quantity="few">Выбраны %1$d элементы</item>
+        <item quantity="many">Выбрана %1$d элементаў</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">У апісанні павінна быць не менш за %d сімвалаў. Дадайце скрыншоты, калі гэта магчыма.</item>
+        <item quantity="one">У апісанні павінна быць не менш за %d сімвал. Дадайце скрыншоты, калі гэта магчыма.</item>
+        <item quantity="few">У апісанні павінна быць не менш за %d сімвалы. Дадайце скрыншоты, калі гэта магчыма.</item>
+        <item quantity="many">У апісанні павінна быць не менш за %d сімвалаў. Дадайце скрыншоты, калі гэта магчыма.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Немагчыма падзяліцца. Выбрана больш за %d файлаў.</item>
+        <item quantity="one">Немагчыма падзяліцца. Выбрана больш за %d файл.</item>
+        <item quantity="few">Немагчыма падзяліцца. Выбрана больш за %d файлы.</item>
+        <item quantity="many">Немагчыма падзяліцца. Выбрана больш за %d файлаў.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d элементаў</item>
+        <item quantity="one">%d элемент</item>
+        <item quantity="few">%d элементы</item>
+        <item quantity="many">%d элементаў</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d элементаў</item>
+        <item quantity="one">%d элемент</item>
+        <item quantity="few">%d элементы</item>
+        <item quantity="many">%d элементаў</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d новага апавяшчэння</item>
+        <item quantity="one">%d новае апавяшчэнне</item>
+        <item quantity="few">%d новыя апавяшчэнні</item>
+        <item quantity="many">%d новых апавяшчэнняў</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Старонка %1$d</item>
+        <item quantity="one">Старонка %1$d</item>
+        <item quantity="few">Старонка %1$d</item>
+        <item quantity="many">Старонка %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Колеры: %1$s</item>
+        <item quantity="one">Колеры: %1$s</item>
+        <item quantity="few">Колеры: %1$s</item>
+        <item quantity="many">Колеры: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s колераў</item>
+        <item quantity="one">%1$s колер</item>
+        <item quantity="few">%1$s колеры</item>
+        <item quantity="many">%1$s колераў</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s пэндзляў</item>
+        <item quantity="one">%1$s пэндзаль</item>
+        <item quantity="few">%1$s пэндзлі</item>
+        <item quantity="many">%1$s пэндзляў</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s элементаў</item>
+        <item quantity="one">%1$s элемент</item>
+        <item quantity="few">%1$s элементы</item>
+        <item quantity="many">%1$s элементаў</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Усяго: %1$s</item>
+        <item quantity="one">Усяго: %1$s</item>
+        <item quantity="few">Усяго: %1$s</item>
+        <item quantity="many">Усяго: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Тэкстуры: %1$s</item>
+        <item quantity="one">Тэкстуры: %1$s</item>
+        <item quantity="few">Тэкстуры: %1$s</item>
+        <item quantity="many">Тэкстуры: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s спамповак</item>
+        <item quantity="one">%1$s спампоўка</item>
+        <item quantity="few">%1$s спампоўкі</item>
+        <item quantity="many">%1$s спамповак</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Чаканне падключэння да сервера (прыблізна %1$d хв)…</item>
+        <item quantity="one">Чаканне падключэння да сервера (прыблізна %1$d хв)…</item>
+        <item quantity="few">Чаканне падключэння да сервера (прыблізна %1$d хв)…</item>
+        <item quantity="many">Чаканне падключэння да сервера (прыблізна %1$d хв)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Выбрана: %d</item>
+        <item quantity="one">Выбрана: %d</item>
+        <item quantity="few">Выбрана: %d</item>
+        <item quantity="many">Выбрана: %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Усяго: %1$d</item>
+        <item quantity="one">Усяго: %1$d</item>
+        <item quantity="few">Усяго: %1$d</item>
+        <item quantity="many">Усяго: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">з %1$d</item>
+        <item quantity="one">з %1$d</item>
+        <item quantity="few">з %1$d</item>
+        <item quantity="many">з %1$d</item>
+    </plurals>
+</resources>

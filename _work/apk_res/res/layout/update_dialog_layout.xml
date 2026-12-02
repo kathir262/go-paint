@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dimen_24dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwedittext.widget.HwEditText android:textSize="@dimen/layer_settings_item_text_size" android:textColor="@color/layer_settings_text_color" android:textColorHint="@color/layer_rename_hint_color" android:id="@id/test_edit_text" android:background="@drawable/layer_rename_background" android:visibility="gone" android:layout_width="@dimen/layer_rename_input_width" android:layout_height="@dimen/layer_rename_input_height" android:singleLine="true" android:maxLength="@integer/name_max_length" android:layout_centerInParent="true" android:layout_marginVertical="@dimen/dimen_462dp" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/textColorPrimary" android:id="@id/text_view_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/textColorPrimary" android:id="@id/text_view_link" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_marginVertical="@dimen/dimen_8dp" />
+</LinearLayout>

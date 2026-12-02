@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:tag="layout/brush_attribute_seekbar_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:textColor="@color/textColorSecondary" android:orientation="horizontal" android:id="@id/sb_general" android:tag="binding_1" android:paddingBottom="@dimen/dimen_4dp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_edit_brush_side_bar_height" app:progress="0" app:progressType="Percent" />
+</LinearLayout>

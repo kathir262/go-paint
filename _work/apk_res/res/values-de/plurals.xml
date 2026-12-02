@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d Ergebnisse</item>
+        <item quantity="one">%1$d Ergebnis</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d Ergebnisse</item>
+        <item quantity="one">%1$d Ergebnis</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d Pinsel konnten nicht importiert werden.</item>
+        <item quantity="one">%1$s. %2$d Pinsel konnte nicht importiert werden.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d Pinsel erfolgreich importiert</item>
+        <item quantity="one">%1$d Pinsel erfolgreich importiert</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Importieren von %1$d Pinseln nicht möglich.</item>
+        <item quantity="one">Importieren von %1$d Pinsel nicht möglich.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Exportieren von %1$d Pinseln nicht möglich.</item>
+        <item quantity="one">Exportieren von %1$d Pinsel nicht möglich.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d Ebenen</item>
+        <item quantity="one">%1$d Ebene</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d Ressourcen löschen?</item>
+        <item quantity="one">%1$d Ressource löschen?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d Tage bis zum Löschen</item>
+        <item quantity="one">%d Tag bis zum Löschen</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d Ordner löschen?</item>
+        <item quantity="one">%1$d Ordner löschen?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d Kunstwerke löschen?</item>
+        <item quantity="one">%1$d Kunstwerk löschen?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d Ordner dauerhaft löschen?</item>
+        <item quantity="one">%1$d Ordner dauerhaft löschen?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d Kunstwerke dauerhaft löschen?</item>
+        <item quantity="one">%1$d Kunstwerk dauerhaft löschen?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Importieren von %2$d Bildern nicht möglich.</item>
+        <item quantity="one">%1$s Importieren von %2$d Bild nicht möglich.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d Bilder importiert.</item>
+        <item quantity="one">%1$d Bild importiert.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d Elemente ausgewählt</item>
+        <item quantity="one">%1$d Element ausgewählt</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Die Beschreibung muss mindestens %d Zeichen umfassen. Fügen Sie, wenn möglich, Screenshots hinzu.</item>
+        <item quantity="one">Die Beschreibung muss mindestens %d Zeichen umfassen. Fügen Sie, wenn möglich, Screenshots hinzu.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Teilen nicht möglich, mehr als %d Dateien ausgewählt.</item>
+        <item quantity="one">Teilen nicht möglich, mehr als %d Datei ausgewählt.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d Elemente</item>
+        <item quantity="one">%d Element</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d Elemente</item>
+        <item quantity="one">%d Element</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d neue Benachrichtigungen</item>
+        <item quantity="one">%d neue Benachrichtigung</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Seite %1$d</item>
+        <item quantity="one">Seite %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Farben: %1$s</item>
+        <item quantity="one">Farben: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s Farben</item>
+        <item quantity="one">%1$s Farbe</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s Pinsel</item>
+        <item quantity="one">%1$s Pinsel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s Elemente</item>
+        <item quantity="one">%1$s Element</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Insgesamt: %1$s</item>
+        <item quantity="one">Insgesamt: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Texturen: %1$s</item>
+        <item quantity="one">Texturen: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s Downloads</item>
+        <item quantity="one">%1$s Download</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Auf Server warten (voraussichtlich %1$d Min.) ...</item>
+        <item quantity="one">Auf Server warten (voraussichtlich %1$d Min.) ...</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d ausgewählt</item>
+        <item quantity="one">%d ausgewählt</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Insgesamt: %1$d</item>
+        <item quantity="one">Insgesamt: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">von %1$d</item>
+        <item quantity="one">von %1$d</item>
+    </plurals>
+</resources>

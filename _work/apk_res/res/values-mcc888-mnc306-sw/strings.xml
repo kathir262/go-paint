@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Hakuna muunganisho wa WLAN. Ada za matumizi ya data zinaweza kutumiwa ikiwa utatumia data ya simu. Utaendelea kutumia data ya simu?</string>
+    <string name="gopaint_stop_no_network">Muunganisho wa Intaneti unahitajika ili kulemaza huduma. Wezesha data ya simu au uunganishe na mtandao wa WLAN ili kuendelea.</string>
+    <string name="hiai_mobile_network_download">Hakuna muunganisho wa WLAN. Ada za matumizi ya data huenda zikatumiwa ikiwa utapakua sasisho kwa kutumia data ya simu. Utaendelea?</string>
+    <string name="hiai_selection_download_tip">Haikuweza kupakua programu jalizi. Wezesha \"Sasisha kiotomatiki kupitia WLAN\" katika Mipangilio > HUAWEI Assistant > Zaidi > Uboreshaji uzoefu.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Upakuaji umekatizwa. Haupo kwenye mtandao wa WLAN. Utaendeleza upakuaji wa maudhui yaliyowekwa mapema kwa kutumia data ya simu (inasalia %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Pakua kazi za sanaa zilizowekwa awali (%1$s) ili kuzitazama. Haujaunganishwa kwenye WLAN. Kupakua sasa huenda kutasababisha ada za data. Ungependa kupakua licha ya hayo?</string>
+    <string name="preset_resource_download_msg_without_wlan">Ili kutumia %1$s, unahitaji kupakua furushi lililowekwa awali, ambalo linajumuisha %2$s. Kwa sasa haujaunganishwa kwenye mtandao wa WLAN, kwa hivyo ada za trafiki ya data huenda zikatozwa. Ungependa kupakua licha ya hayo?</string>
+    <string name="rc_download_not_wifi_hint">Hakuna muunganisho wa WLAN. Utapakua kwa kutumia data ya simu?</string>
+</resources>

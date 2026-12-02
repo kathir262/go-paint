@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/layout_function_horizontal_menu_item_0" android:layout_width="wrap_content" android:layout_height="@dimen/functions_item_width"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:tag="binding_1" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:layout_centerInParent="true">
+        <View android:background="@color/layer_divider_color" android:layout_width="@dimen/dimen_1dp" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:tag="binding_2" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp">
+        <RelativeLayout android:background="@drawable/selector_menu_item" android:layout_width="@dimen/functions_icon_drawable_size" android:layout_height="@dimen/functions_icon_drawable_size" android:layout_centerInParent="true">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_item" android:tag="binding_3" android:layout_width="@dimen/functions_icon_drawable_size" android:layout_height="@dimen/functions_icon_drawable_size" android:scaleType="center" android:layout_centerInParent="true" />
+            <RelativeLayout android:id="@id/item_for_color_container" android:tag="binding_4" android:background="@drawable/shape_color_picker" android:layout_width="@dimen/dimen_20dp" android:layout_height="@dimen/dimen_20dp" android:layout_centerInParent="true">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_item_for_color" android:layout_width="@dimen/dimen_18dp" android:layout_height="@dimen/dimen_18dp" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:id="@id/line_hidden" android:background="@drawable/hidden_line_bg" android:visibility="gone" android:layout_width="@dimen/dimen_16dp" android:layout_height="@dimen/dimen_2dp" android:layout_marginBottom="@dimen/functions_hidden_line_margin_bottom" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

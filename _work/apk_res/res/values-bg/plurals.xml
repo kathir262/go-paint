@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d резултата</item>
+        <item quantity="one">%1$d резултат</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d резултата</item>
+        <item quantity="one">%1$d резултат</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d четки не се импортираха.</item>
+        <item quantity="one">%1$s. %2$d четка не се импортира.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d четки са импортирани успешно</item>
+        <item quantity="one">%1$d четка е импортирана успешно</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Неуспешно импортиране на %1$d четки.</item>
+        <item quantity="one">Неуспешно импортиране на %1$d четка.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Неуспешно експортиране на %1$d четки.</item>
+        <item quantity="one">Неуспешно експортиране на %1$d четка.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d слоя</item>
+        <item quantity="one">%1$d слой</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Изтриване на %1$d ресурса?</item>
+        <item quantity="one">Изтриване на %1$d ресурс?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d дни до изтриването</item>
+        <item quantity="one">%d ден до изтриването</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Изтриване на %1$d папки?</item>
+        <item quantity="one">Изтриване на %1$d папка?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Изтриване на %1$d творби?</item>
+        <item quantity="one">Изтриване на %1$d творба?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Окончателно изтриване на %1$d папки?</item>
+        <item quantity="one">Окончателно изтриване на %1$d папка?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Окончателно изтриване на %1$d творби?</item>
+        <item quantity="one">Окончателно изтриване на %1$d творба?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Неуспешно импортиране на %2$d изображения.</item>
+        <item quantity="one">%1$s Неуспешно импортиране на %2$d изображение.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Импортирани %1$d изображения.</item>
+        <item quantity="one">Импортирано %1$d изображение.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Избрани са %1$d елемента</item>
+        <item quantity="one">Избран е %1$d елемент</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Описанието трябва да е с дължина най-малко %d символа. Добавете екранни снимки, ако е възможно.</item>
+        <item quantity="one">Описанието трябва да е с дължина най-малко %d символ. Добавете екранни снимки, ако е възможно.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Неуспешно споделяне. Избрани са повече от %d файла.</item>
+        <item quantity="one">Неуспешно споделяне. Избран е повече от %d файл.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d елемента</item>
+        <item quantity="one">%d елемент</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d елемента</item>
+        <item quantity="one">%d елемент</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нови известия</item>
+        <item quantity="one">%d ново известие</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Страница %1$d</item>
+        <item quantity="one">Страница %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Цветове: %1$s</item>
+        <item quantity="one">Цветове: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s цвята</item>
+        <item quantity="one">%1$s цвят</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s четки</item>
+        <item quantity="one">%1$s четка</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s елемента</item>
+        <item quantity="one">%1$s елемент</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Общо: %1$s</item>
+        <item quantity="one">Общо: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Текстури: %1$s</item>
+        <item quantity="one">Текстури: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s изтегляния</item>
+        <item quantity="one">%1$s изтегляне</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Изчакване на сървъра (прогн. %1$d мин)…</item>
+        <item quantity="one">Изчакване на сървъра (прогн. %1$d мин)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Избрани са %d</item>
+        <item quantity="one">Избрано е %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Общо: %1$d</item>
+        <item quantity="one">Общо: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">от %1$d</item>
+        <item quantity="one">от %1$d</item>
+    </plurals>
+</resources>

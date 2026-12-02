@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/color_card_layout_0" android:layout_width="wrap_content" android:layout_height="@dimen/gradient_map_item_height" android:layout_marginTop="@dimen/elementsMarginTiny" android:layout_marginEnd="@dimen/elementsMarginTiny1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center" android:id="@id/gradient_frame_layout" android:background="@drawable/gradient_card_unselected" android:layout_width="@dimen/gradient_card_size" android:layout_height="@dimen/gradient_card_size">
+        <com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView android:layout_gravity="center" android:id="@id/item_gradient_card" android:clickable="true" android:longClickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/gradient_add" android:background="@drawable/selector_menu_item" android:padding="@dimen/gradient_item_margin" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ic_add" />
+        </com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView>
+    </FrameLayout>
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorPrimary" android:gravity="center" android:id="@id/colorName" android:layout_width="@dimen/gradient_card_size" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_6dp" android:maxLength="128" android:layout_below="@id/gradient_frame_layout" android:layout_alignParentBottom="true" />
+</LinearLayout>

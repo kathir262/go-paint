@@ -1,0 +1,46 @@
+.class public Lcom/huawei/hianalytics/p;
+.super Lcom/huawei/hms/common/internal/AbstractClientBuilder;
+.source "HiAnalyticsClientBuilder.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/huawei/hms/common/internal/AbstractClientBuilder<",
+        "Lcom/huawei/hianalytics/s;",
+        "Lcom/huawei/hianalytics/t;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/huawei/hms/common/internal/AbstractClientBuilder;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public buildClient(Landroid/content/Context;Lcom/huawei/hms/common/internal/ClientSettings;Lcom/huawei/hms/common/internal/BaseHmsClient$OnConnectionFailedListener;Lcom/huawei/hms/common/internal/BaseHmsClient$ConnectionCallbacks;)Lcom/huawei/hms/common/internal/AnyClient;
+    .locals 0
+
+    .line 1
+    new-instance p0, Lcom/huawei/hianalytics/s;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/huawei/hianalytics/s;-><init>(Landroid/content/Context;Lcom/huawei/hms/common/internal/ClientSettings;Lcom/huawei/hms/common/internal/BaseHmsClient$OnConnectionFailedListener;Lcom/huawei/hms/common/internal/BaseHmsClient$ConnectionCallbacks;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method

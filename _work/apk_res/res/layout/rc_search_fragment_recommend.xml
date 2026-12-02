@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/rc_search_fragment_recommend_root" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.huawei.hicreate.app.resourcescenter.base.RcHeaderColumn android:gravity="center_vertical" android:id="@id/rc_search_fragment_history_header" android:paddingTop="@dimen/dimen_24dp" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" app:isShowClear="true" app:isShowMore="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rc_search_fragment_history_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" />
+        </com.huawei.hicreate.app.resourcescenter.base.RcHeaderColumn>
+        <com.huawei.hicreate.app.resourcescenter.base.RcHeaderColumn android:gravity="center_vertical" android:id="@id/rc_search_fragment_recommend_header" android:paddingTop="@dimen/dimen_24dp" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" app:isShowMore="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/rc_search_fragment_history_header" />
+        <com.huawei.hicreate.app.resourcescenter.base.ContentLayout android:orientation="vertical" android:id="@id/rc_search_fragment_recommend_content_layout" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/rc_search_fragment_recommend_header">
+            <androidx.core.widget.NestedScrollView android:id="@id/rc_search_fragment_recommend_scroll" android:paddingTop="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.huawei.hicreate.app.resourcescenter.activity.search.RcSearchRecommendRecycleView android:id="@id/rc_search_fragment_recommend_list" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </androidx.core.widget.NestedScrollView>
+        </com.huawei.hicreate.app.resourcescenter.base.ContentLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

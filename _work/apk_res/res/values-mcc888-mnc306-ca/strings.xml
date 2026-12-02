@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">"No hi ha connexió WLAN. Pot ser que se us cobri per l'ús de dades si utilitzeu dades mòbils. Voleu continuar amb dades mòbils?"</string>
+    <string name="gopaint_stop_no_network">Es necessita una connexió a Internet per inhabilitar el servei. Habiliteu les dades mòbils o connecteu-vos a una xarxa WLAN per continuar.</string>
+    <string name="hiai_mobile_network_download">"No hi ha cap connexió WLAN. Si baixeu l'actualització a través d'una xarxa mòbil, es poden aplicar costos per l'ús de dades. Voleu continuar?"</string>
+    <string name="hiai_selection_download_tip">"No s'ha pogut baixar el complement. Habiliteu \"Actualitzar automàticament per WLAN\" a Configuració> HUAWEI Assistant > Més > Millora de l'experiència."</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Baixada interrompuda. No esteu connectat a cap xarxa WLAN. Voleu reprendre la baixada del contingut predefinit utilitzant les dades mòbils (queden %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">"Baixeu les il·lustracions predefinides (%1$s) per veure-les. No esteu connectat a cap WLAN. Si feu la baixada ara, és possible que s'apliquin càrrecs per ús de dades. Voleu fer la baixada igualment?"</string>
+    <string name="preset_resource_download_msg_without_wlan">"Per utilitzar %1$s, heu de baixar el paquet predefinit, que inclou %2$s. Com que ara no teniu cap connexió WLAN activa, s'aplicaran càrrecs pel trànsit de dades. Voleu fer la baixada igualment?"</string>
+    <string name="rc_download_not_wifi_hint">No hi ha connexió WLAN. Voleu fer la baixada amb dades mòbils?</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_selector" android:background="@drawable/shape_selector_round_corner_background" android:padding="@dimen/dimen_2dp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwselector.widget.HwSelector android:id="@id/select_mode" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_28dp" style="@style/Widget.Emui.HiCreateSelector.NoIcon" />
+</LinearLayout>

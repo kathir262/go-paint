@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/home_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="left" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/black" app:cardCornerRadius="@dimen/dimen_12dp">
+        <huawei.android.widget.ImageView android:id="@id/preview_item_img" android:layout_width="fill_parent" android:layout_height="@dimen/rc_paper_preview_height" android:src="@drawable/img_noimage" android:scaleType="centerCrop" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

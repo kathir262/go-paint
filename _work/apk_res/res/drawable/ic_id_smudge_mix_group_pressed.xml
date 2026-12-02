@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="22.0dip" android:width="24.0dip" android:autoMirrored="true" android:viewportWidth="24.0" android:viewportHeight="22.0" xmlns:aapt="http://schemas.android.com/aapt"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_smudge_mix_group_pressed__0" android:pathData="M12.333,16C14.848,16 18.26,14.196 22.568,10.589L22.568,10.589C22.709,10.47 22.726,10.26 22.608,10.119C22.59,10.099 22.571,10.081 22.549,10.065C18.25,6.911 14.845,5.333 12.333,5.333C8.467,5.333 5.871,7.721 5.871,10.667C5.871,13.612 8.467,16 12.333,16Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="@drawable/$ic_id_smudge_mix_group_pressed__1" android:pathData="M12.333,16C14.848,16 18.26,14.196 22.568,10.589L22.568,10.589C22.709,10.47 22.726,10.26 22.608,10.119C22.59,10.099 22.571,10.081 22.549,10.065C18.25,6.911 14.845,5.333 12.333,5.333C8.467,5.333 5.871,7.721 5.871,10.667C5.871,13.612 8.467,16 12.333,16Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.7550418" android:fillAlpha="0.7550418" android:fillType="nonZero" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,0h24v21.333h-24z" />
+        <path android:fillColor="#ffffffff" android:pathData="M-0.667,6.667C0.642,6.722 1.967,6.834 3.309,7.001C4.65,7.169 5.847,7.391 6.898,7.667C7.188,8.69 7.333,9.698 7.333,10.69C7.333,11.683 7.188,12.675 6.898,13.667C5.867,13.934 4.682,14.152 3.345,14.319C2.008,14.486 0.67,14.602 -0.667,14.667L-0.667,6.667Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+        <group>
+            <clip-path android:pathData="M-0.667,6.667C0.642,6.722 1.967,6.834 3.309,7.001C4.65,7.169 5.847,7.391 6.898,7.667C7.188,8.69 7.333,9.698 7.333,10.69C7.333,11.683 7.188,12.675 6.898,13.667C5.867,13.934 4.682,14.152 3.345,14.319C2.008,14.486 0.67,14.602 -0.667,14.667L-0.667,6.667Z" />
+            <path android:fillColor="@drawable/$ic_id_smudge_mix_group_pressed__2" android:pathData="M-0.667,6.667C0.642,6.722 1.968,6.833 3.309,7.001C4.65,7.169 5.847,7.391 6.898,7.667C7.188,8.69 7.333,9.698 7.333,10.69C7.333,11.682 7.188,12.674 6.898,13.667C5.867,13.934 4.683,14.151 3.345,14.319C2.008,14.486 0.671,14.602 -0.667,14.667L-0.667,6.667Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.2" android:fillAlpha="0.2" android:fillType="evenOdd" />
+        </group>
+        <group>
+            <clip-path android:pathData="M-0.667,6.667C0.642,6.722 1.967,6.834 3.309,7.001C4.65,7.169 5.847,7.391 6.898,7.667C7.188,8.69 7.333,9.698 7.333,10.69C7.333,11.683 7.188,12.675 6.898,13.667C5.867,13.934 4.682,14.152 3.345,14.319C2.008,14.486 0.67,14.602 -0.667,14.667L-0.667,6.667Z" />
+            <path android:fillColor="@drawable/$ic_id_smudge_mix_group_pressed__3" android:pathData="M-0.667,6.667C0.642,6.722 1.968,6.833 3.309,7.001C4.65,7.169 5.847,7.391 6.898,7.667C7.188,8.69 7.333,9.698 7.333,10.69C7.333,11.682 7.188,12.674 6.898,13.667C5.867,13.934 4.683,14.151 3.345,14.319C2.008,14.486 0.671,14.602 -0.667,14.667L-0.667,6.667Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.2" android:fillAlpha="0.2" android:fillType="evenOdd" />
+        </group>
+        <group>
+            <clip-path android:pathData="M-0.667,6.667C0.642,6.722 1.967,6.834 3.309,7.001C4.65,7.169 5.847,7.391 6.898,7.667C7.188,8.69 7.333,9.698 7.333,10.69C7.333,11.683 7.188,12.675 6.898,13.667C5.867,13.934 4.682,14.152 3.345,14.319C2.008,14.486 0.67,14.602 -0.667,14.667L-0.667,6.667Z" />
+            <path android:fillColor="#00000000" android:pathData="M-4.256,4.667C-2.947,4.749 -1.622,4.917 -0.28,5.168C1.061,5.42 2.258,5.752 3.309,6.167C3.599,7.702 3.744,9.214 3.744,10.702C3.744,12.19 3.599,13.678 3.309,15.167C2.278,15.568 1.093,15.894 -0.244,16.145C-1.581,16.395 -2.919,16.569 -4.256,16.667L-4.256,4.667Z" android:strokeColor="#ff888888" android:strokeWidth="1.3333334" android:fillType="evenOdd" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d találat</item>
+        <item quantity="one">%1$d találat</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d találat</item>
+        <item quantity="one">%1$d találat</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d ecset importálása meghiúsult.</item>
+        <item quantity="one">%1$s. %2$d ecset importálása meghiúsult.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d ecset sikeresen importálva</item>
+        <item quantity="one">%1$d ecset sikeresen importálva</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d ecset importálása nem lehetséges.</item>
+        <item quantity="one">%1$d ecset importálása nem lehetséges.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d ecset exportálása nem lehetséges.</item>
+        <item quantity="one">%1$d ecset exportálása nem lehetséges.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d réteg</item>
+        <item quantity="one">%1$d réteg</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Töröl %1$d erőforrást?</item>
+        <item quantity="one">Töröl %1$d erőforrást?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d nap a törlésig</item>
+        <item quantity="one">%d nap a törlésig</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d mappa törlése?</item>
+        <item quantity="one">%1$d mappa törlése?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d alkotás törlése?</item>
+        <item quantity="one">%1$d alkotás törlése?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d mappa végleges törlése?</item>
+        <item quantity="one">%1$d mappa végleges törlése?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d alkotás végleges törlése?</item>
+        <item quantity="one">%1$d alkotás végleges törlése?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d képet nem lehet importálni.</item>
+        <item quantity="one">%1$s %2$d képet nem lehet importálni.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d kép importálva.</item>
+        <item quantity="one">%1$d kép importálva.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d elem kijelölve</item>
+        <item quantity="one">%1$d elem kijelölve</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">A leírásnak legalább %d karakterből kell állnia. Ha lehet, képernyőképeket is adjon hozzá.</item>
+        <item quantity="one">A leírásnak legalább %d karakterből kell állnia. Ha lehet, képernyőképeket is adjon hozzá.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Nem lehet megosztani. Több mint %d fájl kiválasztva.</item>
+        <item quantity="one">Nem lehet megosztani. Több mint %d fájl kiválasztva.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elem</item>
+        <item quantity="one">%d elem</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elem</item>
+        <item quantity="one">%d elem</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d új értesítés</item>
+        <item quantity="one">%d új értesítés</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Oldal: %1$d</item>
+        <item quantity="one">Oldal: %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Színek: %1$s</item>
+        <item quantity="one">Színek: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s szín</item>
+        <item quantity="one">%1$s szín</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s ecset</item>
+        <item quantity="one">%1$s ecset</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elem</item>
+        <item quantity="one">%1$s elem</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Összesen: %1$s</item>
+        <item quantity="one">Összesen: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Textúrák: %1$s</item>
+        <item quantity="one">Textúrák: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s letöltés</item>
+        <item quantity="one">%1$s letöltés</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Várakozás a szerverre (kb. %1$d perc)…</item>
+        <item quantity="one">Várakozás a szerverre (kb. %1$d perc)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d kiválasztva</item>
+        <item quantity="one">%d kiválasztva</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Összesen: %1$d</item>
+        <item quantity="one">Összesen: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/ %1$d</item>
+        <item quantity="one">/ %1$d</item>
+    </plurals>
+</resources>

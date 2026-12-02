@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN 연결이 없습니다. 모바일 데이터를 사용하면 데이터 사용료가 부과될 수 있습니다. 모바일 데이터로 계속하시겠습니까?</string>
+    <string name="gopaint_stop_no_network">서비스를 종료하려면 인터넷 연결이 필요합니다. 계속하려면 모바일 데이터를 실행하거나 WLAN 네트워크에 연결하십시오.</string>
+    <string name="hiai_mobile_network_download">WLAN에 연결할 수 없습니다. 모바일 데이터를 사용하여 업데이트를 다운로드하면 데이터 사용료가 청구될 수 있습니다. 계속하시겠습니까?</string>
+    <string name="hiai_selection_download_tip">플러그인을 다운로드할 수 없습니다. 설정 > HUAWEI Assistant > 더 보기 > 경험 개선에서 \"WLAN 연결 시 자동 업데이트\"를 실행하십시오.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">다운로드가 중단되었습니다. WLAN 네트워크에 연결되지 않았습니다. 모바일 데이터를 사용하여 사전 설정된 콘텐츠의 다운로드를 재개하시겠습니까(%1$s 남음)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">사전 설정된 작품(%1$s)을 다운로드하여 감상하세요. WLAN에 연결되어 있지 않습니다. 지금 다운로드하면 데이터 사용료가 부과될 수 있습니다. 그래도 다운로드하시겠습니까?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s을(를) 사용하려면 %2$s 등의 사전 설정된 패키지를 다운로드해야 합니다. 현재 WLAN 네트워크에 연결되어 있지 않으므로 데이터 트래픽 요금이 발생합니다. 그래도 다운로드하시겠습니까?</string>
+    <string name="rc_download_not_wifi_hint">WLAN 연결이 없습니다. 모바일 데이터로 다운로드하시겠습니까?</string>
+</resources>

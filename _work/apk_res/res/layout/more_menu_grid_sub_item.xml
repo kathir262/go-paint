@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:tag="layout/more_menu_grid_sub_item_0" android:background="@drawable/canvas_list_item_bg" android:layout_width="@dimen/export_grid_item_height" android:layout_height="@dimen/export_grid_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <huawei.android.widget.ImageView android:id="@id/sub_image" android:tag="binding_1" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:layout_marginTop="@dimen/elementsMarginTiny1" />
+    <TextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorPrimary" android:gravity="center_vertical" android:id="@id/sub_title" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0" android:breakStrategy="balanced" android:autoSizeTextType="uniform" android:autoSizePresetSizes="@array/autoFontSizes" />
+</LinearLayout>

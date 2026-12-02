@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">የWLAN ግንኙነት የለም። የሞባይል ውሂብ የሚጠቀሙ ከሆነ የውሂብ አጠቃቀም ክፍያዎች ሊከፈልባቸው ይችላል። በሞባይል ውሂብ ይቀጥሉ?</string>
+    <string name="gopaint_stop_no_network">አገልግሎቱን ስራ ለማስቆም የበይነመረብ ግንኙነት ያስፈልጋል። ለመቀጠል የሞባይል ውሂብን ስራ ያስጀምሩ ወይም ከWLAN አውታረ መረብ ጋር ይገናኙ።</string>
+    <string name="hiai_mobile_network_download">የWLAN ግንኙነት የለም። የሞባይል ውሂብን በመጠቀም ዝማኔውን ካወረዱት የውሂብ አጠቃቀም ክፍያዎች ሊከፈልባቸው ይችላል። ይቀጥል?</string>
+    <string name="hiai_selection_download_tip">ተሰኪውን ማውረድ አልተቻለም። በቅንብሮች > HUAWEI Assistant > ተጨማሪ > ልምድ ማሻሻል ውስጥ “በWLAN ላይ በራስ-ሰር አዘምን”ን ስራ ያስጀምሩ።</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">ማውረድ ተቋርጧል። በWLAN አውታረ መረብ ላይ አይደሉም። የሞባይል ውሂብን በመጠቀም የቅድመ-ቅምጥ ይዘት ማውረድ ከቆመበት ይቀጥል (%1$s ይቀራል)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">ቅድመ-ቅምጥ የኪነ ጥበብ ስራዎችን (%1$s) ለማየት ያውርዷቸው። እርስዎ ከWLAN ጋር አልተገናኙም። አሁን ማውረድ የውሂብ ክፍያዎችን ሊያስከትል ይችላል። ቢሆንም ይውረድ?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$sን ለመጠቀም የቅድመ-ቅምጥ ጥቅሉን ማውረድ ይኖርብዎታል፣ ይህም %2$s ያካትታል። በአሁኑ ጊዜ ከWLAN አውታረ መረብ ጋር አልተገናኙም፣ ስለዚህ የውሂብ ትራፊክ ክፍያዎች ይኖራሉ። ቢሆንም ይውረድ?</string>
+    <string name="rc_download_not_wifi_hint">የWLAN ግንኙነት የለም። በሞባይል ውሂብ ይውረድ?</string>
+</resources>

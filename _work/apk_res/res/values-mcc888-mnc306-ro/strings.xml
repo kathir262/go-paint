@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Nu există conexiune la WLAN. Se pot aplica tarife de utilizare a datelor dacă utilizați date mobile. Continuați să utilizați date mobile?</string>
+    <string name="gopaint_stop_no_network">Este necesară o conexiune la internet pentru a dezactiva serviciul. Activați datele mobile sau conectați-vă la o rețea WLAN pentru a continua.</string>
+    <string name="hiai_mobile_network_download">Nicio conexiune WLAN. Se pot aplica taxe pentru utilizarea datelor, dacă descărcați actualizarea prin date mobile. Continuați?</string>
+    <string name="hiai_selection_download_tip">Nu s-a putut descărca plug-inul. Activați „Actualizare automată prin WLAN” din Setări > HUAWEI Assistant > Mai multe > Îmbunătățirea experienței.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Descărcare întreruptă. Nu sunteți conectat la o rețea WLAN. Reluați descărcarea conținutului presetat folosind conexiunea de date mobile (%1$s rămas)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Descărcați creațiile grafice presetate (%1$s) pentru a le vizualiza. Nu sunteți conectat/ă la WLAN. Rularea în acest moment a descărcării poate duce la costuri cu traficul de date. Descărcați oricum?</string>
+    <string name="preset_resource_download_msg_without_wlan">Pentru a folosi %1$s, trebuie să descărcați pachetul prestabilit, care include %2$s. În prezent, nu sunteți conectat la o rețea WLAN, astfel încât vor fi suportate taxe pentru traficul de date. Descărcați oricum?</string>
+    <string name="rc_download_not_wifi_hint">Nu există conexiune WLAN. Descărcați utilizând datele mobile?</string>
+</resources>

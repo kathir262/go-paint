@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Нет WLAN-соединения. При использовании мобильной сети передачи данных может взиматься дополнительная плата. Продолжить по мобильной сети?</string>
+    <string name="gopaint_stop_no_network">Для выключения службы требуется Интернет. Включите мобильную передачу данных или подключитесь к WLAN, чтобы продолжить.</string>
+    <string name="hiai_mobile_network_download">Нет WLAN-соединения. При загрузке обновления по мобильной сети передачи данных может взиматься дополнительная плата. Продолжить?</string>
+    <string name="hiai_selection_download_tip">Сбой загрузки плагина. Включите функцию Автообновление по WLAN в разделе Настройки > HUAWEI Assistant > Еще > Оптимизация обслуживания.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Загрузка прервана. Нет подключения к сети WLAN. Возобновить загрузку примеров работ по мобильной сети передачи данных (осталось %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Загрузите примеры работ (%1$s) для их просмотра. Вы не подключены к сети WLAN. Если загрузить сейчас, может использоваться мобильный трафик. Загрузить?</string>
+    <string name="preset_resource_download_msg_without_wlan">Чтобы использовать %1$s, потребуется загрузить пакет с примерами элементов, который включает %2$s. Устройство не подключено к сети WLAN, поэтому будет взиматься плата за мобильный трафик. Загрузить?</string>
+    <string name="rc_download_not_wifi_hint">Нет WLAN-соединения. Загрузить по мобильной сети?</string>
+</resources>

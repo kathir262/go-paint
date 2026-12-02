@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">No WLAN connection. Data usage fees may apply if you use mobile data. Continue with mobile data?</string>
+    <string name="gopaint_stop_no_network">An Internet connection is required to disable service. Enable mobile data or connect to a WLAN network to continue.</string>
+    <string name="hiai_mobile_network_download">No WLAN connection. Data usage fees may apply if you download the update using mobile data. Continue?</string>
+    <string name="hiai_selection_download_tip">Unable to download the plug-in. Enable \"Auto-update over WLAN\" in Settings > HUAWEI Assistant > More > Experience enhancement.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">"Download interrupted. You aren't on a WLAN network. Resume download of preset content using mobile data (%1$s remaining)?"</string>
+    <string name="hicreate_works_resource_download_without_wlan">"Download preset artwork (%1$s) to view them. You aren't connected to WLAN. Downloading now may result in data charges. Download anyway?"</string>
+    <string name="preset_resource_download_msg_without_wlan">To use %1$s, you need to download the preset package, which includes the %2$s. You are currently not connected to a WLAN network, so data traffic charges will be incurred. Download anyway?</string>
+    <string name="rc_download_not_wifi_hint">No WLAN connection. Download with mobile data?</string>
+</resources>

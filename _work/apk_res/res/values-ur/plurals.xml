@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">‏%1$d نتائج</item>
+        <item quantity="one">‏%1$d نتیجہ</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">‏%1$d نتائج</item>
+        <item quantity="one">‏%1$d نتیجہ</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">‏%1$s۔ %2$d برشز درآمد کرنے میں ناکامی۔</item>
+        <item quantity="one">‏%1$s۔ %2$d برش درآمد کرنے میں ناکامی۔</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">‏%1$d برشز کامیابی سے درآمد ہو گئے</item>
+        <item quantity="one">‏%1$d برش کامیابی سے درآمد ہو گیا</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">‏%1$d برشز کو درآمد کرنے سے قاصر ہیں۔</item>
+        <item quantity="one">‏%1$d برش کو درآمد کرنے سے قاصر ہیں۔</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">‏%1$d برشز کو برآمد کرنے سے قاصر ہیں۔</item>
+        <item quantity="one">‏%1$d برش کو برآمد کرنے سے قاصر ہیں۔</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">‏%1$d پرتیں</item>
+        <item quantity="one">‏%1$d پرت</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">‏%1$d وسائل حذف کریں؟</item>
+        <item quantity="one">‏%1$d وسیلہ حذف کریں؟</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">حذف ہونے میں %d دن</item>
+        <item quantity="one">حذف ہونے میں %d دن</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">‏%1$d فولڈرز حذف کریں؟</item>
+        <item quantity="one">‏%1$d فولڈر حذف کریں؟</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">‏%1$d آرٹ ورکس حذف کریں؟</item>
+        <item quantity="one">‏%1$d آرٹ ورک حذف کریں؟</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">‏%1$d فولڈرز کو مستقل طور پر حذف کریں؟</item>
+        <item quantity="one">‏%1$d فولڈر کو مستقل طور پر حذف کریں؟</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">‏%1$d آرٹ ورکس کو مستقل طور پر حذف کریں؟</item>
+        <item quantity="one">‏%1$d آرٹ ورک کو مستقل طور پر حذف کریں؟</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">‏%1$s %2$d تصاویر درآمد کرنے سے قاصر ہیں۔</item>
+        <item quantity="one">‏%1$s %2$d تصویر درآمد کرنے سے قاصر ہیں۔</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">‏%1$d تصاویر درآمد کر لیں۔</item>
+        <item quantity="one">‏%1$d تصویر درآمد کر لی۔</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d آئٹمز منتخب شدہ ہیں</item>
+        <item quantity="one">%1$d آئٹم منتخب شدہ ہے</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">وضاحت کم از کم %d حروف طویل ہونی چاہئے۔ اگر ممکن ہو تو اسکرین شاٹس شامل کریں۔</item>
+        <item quantity="one">وضاحت کم از کم حرف %d طویل ہونی چاہئے۔ اگر ممکن ہو تو اسکرین شاٹس شامل کریں۔</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">شیئر کرنے سے قاصر ہیں۔ %d سے زائد فائلز منتخب شدہ ہیں۔</item>
+        <item quantity="one">شیئر کرنے سے قاصر ہیں۔ %d سے زائد فائل منتخب شدہ ہے۔</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d آئٹمز</item>
+        <item quantity="one">%d آئٹم</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">‏%d آئٹمز</item>
+        <item quantity="one">‏%d آئٹم</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d نئی اطلاعات</item>
+        <item quantity="one">%d نئی اطلاع</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">صفحہ %1$d</item>
+        <item quantity="one">صفحہ %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">رنگ: %1$s</item>
+        <item quantity="one">رنگ: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">‏%1$s رنگ</item>
+        <item quantity="one">‏%1$s رنگ</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">‏%1$s برشز</item>
+        <item quantity="one">‏%1$s برش</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">‏%1$s آئٹمز</item>
+        <item quantity="one">‏%1$s آئٹم</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">کل: %1$s</item>
+        <item quantity="one">کل: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">بناوٹیں: %1$s</item>
+        <item quantity="one">بناوٹیں: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">‏%1$s ڈاؤن لوڈز</item>
+        <item quantity="one">‏%1$s ڈاؤن لوڈ</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">سرور کا انتظار کیا جا رہا ہے (تقریباً %1$d منٹ)…</item>
+        <item quantity="one">سرور کا انتظار کیا جا رہا ہے (تقریباً %1$d منٹ)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">‏%d منتخب شدہ ہیں</item>
+        <item quantity="one">‏%d منتخب شدہ ہے</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">کل: %1$d</item>
+        <item quantity="one">کل: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">کا %1$d</item>
+        <item quantity="one">کا %1$d</item>
+    </plurals>
+</resources>

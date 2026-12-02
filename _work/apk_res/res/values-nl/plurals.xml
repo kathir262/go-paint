@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d resultaten</item>
+        <item quantity="one">%1$d resultaat</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d resultaten</item>
+        <item quantity="one">%1$d resultaat</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d penselen importeren is mislukt.</item>
+        <item quantity="one">%1$s. %2$d penseel importeren is mislukt.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d penselen geïmporteerd</item>
+        <item quantity="one">%1$d penseel geïmporteerd</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Kan %1$d penselen niet importeren.</item>
+        <item quantity="one">Kan %1$d penseel niet importeren.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Kan %1$d penselen niet exporteren.</item>
+        <item quantity="one">Kan %1$d penseel niet exporteren.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d lagen</item>
+        <item quantity="one">%1$d laag</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Overige %1$d bronnen verwijderen?</item>
+        <item quantity="one">%1$d bron verwijderen?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dagen tot verwijdering</item>
+        <item quantity="one">%d dag tot verwijdering</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d mappen verwijderen?</item>
+        <item quantity="one">%1$d map verwijderen?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d artworks verwijderen?</item>
+        <item quantity="one">%1$d artwork verwijderen?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d mappen permanent verwijderen?</item>
+        <item quantity="one">%1$d map permanent verwijderen?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d artworks permanent verwijderen?</item>
+        <item quantity="one">%1$d artwork permanent verwijderen?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Kan %2$d afbeeldingen niet importeren.</item>
+        <item quantity="one">%1$s Kan %2$d afbeelding niet importeren.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d afbeeldingen geïmporteerd.</item>
+        <item quantity="one">%1$d afbeelding geïmporteerd.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d items geselecteerd</item>
+        <item quantity="one">%1$d item geselecteerd</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">De beschrijving moet ten minste %d tekens lang zijn. Voeg indien mogelijk schermafbeeldingen toe.</item>
+        <item quantity="one">De beschrijving moet ten minste %d teken lang zijn. Voeg indien mogelijk schermafbeeldingen toe.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Kan niet delen. Meer dan %d bestanden geselecteerd.</item>
+        <item quantity="one">Kan niet delen. Meer dan %d bestand geselecteerd.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d items</item>
+        <item quantity="one">%d item</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d items</item>
+        <item quantity="one">%d item</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nieuwe meldingen</item>
+        <item quantity="one">%d nieuwe melding</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Pagina %1$d</item>
+        <item quantity="one">Pagina %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Kleuren: %1$s</item>
+        <item quantity="one">Kleuren: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s kleuren</item>
+        <item quantity="one">%1$s kleur</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s penselen</item>
+        <item quantity="one">%1$s penseel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s items</item>
+        <item quantity="one">%1$s item</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Totaal: %1$s</item>
+        <item quantity="one">Totaal: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Texturen: %1$s</item>
+        <item quantity="one">Texturen: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s downloads</item>
+        <item quantity="one">%1$s download</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Wachten op server (Est. %1$d min)…</item>
+        <item quantity="one">Wachten op server (Est. %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d geselecteerd</item>
+        <item quantity="one">%d geselecteerd</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Totaal: %1$d</item>
+        <item quantity="one">Totaal: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">van %1$d</item>
+        <item quantity="one">van %1$d</item>
+    </plurals>
+</resources>

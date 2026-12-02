@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/filter_item_layout" android:background="@drawable/canvas_list_item_bg" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_filter_list_item_height" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/dimen_12dp">
+        <View android:orientation="horizontal" android:id="@id/guideline_item_bottom" android:background="#1affffff" android:layout_width="0.0dip" android:layout_height="1.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+        <com.huawei.hicreate.app.filter.view.GradientTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/textColorPrimary" android:id="@id/filter_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

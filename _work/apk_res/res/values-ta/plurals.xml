@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d உருப்படிகள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d உருப்படி தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">விளக்கம் குறைந்தபட்சம் %d எழுத்துக்குறிகள் நீளத்தில் இருக்க வேண்டும். முடிந்தால் திரைப்பிடிப்புகளைச் சேர்க்கவும்.</item>
+        <item quantity="one">விளக்கம் குறைந்தபட்சம் %d எழுத்துக்குறி நீளத்தில் இருக்க வேண்டும். முடிந்தால் திரைப்பிடிப்புகளைச் சேர்க்கவும்.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d புதிய அறிவிப்புகள்</item>
+        <item quantity="one">%d புதிய அறிவிப்பு</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">பக்கம் %1$d</item>
+        <item quantity="one">பக்கம் %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/ %1$d</item>
+        <item quantity="one">/ %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="AutoFontBody1">
+        <item>@dimen/textSizeBody3</item>
+        <item>@dimen/textSizeBody2</item>
+        <item>@dimen/textSizeBody1</item>
+    </array>
+    <array name="autoFontSizes">
+        <item>@dimen/textSizeBody4</item>
+        <item>@dimen/textSizeCaption</item>
+        <item>@dimen/textSizeBody3</item>
+    </array>
+    <array name="brushPreviewAutoFontSizes">
+        <item>@dimen/textSizeBody1</item>
+        <item>@dimen/textSizeBody2</item>
+        <item>@dimen/textSizeBody3</item>
+        <item>@dimen/textSizeCaption</item>
+        <item>@dimen/textSizeBody3</item>
+    </array>
+    <array name="colorCardAutoFontSizes">
+        <item>@dimen/textSizeCaption</item>
+        <item>@dimen/textSizeBody3</item>
+        <item>@dimen/textSizeBody2</item>
+    </array>
+    <string-array name="community_share_white_list">
+        <item>@string/fan_url_all_circle</item>
+        <item>@string/fan_url_user_home</item>
+        <item>@string/fan_url_user_blue_v</item>
+        <item>@string/fan_url_hashtag</item>
+        <item>@string/fan_url_post_article</item>
+        <item>@string/fan_url_post_question</item>
+        <item>@string/fan_url_post_dynamic</item>
+        <item>@string/fan_url_post_video</item>
+        <item>@string/fan_url_post_h5builder</item>
+    </string-array>
+    <string-array name="doubleBrushBlendMode">
+        <item>@string/brush_blend_mode_normal</item>
+        <item>@string/brush_blend_mode_multiply</item>
+        <item>@string/brush_blend_mode_darken</item>
+        <item>@string/brush_blend_mode_color_burn</item>
+        <item>@string/brush_blend_mode_linear_burn</item>
+        <item>@string/brush_blend_mode_lighten</item>
+        <item>@string/brush_blend_mode_color_dodge</item>
+        <item>@string/brush_blend_mode_overlay</item>
+        <item>@string/brush_blend_mode_hard_mix</item>
+        <item>@string/brush_blend_mode_difference</item>
+        <item>@string/brush_blend_mode_subtract</item>
+        <item>@string/brush_blend_mode_divide</item>
+        <item>@string/brush_blend_mode_linear_height</item>
+    </string-array>
+    <string-array name="grainBlendMode">
+        <item>@string/brush_blend_mode_multiply</item>
+        <item>@string/brush_blend_mode_darken</item>
+        <item>@string/brush_blend_mode_color_burn</item>
+        <item>@string/brush_blend_mode_linear_burn</item>
+        <item>@string/brush_blend_mode_lighten</item>
+        <item>@string/brush_blend_mode_color_dodge</item>
+        <item>@string/brush_blend_mode_overlay</item>
+        <item>@string/brush_blend_mode_hard_mix</item>
+        <item>@string/brush_blend_mode_difference</item>
+        <item>@string/brush_blend_mode_subtract</item>
+        <item>@string/brush_blend_mode_divide</item>
+        <item>@string/brush_blend_mode_height</item>
+        <item>@string/brush_blend_mode_linear_height</item>
+    </string-array>
+    <string-array name="grainFiltering">
+        <item>@string/grainFiltering_no_filtering</item>
+        <item>@string/grainFiltering_classic_filtering</item>
+        <item>@string/grainFiltering_improved_filtering</item>
+    </string-array>
+    <string-array name="grainMode">
+        <item>@string/grainMode_move</item>
+        <item>@string/grainMode_texture</item>
+    </string-array>
+    <array name="huawei_module_network_services" />
+    <array name="networkkit_httpdns_anycastip_array" />
+    <array name="noiseButtonAutoFontSizes">
+        <item>@dimen/textSizeBody4</item>
+        <item>@dimen/textSizeCaption</item>
+        <item>@dimen/textSizeBody3</item>
+        <item>@dimen/textSizeBody2</item>
+    </array>
+    <string-array name="propertiesSmudgeMode">
+        <item>@string/propertiesClassic</item>
+        <item>@string/propertiesUniform</item>
+    </string-array>
+    <string-array name="rc_tab_names">
+        <item>@string/filter_mode_brush</item>
+        <item>@string/paper_paper_tab</item>
+        <item>@string/ai_line_draft_sketch_image</item>
+    </string-array>
+    <string-array name="renderingBlendMode">
+        <item>@string/brush_blend_mode_multiply</item>
+        <item>@string/brush_blend_mode_darken</item>
+        <item>@string/brush_blend_mode_color_burn</item>
+        <item>@string/brush_blend_mode_linear_burn</item>
+        <item>@string/brush_blend_mode_darker_color</item>
+        <item>@string/brush_blend_mode_normal</item>
+        <item>@string/brush_blend_mode_lighten</item>
+        <item>@string/brush_blend_mode_screen</item>
+        <item>@string/brush_blend_mode_color_dodge</item>
+        <item>@string/brush_blend_mode_add</item>
+        <item>@string/brush_blend_mode_lighter_color</item>
+        <item>@string/brush_blend_mode_overlay</item>
+        <item>@string/brush_blend_mode_soft_light</item>
+        <item>@string/brush_blend_mode_hard_light</item>
+        <item>@string/brush_blend_mode_vivid_light</item>
+        <item>@string/brush_blend_mode_linear_light</item>
+        <item>@string/brush_blend_mode_pin_light</item>
+        <item>@string/brush_blend_mode_hard_mix</item>
+        <item>@string/brush_blend_mode_difference</item>
+        <item>@string/brush_blend_mode_exclusion</item>
+        <item>@string/brush_blend_mode_subtract</item>
+        <item>@string/brush_blend_mode_divide</item>
+        <item>@string/brush_blend_mode_hue</item>
+        <item>@string/brush_blend_mode_saturation</item>
+        <item>@string/brush_blend_mode_color</item>
+        <item>@string/brush_blend_mode_luminosity</item>
+        <item>@string/brush_blend_mode_behind</item>
+    </string-array>
+    <string-array name="renderingBurntEdgesMode">
+        <item>@string/brush_blend_mode_multiply</item>
+        <item>@string/brush_blend_mode_darken</item>
+        <item>@string/brush_blend_mode_color_burn</item>
+        <item>@string/brush_blend_mode_linear_burn</item>
+        <item>@string/brush_blend_mode_darker_color</item>
+        <item>@string/brush_blend_mode_normal</item>
+        <item>@string/brush_blend_mode_lighten</item>
+        <item>@string/brush_blend_mode_screen</item>
+        <item>@string/brush_blend_mode_color_dodge</item>
+        <item>@string/brush_blend_mode_add</item>
+        <item>@string/brush_blend_mode_lighter_color</item>
+        <item>@string/brush_blend_mode_overlay</item>
+        <item>@string/brush_blend_mode_soft_light</item>
+        <item>@string/brush_blend_mode_hard_light</item>
+        <item>@string/brush_blend_mode_vivid_light</item>
+        <item>@string/brush_blend_mode_linear_light</item>
+        <item>@string/brush_blend_mode_pin_light</item>
+        <item>@string/brush_blend_mode_hard_mix</item>
+        <item>@string/brush_blend_mode_difference</item>
+        <item>@string/brush_blend_mode_exclusion</item>
+        <item>@string/brush_blend_mode_subtract</item>
+        <item>@string/brush_blend_mode_divide</item>
+        <item>@string/brush_blend_mode_hue</item>
+        <item>@string/brush_blend_mode_saturation</item>
+        <item>@string/brush_blend_mode_color</item>
+        <item>@string/brush_blend_mode_luminosity</item>
+        <item>@string/brush_blend_mode_behind</item>
+    </string-array>
+    <string-array name="renderingMode">
+        <item>@string/rendering_mode_light_glaze</item>
+        <item>@string/rendering_mode_uniformed_glaze</item>
+        <item>@string/rendering_mode_uniformed_blending</item>
+        <item>@string/rendering_mode_intense_blending</item>
+    </string-array>
+    <string-array name="shapeControl">
+        <item>@string/control_close</item>
+        <item>@string/shapeAzimuth</item>
+        <item>@string/control_roll_angle</item>
+        <item>@string/control_follow_brush_tip_and_roll_angle</item>
+    </string-array>
+    <string-array name="shapeFiltering">
+        <item>@string/grainFiltering_no_filtering</item>
+        <item>@string/grainFiltering_classic_filtering</item>
+        <item>@string/grainFiltering_improved_filtering</item>
+    </string-array>
+    <string-array name="smoothMode">
+        <item>@string/nearest_neighbor</item>
+        <item>@string/bilinear</item>
+        <item>@string/double_stereoscopic</item>
+    </string-array>
+    <string-array name="unit">
+        <item>@string/unit_px_easy</item>
+        <item>@string/unit_mm_easy</item>
+        <item>@string/unit_cm</item>
+        <item>@string/unit_in_easy</item>
+    </string-array>
+</resources>

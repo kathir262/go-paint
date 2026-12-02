@@ -1,0 +1,157 @@
+[
+  {
+    "screenWidth": 3000,
+    "screenHeight": 2000,
+    "presetContent": [
+      {
+        "id": "100010",
+        "name": "cosmic_symphony",
+        "pixelWidth": 3000,
+        "pixelHeight": 2000,
+        "rate": "px",
+        "folderId": "",
+        "fileSize": 36924342,
+        "folderName": "",
+        "cloudFileName": "master_cosmic_symphony_120401146_202403112141_19172",
+        "snapshotUri": "file:///android_asset/presetSnapshot/master_cosmic_symphony_120401146_202403112141_19172.webp"
+      },
+      {
+        "id": "100011",
+        "name": "spring_scene",
+        "pixelWidth": 3000,
+        "pixelHeight": 2000,
+        "rate": "px",
+        "folderId": "",
+        "fileSize": 23220280,
+        "folderName": "",
+        "cloudFileName": "master_spring_scene_120401146_202403092121_06828",
+        "snapshotUri": "file:///android_asset/presetSnapshot/master_spring_scene_120401146_202403092121_06828.webp"
+      },
+      {
+        "id": "100012",
+        "name": "practise_cat",
+        "pixelWidth": 2560,
+        "pixelHeight": 1707,
+        "rate": "px",
+        "folderId": "10009000",
+        "fileSize": 652015,
+        "folderName": "practise_folder_name",
+        "cloudFileName": "practise_practise_cat_120401146_202403112123_47008",
+        "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_cat_120401146_202403112123_47008.webp"
+      },
+      {
+        "id": "100012",
+        "name": "practise_dog",
+        "pixelWidth": 1775,
+        "pixelHeight": 1500,
+        "rate": "px",
+        "folderId": "10009000",
+        "fileSize": 1420817,
+        "folderName": "practise_folder_name",
+        "cloudFileName": "practise_practise_dog_120401146_202403120239_10283",
+        "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_dog_120401146_202403120239_10283.webp"
+      },
+      {
+        "id": "100012",
+        "name": "practise_goldfish",
+        "pixelWidth": 2048,
+        "pixelHeight": 1080,
+        "rate": "px",
+        "folderId": "10009000",
+        "fileSize": 1352796,
+        "folderName": "practise_folder_name",
+        "cloudFileName": "practise_practise_goldfish_120401146_202403120239_10283",
+        "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_goldfish_120401146_202403120239_10283.webp"
+      },
+      {
+        "id": "100012",
+        "name": "practise_kite",
+        "pixelWidth": 2035,
+        "pixelHeight": 2035,
+        "rate": "px",
+        "folderId": "10009000",
+        "fileSize": 3256499,
+        "folderName": "practise_folder_name",
+        "cloudFileName": "practise_practise_kite_120401146_202403111738_32314",
+        "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_kite_120401146_202403111738_32314.webp"
+      }
+    ]
+  },
+  {
+  "screenWidth": 2560,
+  "screenHeight": 1600,
+  "presetContent": [
+  {
+    "id": "100010",
+    "name": "cosmic_symphony",
+    "pixelWidth": 2560,
+    "pixelHeight": 1600,
+    "rate": "px",
+    "folderId": "",
+    "fileSize": 31180461,
+    "folderName": "",
+    "cloudFileName": "master_cosmic_symphony_120401146_202403112146_32633",
+    "snapshotUri": "file:///android_asset/presetSnapshot/master_cosmic_symphony_120401146_202403112141_19172.webp"
+  },
+  {
+    "id": "100011",
+    "name": "spring_scene",
+    "pixelWidth": 2560,
+    "pixelHeight": 1600,
+    "rate": "px",
+    "folderId": "",
+    "fileSize": 16454490,
+    "folderName": "",
+    "cloudFileName": "master_spring_scene_120401146_202403092120_49979",
+    "snapshotUri": "file:///android_asset/presetSnapshot/master_spring_scene_120401146_202403092121_06828.webp"
+  },
+  {
+    "id": "100012",
+    "name": "practise_cat",
+    "pixelWidth": 2560,
+    "pixelHeight": 1707,
+    "rate": "px",
+    "folderId": "10009000",
+    "fileSize": 652015,
+    "folderName": "practise_folder_name",
+    "cloudFileName": "practise_practise_cat_120401146_202403112123_47008",
+    "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_cat_120401146_202403112123_47008.webp"
+  },
+  {
+    "id": "100012",
+    "name": "practise_dog",
+    "pixelWidth": 1775,
+    "pixelHeight": 1500,
+    "rate": "px",
+    "folderId": "10009000",
+    "fileSize": 1420817,
+    "folderName": "practise_folder_name",
+    "cloudFileName": "practise_practise_dog_120401146_202403120239_10283",
+    "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_dog_120401146_202403120239_10283.webp"
+  },
+    {
+      "id": "100012",
+      "name": "practise_goldfish",
+      "pixelWidth": 2048,
+      "pixelHeight": 1080,
+      "rate": "px",
+      "folderId": "10009000",
+      "fileSize": 1352796,
+      "folderName": "practise_folder_name",
+      "cloudFileName": "practise_practise_goldfish_120401146_202403120239_10283",
+      "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_goldfish_120401146_202403120239_10283.webp"
+    },
+    {
+      "id": "100012",
+      "name": "practise_kite",
+      "pixelWidth": 2035,
+      "pixelHeight": 2035,
+      "rate": "px",
+      "folderId": "10009000",
+      "fileSize": 3256499,
+      "folderName": "practise_folder_name",
+      "cloudFileName": "practise_practise_kite_120401146_202403111738_32314",
+      "snapshotUri": "file:///android_asset/presetSnapshot/practise_practise_kite_120401146_202403111738_32314.webp"
+    }]
+  }
+]

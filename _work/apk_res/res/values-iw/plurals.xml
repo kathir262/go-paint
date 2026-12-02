@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">‏%1$d תוצאות</item>
+        <item quantity="one">תוצאה %1$d</item>
+        <item quantity="two">‏%1$d תוצאות</item>
+        <item quantity="many">‏%1$d תוצאות</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">‏%1$d תוצאות</item>
+        <item quantity="one">תוצאה %1$d</item>
+        <item quantity="two">‏%1$d תוצאות</item>
+        <item quantity="many">‏%1$d תוצאות</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">‏%1$s. הייבוא של %2$d מברשות נכשל.</item>
+        <item quantity="one">‏%1$s. הייבוא של מברשת %2$d נכשל.</item>
+        <item quantity="two">‏%1$s. הייבוא של %2$d מברשות נכשל.</item>
+        <item quantity="many">‏%1$s. הייבוא של %2$d מברשות נכשל.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">‏%1$d מברשות יובאו בהצלחה</item>
+        <item quantity="one">מברשת %1$d יובאה בהצלחה</item>
+        <item quantity="two">‏%1$d מברשות יובאו בהצלחה</item>
+        <item quantity="many">‏%1$d מברשות יובאו בהצלחה</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">לא ניתן לייבא %1$d מברשות.</item>
+        <item quantity="one">לא ניתן לייבא מברשת %1$d.</item>
+        <item quantity="two">לא ניתן לייבא %1$d מברשות.</item>
+        <item quantity="many">לא ניתן לייבא %1$d מברשות.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">לא ניתן לייצא %1$d מברשות.</item>
+        <item quantity="one">לא ניתן לייצא מברשת %1$d.</item>
+        <item quantity="two">לא ניתן לייצא %1$d מברשות.</item>
+        <item quantity="many">לא ניתן לייצא %1$d מברשות.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">‏%1$d שכבות</item>
+        <item quantity="one">שכבה %1$d</item>
+        <item quantity="two">‏%1$d שכבות</item>
+        <item quantity="many">‏%1$d שכבות</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">למחוק %1$d משאבים?</item>
+        <item quantity="one">למחוק משאב %1$d?</item>
+        <item quantity="two">למחוק %1$d משאבים?</item>
+        <item quantity="many">למחוק %1$d משאבים?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">‏%d ימים למחיקה</item>
+        <item quantity="one">יום %d למחיקה</item>
+        <item quantity="two">‏%d ימים למחיקה</item>
+        <item quantity="many">‏%d ימים למחיקה</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">האם למחוק %1$d תיקיות?</item>
+        <item quantity="one">האם למחוק תיקייה %1$d?</item>
+        <item quantity="two">האם למחוק %1$d תיקיות?</item>
+        <item quantity="many">האם למחוק %1$d תיקיות?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">האם למחוק %1$d יצירות?</item>
+        <item quantity="one">האם למחוק יצירה %1$d?</item>
+        <item quantity="two">האם למחוק %1$d יצירות?</item>
+        <item quantity="many">האם למחוק %1$d יצירות?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">האם למחוק לצמיתות %1$d תיקיות?</item>
+        <item quantity="one">האם למחוק לצמיתות תיקייה %1$d?</item>
+        <item quantity="two">האם למחוק לצמיתות %1$d תיקיות?</item>
+        <item quantity="many">האם למחוק לצמיתות %1$d תיקיות?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">האם למחוק לצמיתות %1$d יצירות?</item>
+        <item quantity="one">האם למחוק לצמיתות יצירה %1$d?</item>
+        <item quantity="two">האם למחוק לצמיתות %1$d יצירות?</item>
+        <item quantity="many">האם למחוק לצמיתות %1$d יצירות?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">‏%1$s לא ניתן לייבא %2$d תמונות.</item>
+        <item quantity="one">‏%1$s לא ניתן לייבא תמונה %2$d.</item>
+        <item quantity="two">‏%1$s לא ניתן לייבא %2$d תמונות.</item>
+        <item quantity="many">‏%1$s לא ניתן לייבא %2$d תמונות.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">יובאו %1$d תמונות.</item>
+        <item quantity="one">יובאה תמונה %1$d.</item>
+        <item quantity="two">יובאו %1$d תמונות.</item>
+        <item quantity="many">יובאו %1$d תמונות.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d פריטים נבחרו</item>
+        <item quantity="one">פריט %1$d נבחר</item>
+        <item quantity="two">%1$d פריטים נבחרו</item>
+        <item quantity="many">%1$d פריטים נבחרו</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">התיאור חייב להיות באורך של %d תווים לפחות. הוסף צילומי מסך אם ניתן.</item>
+        <item quantity="one">התיאור חייב להיות באורך של תו %d לפחות. הוסף צילומי מסך אם ניתן.</item>
+        <item quantity="two">התיאור חייב להיות באורך של %d תווים לפחות. הוסף צילומי מסך אם ניתן.</item>
+        <item quantity="many">התיאור חייב להיות באורך של %d תווים לפחות. הוסף צילומי מסך אם ניתן.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">לא ניתן לשתף. נבחרו יותר מ-%d קבצים.</item>
+        <item quantity="one">לא ניתן לשתף. נבחר יותר מקובץ %d.</item>
+        <item quantity="two">לא ניתן לשתף. נבחרו יותר מ-%d קבצים.</item>
+        <item quantity="many">לא ניתן לשתף. נבחרו יותר מ-%d קבצים.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d פריטים</item>
+        <item quantity="one">פריט %d</item>
+        <item quantity="two">%d פריטים</item>
+        <item quantity="many">%d פריטים</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">‏%d פריטים</item>
+        <item quantity="one">פריט %d</item>
+        <item quantity="two">‏%d פריטים</item>
+        <item quantity="many">‏%d פריטים</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">התראה חדשה אחת (%d)</item>
+        <item quantity="two">%d התראות חדשות</item>
+        <item quantity="many">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">עמוד %1$d</item>
+        <item quantity="one">עמוד %1$d</item>
+        <item quantity="two">עמוד %1$d</item>
+        <item quantity="many">עמוד %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">צבעים: %1$s</item>
+        <item quantity="one">צבעים: %1$s</item>
+        <item quantity="two">צבעים: %1$s</item>
+        <item quantity="many">צבעים: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">‏%1$s צבעים</item>
+        <item quantity="one">צבע %1$s</item>
+        <item quantity="two">‏%1$s צבעים</item>
+        <item quantity="many">‏%1$s צבעים</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">‏%1$s מברשות</item>
+        <item quantity="one">מברשת %1$s</item>
+        <item quantity="two">‏%1$s מברשות</item>
+        <item quantity="many">‏%1$s מברשות</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">‏%1$s פריטים</item>
+        <item quantity="one">פריט %1$s</item>
+        <item quantity="two">‏%1$s פריטים</item>
+        <item quantity="many">‏%1$s פריטים</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">סך הכול: %1$s</item>
+        <item quantity="one">סך הכול: %1$s</item>
+        <item quantity="two">סך הכול: %1$s</item>
+        <item quantity="many">סך הכול: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">מרקמים: %1$s</item>
+        <item quantity="one">מרקמים: %1$s</item>
+        <item quantity="two">מרקמים: %1$s</item>
+        <item quantity="many">מרקמים: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">‏%1$s הורדות</item>
+        <item quantity="one">הורדה %1$s</item>
+        <item quantity="two">‏%1$s הורדות</item>
+        <item quantity="many">‏%1$s הורדות</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">"ממתין לשרת (בערך %1$d דק')…"</item>
+        <item quantity="one">"ממתין לשרת (בערך דק' %1$d)…"</item>
+        <item quantity="two">"ממתין לשרת (בערך %1$d דק')…"</item>
+        <item quantity="many">"ממתין לשרת (בערך %1$d דק')…"</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">‏%d נבחרו</item>
+        <item quantity="one">‏%d נבחר</item>
+        <item quantity="two">‏%d נבחרו</item>
+        <item quantity="many">‏%d נבחרו</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">סה\"כ: %1$d</item>
+        <item quantity="one">סה\"כ: %1$d</item>
+        <item quantity="two">סה\"כ: %1$d</item>
+        <item quantity="many">סה\"כ: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">מתוך %1$d</item>
+        <item quantity="one">מתוך %1$d</item>
+        <item quantity="two">מתוך %1$d</item>
+        <item quantity="many">מתוך %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,177 @@
+.class public abstract Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;
+.super Landroidx/databinding/ViewDataBinding;
+.source "BrushAttributeImageLayoutBinding.java"
+
+
+# instance fields
+.field public final a:Landroid/view/View;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final b:Lcom/huawei/uikit/hwimageview/widget/HwImageView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final c:Landroid/widget/LinearLayout;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final d:Lhuawei/android/widget/ImageView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final e:Landroid/view/View;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final f:Landroid/widget/TextView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final g:Lcom/huawei/uikit/hwtextview/widget/HwTextView;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field protected h:Ljava/lang/String;
+    .annotation runtime Landroidx/databinding/Bindable;
+    .end annotation
+.end field
+
+.field protected i:Ljava/lang/String;
+    .annotation runtime Landroidx/databinding/Bindable;
+    .end annotation
+.end field
+
+.field protected j:Ljava/lang/Boolean;
+    .annotation runtime Landroidx/databinding/Bindable;
+    .end annotation
+.end field
+
+.field protected k:Ljava/lang/Boolean;
+    .annotation runtime Landroidx/databinding/Bindable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method protected constructor <init>(Ljava/lang/Object;Landroid/view/View;ILandroid/view/View;Lcom/huawei/uikit/hwimageview/widget/HwImageView;Landroid/widget/LinearLayout;Lhuawei/android/widget/ImageView;Landroid/view/View;Landroid/widget/TextView;Lcom/huawei/uikit/hwtextview/widget/HwTextView;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Landroidx/databinding/ViewDataBinding;-><init>(Ljava/lang/Object;Landroid/view/View;I)V
+
+    .line 2
+    iput-object p4, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->a:Landroid/view/View;
+
+    .line 3
+    iput-object p5, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->b:Lcom/huawei/uikit/hwimageview/widget/HwImageView;
+
+    .line 4
+    iput-object p6, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->c:Landroid/widget/LinearLayout;
+
+    .line 5
+    iput-object p7, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->d:Lhuawei/android/widget/ImageView;
+
+    .line 6
+    iput-object p8, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->e:Landroid/view/View;
+
+    .line 7
+    iput-object p9, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->f:Landroid/widget/TextView;
+
+    .line 8
+    iput-object p10, p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->g:Lcom/huawei/uikit/hwtextview/widget/HwTextView;
+
+    return-void
+.end method
+
+.method public static c(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;
+    .locals 1
+    .param p0    # Landroid/view/LayoutInflater;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p1    # Landroid/view/ViewGroup;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    invoke-static {}, Landroidx/databinding/DataBindingUtil;->getDefaultComponent()Landroidx/databinding/DataBindingComponent;
+
+    move-result-object v0
+
+    invoke-static {p0, p1, p2, v0}, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;->d(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;ZLjava/lang/Object;)Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static d(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;ZLjava/lang/Object;)Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;
+    .locals 1
+    .param p0    # Landroid/view/LayoutInflater;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p1    # Landroid/view/ViewGroup;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const v0, 0x7f0d0032
+
+    invoke-static {p0, v0, p1, p2, p3}, Landroidx/databinding/ViewDataBinding;->inflateInternal(Landroid/view/LayoutInflater;ILandroid/view/ViewGroup;ZLjava/lang/Object;)Landroidx/databinding/ViewDataBinding;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/huawei/hicreate/databinding/BrushAttributeImageLayoutBinding;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public abstract e(Ljava/lang/String;)V
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+.end method
+
+.method public abstract f(Ljava/lang/Boolean;)V
+    .param p1    # Ljava/lang/Boolean;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+.end method
+
+.method public abstract g(Ljava/lang/Boolean;)V
+    .param p1    # Ljava/lang/Boolean;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+.end method
+
+.method public abstract h(Ljava/lang/String;)V
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+.end method

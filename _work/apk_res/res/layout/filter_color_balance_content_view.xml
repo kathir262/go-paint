@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:tag="layout/filter_color_balance_content_view_0" android:paddingBottom="@dimen/color_picker_main_image_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.hicreate.app.workedit.view.widget.HiCreateSelector android:id="@id/selector" app:textSize="@dimen/textSizeBody2" style="@style/filter_selector" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/color_picker_main_image_padding">
+        <LinearLayout android:orientation="horizontal" android:id="@id/shadow_mode" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/shadow_cyan_to_red" android:tag="binding_2" app:right_title="@string/red" app:title="@string/cyan" style="@style/filter_seekbar_color_balance" />
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/shadow_magenta_to_green" android:tag="binding_3" android:layout_marginStart="@dimen/elementsMarginM" app:right_title="@string/green" app:title="@string/fuchsia" style="@style/filter_seekbar_color_balance" />
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/shadow_yellow_to_blue" android:tag="binding_4" android:layout_marginStart="@dimen/elementsMarginM" app:right_title="@string/blue" app:title="@string/yellow" style="@style/filter_seekbar_color_balance" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/midtones_mode" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/midtones_cyan_to_red" android:tag="binding_6" app:right_title="@string/red" app:title="@string/cyan" style="@style/filter_seekbar_color_balance" />
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/midtones_magenta_to_green" android:tag="binding_7" android:layout_marginStart="@dimen/elementsMarginM" app:right_title="@string/green" app:title="@string/fuchsia" style="@style/filter_seekbar_color_balance" />
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/midtones_yellow_to_blue" android:tag="binding_8" android:layout_marginStart="@dimen/elementsMarginM" app:right_title="@string/blue" app:title="@string/yellow" style="@style/filter_seekbar_color_balance" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/highlight_mode" android:tag="binding_9" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/highlight_cyan_to_red" android:tag="binding_10" app:right_title="@string/red" app:title="@string/cyan" style="@style/filter_seekbar_color_balance" />
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/highlight_magenta_to_green" android:tag="binding_11" android:layout_marginStart="@dimen/elementsMarginM" app:right_title="@string/green" app:title="@string/fuchsia" style="@style/filter_seekbar_color_balance" />
+            <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/highlight_yellow_to_blue" android:tag="binding_12" android:layout_marginStart="@dimen/elementsMarginM" app:right_title="@string/blue" app:title="@string/yellow" style="@style/filter_seekbar_color_balance" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

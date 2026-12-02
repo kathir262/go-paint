@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/request_no_material_layout" android:background="@color/home_background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/img_no_material" android:layout_width="@dimen/dimen_160dp" android:layout_height="@dimen/dimen_160dp" android:src="@drawable/rc_no_material" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/rc_text_14" android:textColor="@color/emui_text_tertiary_inverse_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:text="@string/no_material" />
+</LinearLayout>

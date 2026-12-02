@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/rc_dialog_bg" app:cardCornerRadius="@dimen/dimen_24dp" app:cardElevation="0.0dip" app:cardUseCompatPadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/dimen_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_24dp" android:paddingEnd="@dimen/dimen_24dp">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/base_dialog_top_icon" android:visibility="gone" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:layout_marginBottom="@dimen/dimen_16dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/rc_base_dialog_title" android:id="@id/base_dialog_title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/rc_base_dialog_sub_title" android:id="@id/base_dialog_sub_title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:layout_marginBottom="@dimen/dimen_8dp" />
+        <ViewStub android:id="@id/select_view_stub" android:layout="@layout/rc_layout_select_item" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <include android:id="@id/base_dialog_button_group" layout="@layout/rc_layout_base_dialog_button_group" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

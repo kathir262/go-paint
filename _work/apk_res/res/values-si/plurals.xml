@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">ප්‍රතිඵල %1$d ක්</item>
+        <item quantity="one">%1$d ප්‍රතිඵලයක්</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">ප්‍රතිඵල %1$d ක්</item>
+        <item quantity="one">%1$d ප්‍රතිඵලයක්</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. පින්සල් %2$d ක් ආයාත කිරීමට අසමත් විය.</item>
+        <item quantity="one">%1$s. %2$d පින්සලක් ආයාත කිරීමට අසමත් විය.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">පින්සල් %1$d ක් සාර්ථකව ආයාත කෙරිණි</item>
+        <item quantity="one">%1$d පින්සලක් සාර්ථකව ආයාත කෙරිණි</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">පින්සල් %1$d ක් ආයාත කළ නොහැක.</item>
+        <item quantity="one">%1$d පින්සලක් ආයාත කළ නොහැක.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">පින්සල් %1$d නිර්යාත කළ නොහැක.</item>
+        <item quantity="one">%1$d පින්සලක් නිර්යාත කළ නොහැක.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">ස්ථර %1$d ක්</item>
+        <item quantity="one">%1$d ස්ථරයක්</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">සම්පත් %1$d ක් මකන්න ද?</item>
+        <item quantity="one">%1$d සම්පතක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">මැකීම දක්වා දින %d ක්</item>
+        <item quantity="one">මැකීම දක්වා %d දිනක්</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">ෆෝල්ඩර %1$d ක් මකන්න ද?</item>
+        <item quantity="one">%1$d ෆෝල්ඩරයක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">කලා කෘති %1$d ක් මකන්න ද?</item>
+        <item quantity="one">%1$d කලා කෘතියක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">ෆෝල්ඩර %1$d ක් ස්ථිරවම මකන්න ද?</item>
+        <item quantity="one">%1$d ෆෝල්ඩරයක් ස්ථිරවම මකන්න ද?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">කලා කෘති %1$d ක් ස්ථිරවම මකන්න ද?</item>
+        <item quantity="one">%1$d කලා කෘතියක් ස්ථිරවම මකන්න ද?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s රූප %2$d ක් ආයාත කළ නොහැක.</item>
+        <item quantity="one">%1$s %2$d රූපයක් ආයාත කළ නොහැක.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">රූප %1$d ක් ආයාත කරන ලදී.</item>
+        <item quantity="one">%1$d රූපයක් ආයාත කරන ලදී.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d ක් තේරිණි</item>
+        <item quantity="one">%1$d අයිතමයක් තෝරන ලදී</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">විස්තරය අක්ෂර %d ක් වත් දිග විය යුතුය. හැකි නම් තිරරූප එක් කරන්න.</item>
+        <item quantity="one">විස්තරය %d අක්ෂරයක් වත් දිග විය යුතුය. හැකි නම් තිරරූප එක් කරන්න.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">හුවමාරු කරන්නට නොහැක. ගොනු %d ට වඩා තෝරන ලදී.</item>
+        <item quantity="one">හුවමාරු කරන්නට නොහැක. %d ගොනුවට වඩා තෝරන ලදී.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">අයිතම %d ක්</item>
+        <item quantity="one">%d අයිතමයක්</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">අයිතම %d ක්</item>
+        <item quantity="one">%d අයිතමයක්</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">නව දැනුම්දීම් %dක්</item>
+        <item quantity="one">නව දැනුම්දීම් %dක්</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d වන පිටුව</item>
+        <item quantity="one">%1$d වන පිටුව</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">වර්ණ: %1$s</item>
+        <item quantity="one">වර්ණ: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">වර්ණ %1$s ක්</item>
+        <item quantity="one">%1$s වර්ණයක්</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">පින්සල් %1$s ක්</item>
+        <item quantity="one">%1$s පින්සලක්</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">අයිතම %1$s ක්</item>
+        <item quantity="one">%1$s අයිතමයක්</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">එකතුව: %1$s</item>
+        <item quantity="one">එකතුව: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">වයනයන්: %1$s</item>
+        <item quantity="one">වයනයන්: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">බාගැනීම් %1$s ක්</item>
+        <item quantity="one">%1$s බාගැනීමක්</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">සර්වරය සඳහා රැඳී සිටී (මිනි. %1$d ඇස්ත.)…</item>
+        <item quantity="one">සර්වරය සඳහා රැඳී සිටී (මිනි. %1$d ඇස්ත.)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d ක් තෝරන ලදී</item>
+        <item quantity="one">%d තෝරන ලදී</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">එකතුව: %1$d</item>
+        <item quantity="one">එකතුව: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d න්</item>
+        <item quantity="one">%1$d න්</item>
+    </plurals>
+</resources>

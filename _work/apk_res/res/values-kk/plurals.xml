@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d нәтиже</item>
+        <item quantity="one">%1$d нәтиже</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d нәтиже</item>
+        <item quantity="one">%1$d нәтиже</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d қылқаламды импорттау сәтсіз болды.</item>
+        <item quantity="one">%1$s. %2$d қылқаламды импорттау сәтсіз болды.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d қылшақ сәтті импортталды</item>
+        <item quantity="one">%1$d қылшақ сәтті импортталды</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d қылқаламды импорттау мүмкін емес.</item>
+        <item quantity="one">%1$d қылқаламды импорттау мүмкін емес.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d қылқаламды экспорттау мүмкін емес.</item>
+        <item quantity="one">%1$d қылқаламды экспорттау мүмкін емес.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d қабат</item>
+        <item quantity="one">%1$d қабат</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d ресурсты жою керек пе?</item>
+        <item quantity="one">%1$d ресурсты жою керек пе?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Жоюға дейін %d күн</item>
+        <item quantity="one">Жоюға дейін %d күн</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d қалтаны жою керек пе?</item>
+        <item quantity="one">%1$d қалтаны жою керек пе?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d туындыны жою керек пе?</item>
+        <item quantity="one">%1$d туындыны жою керек пе?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d қалтаны біржола жою керек пе?</item>
+        <item quantity="one">%1$d қалтаны біржола жою керек пе?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d туындыны біржола жою керек пе?</item>
+        <item quantity="one">%1$d туындыны біржола жою керек пе?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d кескінді импорттау мүмкін емес.</item>
+        <item quantity="one">%1$s %2$d кескінді импорттау мүмкін емес.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d кескін импортталды.</item>
+        <item quantity="one">%1$d кескін импортталды.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d элемент таңдалды</item>
+        <item quantity="one">%1$d элемент таңдалды</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Сипаттама кемінде %d таңбадан тұруы керек. Мүмкін болса, скриншоттарды қосыңыз.</item>
+        <item quantity="one">Сипаттама кемінде %d таңбадан тұруы керек. Мүмкін болса, скриншоттарды қосыңыз.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Бөлісу мүмкін емес. %d файлдан аса таңдалды.</item>
+        <item quantity="one">Бөлісу мүмкін емес. %d файлдан аса таңдалды.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d элемент</item>
+        <item quantity="one">%d элемент</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d элемент</item>
+        <item quantity="one">%d элемент</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d жаңа хабарландыру</item>
+        <item quantity="one">%d жаңа хабарландыру</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d бет</item>
+        <item quantity="one">%1$d бет</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Түстер: %1$s</item>
+        <item quantity="one">Түстер: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s түс</item>
+        <item quantity="one">%1$s түс</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s қылшақ</item>
+        <item quantity="one">%1$s қылшақ</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s элемент</item>
+        <item quantity="one">%1$s элемент</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Жалпы: %1$s</item>
+        <item quantity="one">Жалпы: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Текстуралар: %1$s</item>
+        <item quantity="one">Текстуралар: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s жүктеп алу</item>
+        <item quantity="one">%1$s жүктеп алу</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Сервер күтілуде (болжалды %1$d мин)…</item>
+        <item quantity="one">Сервер күтілуде (болжалды %1$d мин)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d таңдалған</item>
+        <item quantity="one">%d таңдалған</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Жалпы: %1$d</item>
+        <item quantity="one">Жалпы: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/%1$d</item>
+        <item quantity="one">/%1$d</item>
+    </plurals>
+</resources>

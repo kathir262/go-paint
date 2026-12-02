@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d tulemust</item>
+        <item quantity="one">%1$d tulemus</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d tulemust</item>
+        <item quantity="one">%1$d tulemus</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d pintsli importimine nurjus.</item>
+        <item quantity="one">%1$s. %2$d pintsli importimine nurjus.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d pintslit on edukalt imporditud</item>
+        <item quantity="one">%1$d pintsel on edukalt imporditud</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d pintslit ei saa importida.</item>
+        <item quantity="one">%1$d pintslit ei saa importida.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d pintslit ei saa eksportida.</item>
+        <item quantity="one">%1$d pintslit ei saa eksportida.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d kihti</item>
+        <item quantity="one">%1$d kiht</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Kas kustutada %1$d ressurssi?</item>
+        <item quantity="one">Kas kustutada %1$d ressurss?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d päeva kustutamiseni</item>
+        <item quantity="one">%d päev kustutamiseni</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Kas kustutada %1$d kausta?</item>
+        <item quantity="one">Kas kustutada %1$d kaust?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Kas kustutada %1$d kunstiteost?</item>
+        <item quantity="one">Kas kustutada %1$d kunstiteos?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Kas kustutada %1$d kausta jäävalt?</item>
+        <item quantity="one">Kas kustutada %1$d kaust jäävalt?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Kas kustutada %1$d teost jäävalt?</item>
+        <item quantity="one">Kas kustutada %1$d teos jäävalt?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d pilti ei saa importida.</item>
+        <item quantity="one">%1$s %2$d pilti ei saa importida.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d pilti on imporditud.</item>
+        <item quantity="one">%1$d pilt on imporditud.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Valitud on %1$d üksust</item>
+        <item quantity="one">Valitud on %1$d üksus</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Kirjeldus peab olema vähemalt %d tärgi pikkune. Võimalusel lisage kuvatõmmised.</item>
+        <item quantity="one">Kirjeldus peab olema vähemalt %d tärgi pikkune. Võimalusel lisage kuvatõmmised.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Ei saa jagada. Valitud on üle %d faili.</item>
+        <item quantity="one">Ei saa jagada. Valitud on üle %d faili.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d üksust</item>
+        <item quantity="one">%d üksus</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d üksust</item>
+        <item quantity="one">%d üksus</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d uut märguannet</item>
+        <item quantity="one">%d uus märguanne</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Leht %1$d</item>
+        <item quantity="one">Leht %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Värvid: %1$s</item>
+        <item quantity="one">Värvid: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s värvi</item>
+        <item quantity="one">%1$s värv</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pintslit</item>
+        <item quantity="one">%1$s pintsel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s üksust</item>
+        <item quantity="one">%1$s üksus</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Kokku: %1$s</item>
+        <item quantity="one">Kokku: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Tekstuurid: %1$s</item>
+        <item quantity="one">Tekstuurid: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s allalaadimist</item>
+        <item quantity="one">%1$s allalaadimine</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Serveri ootamine (u %1$d min)…</item>
+        <item quantity="one">Serveri ootamine (u %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">Valitud on %d</item>
+        <item quantity="one">Valitud on %d</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Kokku: %1$d</item>
+        <item quantity="one">Kokku: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/ %1$d</item>
+        <item quantity="one">/ %1$d</item>
+    </plurals>
+</resources>

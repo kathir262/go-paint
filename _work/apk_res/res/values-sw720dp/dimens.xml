@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="canvas_list_item_icon_bg_corners">3.0dip</dimen>
+    <dimen name="canvas_list_item_icon_size">22.0dip</dimen>
+    <dimen name="canvas_list_item_icon_square_size">20.0dip</dimen>
+    <dimen name="functions_item_padding">8.0dip</dimen>
+    <dimen name="popup_height_standard">728.0dip</dimen>
+    <dimen name="popup_height_standard_short">688.0dip</dimen>
+    <dimen name="side_bar_height">232.0dip</dimen>
+</resources>

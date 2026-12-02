@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">Sem ligação WLAN. Poderão ser aplicadas taxas de utilização de dados se utilizar dados móveis. Continuar com dados móveis?</string>
+    <string name="gopaint_stop_no_network">Necessita de aceder à Internet para desativar este serviço. Ative os dados móveis ou ligue-se a uma rede WLAN para continuar.</string>
+    <string name="hiai_mobile_network_download">Sem ligação WLAN. Poderão ser aplicadas taxas de utilização de dados se transferir a atualização via dados móveis. Continuar?</string>
+    <string name="hiai_selection_download_tip">Não é possível transferir o plug-in. Ative \"Atualizar automaticamente via WLAN\" em Definições > HUAWEI Assistant> Mais > Melhoramento da experiência.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Transferência interrompida. Não está numa rede de WLAN. Retomar a transferência de conteúdos predefinidos via dados móveis (restam %1$s)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Transfira a predefinição de obras de arte (%1$s) para visualizar. Não está ligado ao WLAN. Transferir agora poderá resultar em taxas de utilização de dados. Transferir?</string>
+    <string name="preset_resource_download_msg_without_wlan">Para utilizar %1$s, tem de transferir o pacote de predefinições, que inclui %2$s. Não está ligado a uma rede WLAN e poderão ser aplicadas taxas de utilização de dados. Transferir?</string>
+    <string name="rc_download_not_wifi_hint">Sem ligação WLAN. Transferir via dados móveis?</string>
+</resources>

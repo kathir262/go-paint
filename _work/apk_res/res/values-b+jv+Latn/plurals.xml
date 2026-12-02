@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d asil</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d asil</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d kuas gagal diimpor.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d kuas kasil diimpor</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Ora bisa ngimpor %1$d kuas.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Ora bisa ngekspor %1$d kuas.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d lapisan</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Busak %1$d sumber daya?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dina nganti dibusak</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Busak %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Busak %1$d karya seni?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Busak salawase %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Busak salawase %1$d karya seni?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Ora bisa ngimpor %2$d gambar.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Wis ngimpor %1$d gambar.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d item kapilih</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Katrangan paling ora kudu %d karakter dawane. Tambahake potret layar, yen bisa.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Ora bisa mbage. Luwih saka %d file kapilih.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d item</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d item</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Kaca %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Warna: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s warna</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s kuas</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s item</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Total: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Tekstur: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s undhuhan</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Ngenteni server (Kira-kira %1$d mnt)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d kapilih</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Total: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">saka %1$d</item>
+    </plurals>
+</resources>

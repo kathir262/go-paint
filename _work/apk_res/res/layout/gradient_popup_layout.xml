@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/gradient_popup_layout_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/gradient_popup_background" android:layout_width="@dimen/gradient_map_popup_width" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/elementsMarginTiny" android:paddingVertical="@dimen/elementsMarginTiny">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/gradient_copy" android:background="@drawable/gradient_popup_item_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/gradient_map_popup_height">
+            <TextView android:textSize="@dimen/emui_text_size_body2" android:textColor="@color/textColorPrimary" android:ellipsize="end" android:gravity="center" android:id="@id/copy_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/public_copy" android:maxLines="1" android:textDirection="locale" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody2" />
+        </LinearLayout>
+        <View android:id="@id/bottom_line_copy" android:background="@color/colorForeground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginHorizontal="@dimen/elementsMarginM" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/gradient_delete" android:background="@drawable/gradient_popup_item_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/gradient_map_popup_height">
+            <TextView android:textSize="@dimen/emui_text_size_body2" android:textColor="@color/textColorPrimary" android:ellipsize="end" android:gravity="center" android:id="@id/delete_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/menu_delete" android:maxLines="1" android:textDirection="locale" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody2" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_tips_arrow_down" />
+</LinearLayout>

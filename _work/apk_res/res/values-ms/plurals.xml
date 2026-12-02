@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d hasil</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d hasil</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d berus gagal diimport.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d berus berjaya diimport</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Tidak dapat mengimport %1$d berus.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Tidak dapat mengeksport %1$d berus.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d lapisan</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Padamkan %1$d sumber?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d hari sehingga pemadaman</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Padamkan %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Padamkan %1$d karya seni?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Padamkan %1$d folder secara kekal?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Padamkan %1$d karya seni secara kekal?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Tidak dapat mengimport %2$d imej.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d imej diimport.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d item dipilih</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Penerangan mestilah terdiri daripada sekurang-kurangnya %d aksara. Tambah syot layar jika boleh.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Tidak dapat dikongsi. Lebih daripada %d fail dipilih.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d item</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d item</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d pemberitahuan baharu</item>
+        <item quantity="one">%d pemberitahuan baharu</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Halaman %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Warna: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s warna</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s berus</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s item</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Jumlah: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Tekstur: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s muat turun</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Menunggu pelayan (Dijangka %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Jumlah: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">daripada %1$d</item>
+    </plurals>
+</resources>

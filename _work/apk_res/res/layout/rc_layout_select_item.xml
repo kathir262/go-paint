@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rc_layout_style_type4_header" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwcheckbox.widget.HwCheckBox android:id="@id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Widget.Emui.HwCheckBox.Normal" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/rc_base_dialog_sub_title" android:ellipsize="end" android:id="@id/select_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rc_preset_notes_not_prompt" android:maxLines="1" />
+</LinearLayout>

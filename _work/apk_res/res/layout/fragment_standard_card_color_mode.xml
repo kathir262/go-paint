@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_standard_card_color_mode_0" android:paddingTop="@dimen/color_mode_fragment_padding_top" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/elementsMarginTiny" android:paddingStart="@dimen/dimen_4dp" android:paddingEnd="@dimen/dimen_4dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/bottom_container_color_pick" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginTop="@dimen/elementsMarginL" android:layout_marginHorizontal="@dimen/elementsMarginM">
+        <com.huawei.hicreate.app.colorpicker.view.widget.HexEditText android:id="@id/hex_edittext" android:layout_width="wrap_content" android:layout_height="wrap_content" app:titleTextColor="@color/white" app:titleTextSize="@dimen/textSizeBody2" />
+        <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/global_color_pick" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_straw" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_create_color_card" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_public_add" android:layout_marginStart="@dimen/elementsMarginL" />
+    </LinearLayout>
+    <com.huawei.hicreate.app.colorpicker.view.widget.ColorCardRecyclerview android:id="@id/rl_color_card" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginS" android:splitMotionEvents="false" />
+</LinearLayout>

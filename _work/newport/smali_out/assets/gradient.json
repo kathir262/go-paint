@@ -1,0 +1,146 @@
+[
+  {
+    "colors": [
+      -12961222,
+      -12961222
+    ],
+    "id": 0,
+    "name": "add_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -10367042,
+      -537088
+    ],
+    "id": 1,
+    "name": "blue_yellow_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -1686170,
+      -537088
+    ],
+    "id": 2,
+    "name": "red_yellow_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -16098825,
+      -10175652
+    ],
+    "id": 3,
+    "name": "blue_green_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -16098825,
+      -1686170
+    ],
+    "id": 4,
+    "name": "blue_red_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -1686170,
+      -3963152
+    ],
+    "id": 5,
+    "name": "red_purple_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -1216735,
+      -5908963
+    ],
+    "id": 6,
+    "name": "yellow_green_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -16098825,
+      -7944733
+    ],
+    "id": 7,
+    "name": "blue_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  },
+  {
+    "colors": [
+      -11121929,
+      -5486091
+    ],
+    "id": 8,
+    "name": "blue_purple_gradient",
+    "positions": [
+      0.0,
+      1.0
+    ],
+    "select": false,
+    "selectCtrlId": 0,
+    "type": 0,
+    "reset": true
+  }
+  ]

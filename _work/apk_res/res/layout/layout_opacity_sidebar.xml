@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.hicreate.app.workedit.view.widget.SideBar android:id="@id/side_bar" android:layout_width="@dimen/side_bar_width" android:layout_height="@dimen/side_bar_height" android:layout_marginTop="@dimen/size_opacity_preview_margin" android:layout_marginHorizontal="@dimen/elementsMarginS" app:barType="opacity" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/PenPreview" />
+</androidx.constraintlayout.widget.ConstraintLayout>

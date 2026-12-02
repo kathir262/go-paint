@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">ရလဒ္ %1$d ခု</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">ရလဒ္ %1$d ခု</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s။ စုတ္တံ %2$d ခု ထည့္သြင္းရာတြင္ မေအာင္ျမင္ပါ။</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">စုတ္တံ %1$d ခုကို ေအာင္ျမင္စြာ ထည့္သြင္းၿပီးပါၿပီ</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">စုတ္တံ %1$d ခုကို ထည့္သြင္း၍ မရႏိုင္ပါ။</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">စုတ္တံ %1$d ခုကို ထုတ္ယူ၍ မရႏိုင္ပါ။</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">အလႊာ %1$d ခု</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">အရင္းအျမစ္ %1$d ခုကို ဖ်က္မည္လား။</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">မဖ်က္မီ %d ရက္အလို</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">ဖိုင္တြဲ %1$d ခုကို ဖ်က္မည္လား။</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">လက္ရာ %1$d ခုကို ဖ်က္မည္လား။</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">ဖိုင္တြဲ %1$d ခုကို အၿပီးတိုင္ ဖ်က္မည္လား။</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">လက္ရာ %1$d ခုကို အၿပီးတိုင္ ဖ်က္မည္လား။</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s ႐ုပ္ပုံ %2$d ပုံကို ထည့္သြင္း၍ မရႏိုင္ပါ။</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">႐ုပ္ပုံ %1$d ပုံကို ထည့္သြင္းထားသည္။</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">ဖိုင္ %1$d ဖိုင္ ေရြးထားျပီး</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">အေၾကာင္းအရာသည္ အနည္းဆုံး အကၡရာ %d လုံးစာ ရွည္ရပါမည္။ ျဖစ္ႏိုင္ပါက စခရင္ေရွာ့(တ္)မ်ား ေပါင္းထည့္ေပးပါ။</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">ေဝမွ်၍ မရႏိုင္ပါ။ ဖိုင္ %d ခုထက္ပို၍ ေရြးခ်ယ္ထားပါသည္။</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d ခု</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d ခု</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">စာမ်က္ႏွာ %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">အေရာင္မ်ား- %1$s ခု</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">အေရာင္ %1$s ခု</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">စုတ္တံ %1$s ခု</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s ခု</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">စုစုေပါင္း- %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">အသားအေနအထား- %1$s ခု</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">ေဒါင္းလုဒ္လုပ္မႈ %1$s ႀကိမ္</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">ဆာဗာကို ေစာင့္ဆိုင္းေနဆဲ (ခန္႔မွန္းၾကာခ်ိန္ %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d ခု ေရြးခ်ယ္ထားသည္</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">စုစုေပါင္း- %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d ၏</item>
+    </plurals>
+</resources>

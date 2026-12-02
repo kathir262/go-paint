@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/color_seekbar_corners_radius" />
+    <gradient android:startColor="@color/selector_view_popup_bg" android:endColor="#00ffffff" android:angle="270.0" android:type="linear" />
+</shape>

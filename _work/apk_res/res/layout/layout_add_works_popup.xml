@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tool_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_26dp" android:layout_marginBottom="@dimen/dimen_18dp" android:layout_marginStart="@dimen/elementsMarginL">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/title_size_default" android:textColor="@color/colorPrimary" android:id="@id/main_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_create_works" />
+        <View android:layout_width="0.0dip" android:layout_height="1.0px" android:layout_weight="1.0" />
+        <huawei.android.widget.ImageView android:id="@id/close_image" android:layout_width="@dimen/icon_width_standard" android:layout_height="@dimen/icon_width_standard" android:src="@drawable/ic_public_cancel" android:layout_marginEnd="@dimen/elementsMarginL" />
+    </LinearLayout>
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorSecondary" android:id="@id/sub_title_preset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_13dp" android:text="@string/title_preset_canvas" android:layout_marginStart="@dimen/elementsMarginL" />
+    <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:id="@id/rv_preset_canvas" android:layout_width="fill_parent" android:layout_height="@dimen/preset_canvas_list_height" android:layout_marginTop="@dimen/elementsMarginS" android:layout_marginHorizontal="@dimen/canvas_list_margin" />
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorSecondary" android:id="@id/sub_title_custom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:text="@string/custom_canvas_title" android:layout_marginStart="@dimen/elementsMarginL" />
+    <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:id="@id/rv_custom_canvas" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginS" android:layout_marginBottom="@dimen/canvas_list_margin" android:layout_marginHorizontal="@dimen/canvas_list_margin" />
+</LinearLayout>

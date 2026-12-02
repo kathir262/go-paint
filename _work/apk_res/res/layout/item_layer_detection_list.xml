@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layer_detection_item_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/item_decoration_divider" android:layout_width="fill_parent" android:layout_height="@dimen/layer_detection_divider_height" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layer_detection_item" android:background="@drawable/layer_item_background" android:layout_width="fill_parent" android:layout_height="@dimen/layer_detection_item_height" android:layout_marginStart="@dimen/layer_detection_pop_margin_start" android:layout_marginEnd="@dimen/layer_detection_pop_margin_start">
+        <FrameLayout android:id="@id/selected_bg_thumbnail_layer_item" android:background="@drawable/layer_thumbnail_bg" android:layout_width="@dimen/layer_detection_pop_thumbnail_width" android:layout_height="@dimen/layer_detection_pop_thumbnail_height" android:layout_marginTop="@dimen/layer_detection_pop_thumbnail_margin_top" android:layout_marginBottom="@dimen/layer_detection_pop_thumbnail_margin_top" android:layout_marginStart="@dimen/layer_detection_pop_thumbnail_margin_start">
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/selected_thumbnail_layer_item" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" app:hwClipToOutline="true" />
+        </FrameLayout>
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorPrimary" android:ellipsize="end" android:id="@id/selected_name_layer_item" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/layer_detection_pop_name_margin_start" />
+    </LinearLayout>
+</LinearLayout>

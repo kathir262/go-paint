@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:tag="layout/help_list_layout_0" android:layout_width="fill_parent" android:layout_height="@dimen/help_guide_image_height" android:layout_marginTop="@dimen/elementsMarginL" android:layout_marginHorizontal="@dimen/elementsMarginS"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <huawei.android.widget.ImageView android:id="@id/image" android:layout_width="@dimen/help_guide_image_height" android:layout_height="@dimen/help_guide_image_height" android:src="@drawable/ic_help_undo" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorPrimary" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guidance_undo_title" />
+        <TextView android:textSize="@dimen/textSizeBody3" android:textColor="@color/textColorTertiary" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginSmallest" android:text="@string/guidance_undo_content" />
+    </LinearLayout>
+</LinearLayout>

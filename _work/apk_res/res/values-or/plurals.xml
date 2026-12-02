@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$dଟି ଆଇଟମ୍ ମନୋନୀତ</item>
+        <item quantity="one">%1$dଟି ଆଇଟମ୍ ମନୋନୀତ</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">ବ୍ୟାଖ୍ୟା ଅତିକମରେ %dଟି ବର୍ଣ୍ଣ ବିଶିଷ୍ଟ ହେବା ଜରୁରୀ। ଯଦି ସମ୍ଭବ ଏକ ସ୍କ୍ରିନ୍‌‌ସଟ୍‌ ଯୋଡ଼ନ୍ତୁ।</item>
+        <item quantity="one">ବ୍ୟାଖ୍ୟା ଅତିକମରେ %dଟି ବର୍ଣ୍ଣ ବିଶିଷ୍ଟ ହେବା ଜରୁରୀ। ଯଦି ସମ୍ଭବ ଏକ ସ୍କ୍ରିନ୍‌‌ସଟ୍‌ ଯୋଡ଼ନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">ପୃଷ୍ଠା %1$d</item>
+        <item quantity="one">ପୃଷ୍ଠା %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$dର</item>
+        <item quantity="one">%1$dର</item>
+    </plurals>
+</resources>

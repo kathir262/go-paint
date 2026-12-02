@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN সংযোগ নেই। মোবাইল ডেটা ব্যবহার করলে ডেটা ব্যবহারের ফি প্রযোজ্য হবে। মোবাইল ডেটা ব্যবহার করে এগিয়ে যাবেন?</string>
+    <string name="gopaint_stop_no_network">সেবা নিষ্ক্রিয় করতে ইন্টারনেট সংযোগ প্রয়োজন। এগিয়ে যেতে মোবাইল ডেটা সক্রিয় করুন অথবা কোনো WLAN নেটওয়ার্কে সংযুক্ত হোন।</string>
+    <string name="hiai_mobile_network_download">WLAN সংযোগ নেই। মোবাইল ডেটা ব্যবহার করে আপডেট ডাউনলোড করলে ডেটা ব্যবহারে ফি প্রযোজ্য হতে পারে। চালিয়ে যাবেন?</string>
+    <string name="hiai_selection_download_tip">প্লাগ-ইন ডাউনলোড করা যায়নি। সেটিংস > HUAWEI Assistant > আরও > অভিজ্ঞতা বৃদ্ধি থেকে \"WLAN এর মাধ্যমে স্বয়ংক্রিয় আপডেট করুন\" সক্রিয় করুন।</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">ডাউনলোড বাধাগ্রস্ত হয়েছে। আপনি WLAN নেটওয়ার্কে যুক্ত নন। মোবাইল ডেটা ব্যবহার করে প্রিসেট কনটেন্ট (%1$s অবশিষ্ট আছে) ডাউনলোড পুনরায় চালু করবেন?</string>
+    <string name="hicreate_works_resource_download_without_wlan">প্রিসেট চিত্রকলা (%1$s) দেখতে সেগুলি ডাউনলোড করুন। আপনি WLAN-এর সাথে সংযুক্ত নন। এখন ডাউনলোড করলে ডেটা খরচ হতে পারে। তা সত্ত্বেও ডাউনলোড করবেন?</string>
+    <string name="preset_resource_download_msg_without_wlan">%1$s ব্যবহারের জন্য %2$s থাকা প্রিসেট প্যাকেজ ডাউনলোড করতে হবে। আপনি এখন WLAN নেটওয়ার্কে যুক্ত না থাকায় ডেটা ট্র্যাফিক চার্জ আরোপ করা হবে। তা সত্ত্বেও ডাউনলোড করবেন?</string>
+    <string name="rc_download_not_wifi_hint">WLAN সংযোগ নেই। মোবাইল ডেটা ব্যবহার করে ডাউনলোড করবেন?</string>
+</resources>

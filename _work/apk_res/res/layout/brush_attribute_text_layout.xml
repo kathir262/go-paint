@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="start" android:tag="layout/brush_attribute_text_layout_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody1" android:textColor="@color/brush_child_name_checked" android:layout_gravity="start" android:id="@id/tv_behavior" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

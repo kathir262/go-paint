@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d results</item>
+        <item quantity="one">%1$d result</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d results</item>
+        <item quantity="one">%1$d result</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d brushes failed to import.</item>
+        <item quantity="one">%1$s. %2$d brush failed to import.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d brushes imported successfully</item>
+        <item quantity="one">%1$d brush imported successfully</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Unable to import %1$d brushes.</item>
+        <item quantity="one">Unable to import %1$d brush.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Unable to export %1$d brushes.</item>
+        <item quantity="one">Unable to export %1$d brush.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d layers</item>
+        <item quantity="one">%1$d layer</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Delete %1$d resources?</item>
+        <item quantity="one">Delete %1$d resource?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d days until deletion</item>
+        <item quantity="one">%d day until deletion</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Delete %1$d folders?</item>
+        <item quantity="one">Delete %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Delete %1$d artworks?</item>
+        <item quantity="one">Delete %1$d artwork?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Permanently delete %1$d folders?</item>
+        <item quantity="one">Permanently delete %1$d folder?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Permanently delete %1$d artworks?</item>
+        <item quantity="one">Permanently delete %1$d artwork?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Unable to import %2$d images.</item>
+        <item quantity="one">%1$s Unable to import %2$d image.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Imported %1$d images.</item>
+        <item quantity="one">Imported %1$d image.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d items selected</item>
+        <item quantity="one">%1$d item selected</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Description must be at least %d characters long. Add screenshots if possible.</item>
+        <item quantity="one">Description must be at least %d character long. Add screenshots if possible.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Unable to share. More than %d files selected.</item>
+        <item quantity="one">Unable to share. More than %d file selected.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d items</item>
+        <item quantity="one">%d item</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d items</item>
+        <item quantity="one">%d item</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Page %1$d</item>
+        <item quantity="zero">Page %1$d</item>
+        <item quantity="one">Page %1$d</item>
+        <item quantity="two">Page %1$d</item>
+        <item quantity="many">Page %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Colors: %1$s</item>
+        <item quantity="one">Colors: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s colors</item>
+        <item quantity="one">%1$s color</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s brushes</item>
+        <item quantity="one">%1$s brush</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s items</item>
+        <item quantity="one">%1$s item</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Total: %1$s</item>
+        <item quantity="one">Total: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Textures: %1$s</item>
+        <item quantity="one">Textures: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s downloads</item>
+        <item quantity="one">%1$s download</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Waiting for server (Est. %1$d min)…</item>
+        <item quantity="one">Waiting for server (Est. %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d selected</item>
+        <item quantity="one">%d selected</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Total: %1$d</item>
+        <item quantity="one">Total: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">of %1$d</item>
+        <item quantity="zero">of %1$d</item>
+        <item quantity="one">of %1$d</item>
+        <item quantity="two">of %1$d</item>
+        <item quantity="many">of %1$d</item>
+    </plurals>
+</resources>

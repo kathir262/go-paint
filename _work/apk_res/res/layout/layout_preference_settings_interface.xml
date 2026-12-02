@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.uikit.hwscrollview.widget.HwScrollView android:orientation="vertical" android:tag="layout/layout_preference_settings_interface_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.huawei.uikit.hwsubheader.widget.HwSubHeader android:layout_width="fill_parent" android:layout_height="@dimen/preference_title_height" android:layout_marginHorizontal="@dimen/preference_item_margin">
+            <TextView android:textSize="@dimen/emui_text_size_body2" android:textColor="@color/colorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/preference_title_text_margin_top" android:text="@string/size_and_opacity_toolbar" android:textDirection="locale" />
+        </com.huawei.uikit.hwsubheader.widget.HwSubHeader>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/preference_item_margin" app:cardCornerRadius="@dimen/corner_size_tiny">
+            <com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView android:id="@id/rl_left_page" android:layout_width="0.0dip" android:layout_height="@dimen/preference_card_height" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_9dp" app:cardBackgroundColor="@color/brush_child_item_bg" app:cardCornerRadius="@dimen/corner_size_tiny">
+                <LinearLayout android:gravity="center" android:id="@id/rb_left_page" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/elementsMarginL" android:paddingVertical="@dimen/elementsMarginM">
+                    <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/preference_content_text" android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/left_page" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" android:autoSizeMaxTextSize="@dimen/textSizeBody2" />
+                </LinearLayout>
+            </com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView>
+            <com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView android:id="@id/rl_right_page" android:layout_width="0.0dip" android:layout_height="@dimen/preference_card_height" android:layout_weight="1.0" app:cardBackgroundColor="@color/brush_child_item_bg" app:cardCornerRadius="@dimen/corner_size_tiny">
+                <LinearLayout android:gravity="center" android:id="@id/rb_right_page" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/elementsMarginL" android:paddingVertical="@dimen/elementsMarginM">
+                    <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/preference_content_text" android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/right_page" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/textSizeBody4" android:autoSizeMaxTextSize="@dimen/textSizeBody2" />
+                </LinearLayout>
+            </com.huawei.uikit.hwadvancedcardview.widget.HwAdvancedCardView>
+        </LinearLayout>
+        <com.huawei.uikit.hwsubheader.widget.HwSubHeader android:layout_width="fill_parent" android:layout_height="@dimen/preference_title_height" android:layout_marginHorizontal="@dimen/preference_item_margin">
+            <TextView android:textSize="@dimen/emui_text_size_body2" android:textColor="@color/colorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/preference_title_text_margin_top" android:text="@string/finger_operation" android:textDirection="locale" />
+        </com.huawei.uikit.hwsubheader.widget.HwSubHeader>
+        <RelativeLayout android:background="@drawable/width_height_bg" android:layout_width="fill_parent" android:layout_height="@dimen/preference_card_height" android:layout_marginHorizontal="@dimen/preference_item_margin">
+            <TextView android:textSize="@dimen/textSizeBody2" android:id="@id/tv_finger_draw" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/finger_draw" android:maxLines="2" android:layout_centerVertical="true" android:layout_marginStart="@dimen/preference_side_margin" android:layout_marginEnd="@dimen/elementsMarginS1" android:layout_toStartOf="@id/finger_draw_switch" android:layout_alignParentStart="true" />
+            <com.huawei.uikit.hwswitch.widget.HwSwitch android:id="@id/finger_draw_switch" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/preference_side_margin" android:layout_alignParentEnd="true" style="@style/Widget.Emui.HwSwitch.Dark" />
+        </RelativeLayout>
+        <FrameLayout android:background="@drawable/width_height_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL" android:minHeight="@dimen/preference_card_height" android:layout_marginHorizontal="@dimen/preference_item_margin">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/coloring_delay_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/preference_side_margin">
+                    <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/preference_content_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preference_drawing_finger_pick" android:layout_centerVertical="true" />
+                    <com.huawei.uikit.hwswitch.widget.HwSwitch android:id="@id/coloring_delay_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_marginEnd="@dimen/one_stroke_margin_end" android:layout_alignParentEnd="true" style="@style/Widget.Emui.HwSwitch.Dark" />
+                </RelativeLayout>
+                <com.huawei.uikit.hwseekbar.widget.HwSeekBar android:id="@id/seekbar_coloring_delay" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_20dp" android:layout_marginBottom="@dimen/elementsMarginM" android:max="80" android:layout_marginHorizontal="@dimen/preference_side_margin" style="@style/Widget.Emui.HwSeekBar.Slider.Specified" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/coloring_delay_text_layout" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_14dp" android:layout_marginBottom="@dimen/elementsMarginM" android:layout_marginHorizontal="@dimen/preference_side_margin">
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/coloring_text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.2s" android:layout_marginStart="@dimen/distance_to_mini" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/coloring_text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.4s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/coloring_text3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.6s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/coloring_text4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.8s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/coloring_text5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.0s" android:layout_marginEnd="@dimen/distance_to_mini" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/width_height_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL" android:minHeight="@dimen/preference_card_height" android:layout_marginHorizontal="@dimen/preference_item_margin">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/pen_coloring_delay_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/preference_side_margin">
+                    <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/preference_content_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preference_drawing_stylus_pick" android:layout_centerVertical="true" />
+                    <com.huawei.uikit.hwswitch.widget.HwSwitch android:id="@id/pen_coloring_delay_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_marginEnd="@dimen/one_stroke_margin_end" android:layout_alignParentEnd="true" style="@style/Widget.Emui.HwSwitch.Dark" />
+                </RelativeLayout>
+                <com.huawei.uikit.hwseekbar.widget.HwSeekBar android:id="@id/pen_seekbar_coloring_delay" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_20dp" android:layout_marginBottom="@dimen/elementsMarginM" android:max="80" android:layout_marginHorizontal="@dimen/preference_side_margin" style="@style/Widget.Emui.HwSeekBar.Slider.Specified" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/pen_coloring_delay_text_layout" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_14dp" android:layout_marginBottom="@dimen/elementsMarginM" android:layout_marginHorizontal="@dimen/preference_side_margin">
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/pen_coloring_text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.2s" android:layout_marginStart="@dimen/distance_to_mini" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/pen_coloring_text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.4s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/pen_coloring_text3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.6s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/pen_coloring_text4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.8s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/pen_coloring_text5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1s" android:layout_marginEnd="@dimen/distance_to_mini" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:background="@drawable/width_height_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elementsMarginL" android:minHeight="@dimen/preference_card_height" android:layout_marginHorizontal="@dimen/preference_item_margin">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/one_stroke_delay_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/preference_side_margin">
+                    <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/preference_content_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guidance_one_stroke_title" android:layout_centerVertical="true" />
+                    <com.huawei.uikit.hwswitch.widget.HwSwitch android:id="@id/one_stroke_delay_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_marginEnd="@dimen/one_stroke_margin_end" android:layout_alignParentEnd="true" style="@style/Widget.Emui.HwSwitch.Dark" />
+                </RelativeLayout>
+                <com.huawei.uikit.hwseekbar.widget.HwSeekBar android:id="@id/seekbar_one_stroke_delay" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_20dp" android:layout_marginBottom="@dimen/elementsMarginM" android:max="80" android:layout_marginHorizontal="@dimen/preference_side_margin" style="@style/Widget.Emui.HwSeekBar.Slider.Specified" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/one_stroke_delay_text_layout" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_14dp" android:layout_marginBottom="@dimen/elementsMarginM" android:layout_marginHorizontal="@dimen/preference_side_margin">
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/one_stroke_text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.2s" android:layout_marginStart="@dimen/distance_to_mini" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/one_stroke_text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.4s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/one_stroke_text3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.6s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/one_stroke_text4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.8s" />
+                    <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/textSizeCaption" android:textColor="@color/textColorSecondary" android:id="@id/one_stroke_text5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.0s" android:layout_marginEnd="@dimen/distance_to_mini" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</com.huawei.uikit.hwscrollview.widget.HwScrollView>

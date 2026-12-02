@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="feedback_sdk_nomoredate_img_margin_start_end">24.0dip</dimen>
+    <dimen name="feedback_sdk_nomoredate_img_margin_top_bottom">21.0dip</dimen>
+    <dimen name="feedback_sdk_nomoredate_img_size">22.0dip</dimen>
+    <dimen name="feedback_sdk_nomoredate_line_width">100.0dip</dimen>
+    <dimen name="feedback_sdk_notice_view_text_margin">32.0dip</dimen>
+</resources>

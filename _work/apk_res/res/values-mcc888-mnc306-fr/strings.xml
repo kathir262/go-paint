@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">"Aucune connexion WLAN disponible. Des frais de consommation de données pourraient s'appliquer si vous utilisez les données mobiles. Continuer avec les données mobiles ?"</string>
+    <string name="gopaint_stop_no_network">Une connexion Internet est requise pour désactiver le service. Veuillez activer les données mobiles ou établissez une connexion WLAN pour continuer.</string>
+    <string name="hiai_mobile_network_download">"Aucune connexion WLAN n'est établie. Des frais de consommation de données pourraient s'appliquer si la mise à jour est téléchargée via données mobiles. Continuer ?"</string>
+    <string name="hiai_selection_download_tip">"Le téléchargement du module complémentaire a échoué. Veuillez activer \"Mise à jour automatique via WLAN\" sous Paramètres > HUAWEI Assistant > Plus > Amélioration de l'expérience utilisateur."</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">"Téléchargement interrompu. Vous n'êtes connecté à aucun réseau WLAN. Reprendre le téléchargement du contenu prédéfini via données mobiles (taille restante : %1$s) ?"</string>
+    <string name="hicreate_works_resource_download_without_wlan">"Les illustrations prédéfinies (%1$s) doivent être téléchargées pour être affichées. Vous n'êtes pas connecté au WLAN. Télécharger maintenant pourrait générer des frais de consommation de données. Télécharger malgré tout ?"</string>
+    <string name="preset_resource_download_msg_without_wlan">"Pour utiliser les %1$s, le package prédéfini doit être téléchargé, ce qui inclut les %2$s. Vous n'êtes actuellement pas connecté à un réseau WLAN, des frais de trafic de données seront donc appliqués. Télécharger malgré tout ?"</string>
+    <string name="rc_download_not_wifi_hint">"Aucune connexion WLAN n'est établie. Télécharger via données mobiles ?"</string>
+</resources>

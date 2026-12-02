@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d үр дүн</item>
+        <item quantity="one">%1$d үр дүн</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d үр дүн</item>
+        <item quantity="one">%1$d үр дүн</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d багсыг оруулж ирж чадсангүй.</item>
+        <item quantity="one">%1$s. %2$d багсыг оруулж ирж чадсангүй.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d багсыг амжилттай оруулж ирлээ</item>
+        <item quantity="one">%1$d багсыг амжилттай оруулж ирлээ</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d багс оруулж ирэх боломжгүй байна.</item>
+        <item quantity="one">%1$d багс оруулж ирэх боломжгүй байна.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d багс гаргах боломжгүй байна.</item>
+        <item quantity="one">%1$d багс гаргах боломжгүй байна.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d давхарга</item>
+        <item quantity="one">%1$d давхарга</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d эх үүсвэрийг устгах уу?</item>
+        <item quantity="one">%1$d эх үүсвэрийг устгах уу?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Устгахад %d хоног үлдлээ</item>
+        <item quantity="one">Устгахад %d хоног үлдлээ</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d хавтсыг устгах уу?</item>
+        <item quantity="one">%1$d хавтсыг устгах уу?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d урлагийн бүтээлийг устгах уу?</item>
+        <item quantity="one">%1$d урлагийн бүтээлийг устгах уу?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d хавтсыг бүрмөсөн устгах уу?</item>
+        <item quantity="one">%1$d хавтсыг бүрмөсөн устгах уу?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d урлагийн бүтээлийг бүрмөсөн устгах уу?</item>
+        <item quantity="one">%1$d урлагийн бүтээлийг бүрмөсөн устгах уу?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d зургийг оруулж ирэх боломжгүй байна.</item>
+        <item quantity="one">%1$s %2$d зургийг оруулж ирэх боломжгүй байна.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d зураг оруулж ирлээ.</item>
+        <item quantity="one">%1$d зураг оруулж ирлээ.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d зүйл сонгогдлоо</item>
+        <item quantity="one">%1$d зүйл сонгогдлоо</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Тодорхойлолт хамгийн багадаа %d тэмдэгтийн урттай байх ёстой. Боломжтой бол дэлгэцийн зураг нэмнэ үү.</item>
+        <item quantity="one">Тодорхойлолт хамгийн багадаа %d тэмдэгтийн урттай байх ёстой. Боломжтой бол дэлгэцийн зураг нэмнэ үү.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Хуваалцах боломжгүй. %d-с олон файл сонгосон байна.</item>
+        <item quantity="one">Хуваалцах боломжгүй. %d-с олон файл сонгосон байна.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d зүйл</item>
+        <item quantity="one">%d зүйл</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d зүйл</item>
+        <item quantity="one">%d зүйл</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d шинэ мэдэгдэл</item>
+        <item quantity="one">%d шинэ мэдэгдэл</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">%1$d-р хуудас</item>
+        <item quantity="one">%1$d-р хуудас</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Өнгө: %1$s</item>
+        <item quantity="one">Өнгө: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s өнгө</item>
+        <item quantity="one">%1$s өнгө</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s багс</item>
+        <item quantity="one">%1$s багс</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s зүйл</item>
+        <item quantity="one">%1$s зүйл</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Нийт: %1$s</item>
+        <item quantity="one">Нийт: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Бүтэц: %1$s</item>
+        <item quantity="one">Бүтэц: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s удаа татсан</item>
+        <item quantity="one">%1$s удаа татсан</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Серверийг хүлээж байна (Ойролцоогоор %1$d мин)…</item>
+        <item quantity="one">Серверийг хүлээж байна (Ойролцоогоор %1$d мин)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d сонгосон</item>
+        <item quantity="one">%d сонгосон</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Нийт: %1$d</item>
+        <item quantity="one">Нийт: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d-н</item>
+        <item quantity="one">%1$d-н</item>
+    </plurals>
+</resources>

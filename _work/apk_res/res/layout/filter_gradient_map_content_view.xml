@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/filter_gradient_map_content_view_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content" android:paddingBottom="@dimen/color_picker_main_image_padding" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.huawei.uikit.hwrecyclerview.widget.HwRecyclerView android:id="@id/recycleView" android:layout_width="fill_parent" android:layout_height="@dimen/gradient_recycle_height" />
+            <View android:id="@id/recycleView_mask" android:background="@drawable/gradient_mask" android:layout_width="@dimen/gradient_recycle_mask_width" android:layout_height="@dimen/gradient_recycle_mask_height" android:layout_marginTop="@dimen/dimen_7dp" android:layout_alignEnd="@id/recycleView" />
+        </RelativeLayout>
+        <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/gradient_degree" android:layout_width="fill_parent" android:layout_height="@dimen/filter_seek_bar_height" android:layout_marginTop="@dimen/color_picker_main_image_padding" app:max="100" app:min="0" app:progress="0" app:progressTextColor="@color/textColorSecondary" app:progressTextSize="@dimen/textSizeBody3" app:progressType="Percent" app:title="@string/gradient_degree" app:titleColor="@color/textColorSecondary" app:titleSize="@dimen/textSizeBody2" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/edit_content" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/elementsMarginTiny">
+            <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorSecondary" android:id="@id/darkness" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/darkness" android:layout_weight="1.0" />
+            <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorSecondary" android:gravity="end" android:id="@id/bright" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/brightness" android:layout_weight="1.0" />
+        </LinearLayout>
+        <com.huawei.hicreate.app.filter.gradientmap.GradientMapEditView android:id="@id/linear_gradient" android:layout_width="fill_parent" android:layout_height="@dimen/gradient_linear_height" android:layout_marginTop="@dimen/dimen_4dp" app:GM_edit_circle_stroke_color="@color/white" app:GM_edit_circle_stroke_width="@dimen/dimen_2dp" app:GM_edit_corner="@dimen/dimen_10dp" />
+    </LinearLayout>
+</LinearLayout>

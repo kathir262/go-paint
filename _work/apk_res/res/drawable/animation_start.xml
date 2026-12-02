@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:id="@id/animation_start" android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="50" android:drawable="@drawable/ai_start_00" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_01" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_02" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_03" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_04" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_05" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_06" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_07" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_08" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_09" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_10" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_11" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_12" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_13" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_14" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_15" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_16" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_17" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_18" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_19" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_20" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_21" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_22" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_23" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_24" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_25" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_26" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_27" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_28" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_29" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_30" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_31" />
+    <item android:duration="50" android:drawable="@drawable/ai_start_32" />
+</animation-list>

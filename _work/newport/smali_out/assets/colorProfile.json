@@ -1,0 +1,9 @@
+[{
+  "colorProfileId": 100001,
+  "type": "RGB",
+  "fileName": "P3"
+}, {
+  "colorProfileId": 100002,
+  "type": "RGB",
+  "fileName": "sRGB"
+}]

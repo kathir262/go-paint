@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:paddingBottom="@dimen/color_picker_main_image_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/color_picker_main_image_padding">
+        <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/value" android:layout_width="0.0dip" android:layout_weight="1.0" app:title="@string/filter_glow_value" style="@style/filter_seekbar_percent" />
+        <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/transition" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/elementsMarginM" app:title="@string/filter_glow_transition" style="@style/filter_seekbar_percent" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/size" android:layout_width="0.0dip" android:layout_weight="1.0" app:title="@string/filter_glow_size" style="@style/filter_seekbar_percent" />
+        <com.huawei.hicreate.app.workedit.view.widget.HiCreateSeekBar android:id="@id/burning" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/elementsMarginM" app:title="@string/filter_glow_burning" style="@style/filter_seekbar_percent" />
+    </LinearLayout>
+</LinearLayout>

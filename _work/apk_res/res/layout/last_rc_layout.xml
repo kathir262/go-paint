@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.hicreate.app.resourcescenter.base.ContentLayout android:id="@id/last_rc_content_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.huawei.uikit.phone.hwswiperefreshlayout.widget.HwSwipeRefreshLayout android:id="@id/last_rc_swipe" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" app:hwIsShowText="false">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/last_rc_recycle" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.huawei.uikit.phone.hwswiperefreshlayout.widget.HwSwipeRefreshLayout>
+    </com.huawei.hicreate.app.resourcescenter.base.ContentLayout>
+</FrameLayout>

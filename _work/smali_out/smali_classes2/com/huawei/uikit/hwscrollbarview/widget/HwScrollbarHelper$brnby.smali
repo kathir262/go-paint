@@ -1,0 +1,62 @@
+.class Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarHelper$brnby;
+.super Ljava/lang/Object;
+.source "HwScrollbarHelper.java"
+
+# interfaces
+.implements Lcom/huawei/uikit/hwrecyclerview/widget/HwOnOverScrollListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarHelper;->bindRecyclerView(Landroidx/recyclerview/widget/RecyclerView;Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarView;Z)Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarView;
+
+
+# direct methods
+.method constructor <init>(Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarView;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarHelper$brnby;->a:Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onOverScrollEnd()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onOverScrollStart()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onOverScrolled(F)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarHelper$brnby;->a:Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarView;
+
+    invoke-virtual {p0}, Lcom/huawei/uikit/hwscrollbarview/widget/HwScrollbarView;->onScrollChanged()V
+
+    return-void
+.end method

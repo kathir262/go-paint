@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d परिणाम</item>
+        <item quantity="one">%1$d परिणाम</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d परिणाम</item>
+        <item quantity="one">%1$d परिणाम</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s। %2$d ब्रश को आयात करना विफल रहा।</item>
+        <item quantity="one">%1$s। %2$d ब्रश को आयात करना विफल रहा।</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d ब्रश सफलतापूर्वक आयात किए गए</item>
+        <item quantity="one">%1$d ब्रश सफलतापूर्वक आयात किया गया</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d ब्रश आयात करने में असमर्थ।</item>
+        <item quantity="one">%1$d ब्रश आयात करने में असमर्थ।</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d ब्रश निर्यात करने में असमर्थ।</item>
+        <item quantity="one">%1$d ब्रश निर्यात करने में असमर्थ।</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d लेयर</item>
+        <item quantity="one">%1$d लेयर</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">%1$d संसाधनों को हटाएँ?</item>
+        <item quantity="one">%1$d संसाधन हटाएँ?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">हटाने में %d दिन बचे हैं</item>
+        <item quantity="one">हटाने में %d दिन बचा है</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">%1$d फ़ोल्डर हटाएँ?</item>
+        <item quantity="one">%1$d फ़ोल्डर हटाएँ?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">%1$d आर्टवर्क हटाएँ?</item>
+        <item quantity="one">%1$d आर्टवर्क हटाएँ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">%1$d फ़ोल्डर को स्थायी रूप से हटाएँ?</item>
+        <item quantity="one">%1$d फ़ोल्डर को स्थायी रूप से हटाएँ?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">%1$d आर्टवर्क को स्थायी रूप से हटाएँ?</item>
+        <item quantity="one">%1$d आर्टवर्क को स्थायी रूप से हटाएँ?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s %2$d छवियाँ आयात करने में असमर्थ।</item>
+        <item quantity="one">%1$s %2$d छवि आयात करने में असमर्थ।</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">%1$d छवियाँ आयात की गई।</item>
+        <item quantity="one">%1$d छवि आयात की गई।</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d आइटम्स का चयन किया गया</item>
+        <item quantity="one">%1$d आइटम का चयन किया गया</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">विवरण कम से कम %d वर्ण लंबा होना चाहिए। अगर संभव हो, तो स्क्रीनशॉट जोड़ें।</item>
+        <item quantity="one">विवरण कम से कम %d वर्ण लंबा होना चाहिए। अगर संभव हो, तो स्क्रीनशॉट जोड़ें।</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">साझा करने में असमर्थ। %d से अधिक फ़ाइलें चयनित हैं।</item>
+        <item quantity="one">साझा करने में असमर्थ। %d से अधिक फ़ाइल चयनित है।</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d आइटम</item>
+        <item quantity="one">%d आइटम</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d आइटम</item>
+        <item quantity="one">%d आइटम</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d नई सूचनाएं</item>
+        <item quantity="one">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">पृष्ठ %1$d</item>
+        <item quantity="one">पृष्ठ %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">रंग: %1$s</item>
+        <item quantity="one">रंग: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s रंग</item>
+        <item quantity="one">%1$s रंग</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s ब्रश</item>
+        <item quantity="one">%1$s ब्रश</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s आइटम्स</item>
+        <item quantity="one">%1$s आइटम</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">कुल: %1$s</item>
+        <item quantity="one">कुल: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">टेक्सचर: %1$s</item>
+        <item quantity="one">टेक्सचर: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s डाउनलोड</item>
+        <item quantity="one">%1$s डाउनलोड</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">सर्वर की प्रतीक्षा हो रही है (अनुमानित %1$d मिनट)…</item>
+        <item quantity="one">सर्वर की प्रतीक्षा हो रही है (अनुमानित %1$d मिनट)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d चयनित</item>
+        <item quantity="one">%d चयनित</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">कुल: %1$d</item>
+        <item quantity="one">कुल: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">%1$d का</item>
+        <item quantity="one">%1$d का</item>
+    </plurals>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_restore" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_window_max" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:id="@id/dragLineView" android:layout_width="wrap_content" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/dragLineIv" android:background="@drawable/reference_drag_bg" android:layout_width="46.0dip" android:layout_height="4.0dip" />
+    </LinearLayout>
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_close" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_window_close" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

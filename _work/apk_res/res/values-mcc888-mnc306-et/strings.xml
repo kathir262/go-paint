@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">WLAN-ühendus puudub. Mobiilandmeside kasutamisel võivad kohalduda andmekasutustasud. Kas jätkata allalaadimist mobiilandmesidega?</string>
+    <string name="gopaint_stop_no_network">Teenuse keelamiseks on vaja Interneti-ühendust. Jätkamiseks lubage mobiilandmeside või looge ühendus WLAN-võrguga.</string>
+    <string name="hiai_mobile_network_download">WLAN-ühendus ei ole saadaval. Kui laadite värskenduse alla mobiilandmesidevõrgu kaudu, võivad rakenduda andmekasutustasud. Kas jätkata?</string>
+    <string name="hiai_selection_download_tip">Pistikprogrammi ei saa alla laadida. Lubage valik „Automaatvärskendus WLAN kaudu“, avades Sätted > HUAWEI Assistant > Veel > Kogemuse rikastamine.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">Allalaadimine katkestati. Te pole WLAN võrgus. Kas jätkata praeguse sisu allalaadimisega mobiilandmesidet kasutades (%1$s jäänud)?</string>
+    <string name="hicreate_works_resource_download_without_wlan">Laadige eelseadistatud kunstiteosed (%1$s) vaatamiseks alla. Teil puudub WLAN-ühendus. Praegu allalaadimisega võivad kaasneda andmesidetasud. Kas laadida siiski alla?</string>
+    <string name="preset_resource_download_msg_without_wlan">Valiku %1$s kasutamiseks peate alla laadima eelseadistatud paketi, mis sisaldab %2$s. Te pole hetkel WLAN-võrguga ühendatud, seega võivad sellega kaasneda andmesidetasud. Kas laadida siiski alla?</string>
+    <string name="rc_download_not_wifi_hint">WLAN-ühendus puudub. Kas laadida alla mobiilandmesidet kasutades?</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/list_divider" android:background="@null" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginHorizontal="@dimen/dimen_8dp" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/version_layout" android:background="@drawable/procotol_detail_click_background" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_48dp" android:paddingHorizontal="@dimen/dimen_8dp">
+        <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="14.0sp" android:textColor="?android:textColorPrimary" android:id="@id/tv_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@null" />
+        <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_width="@dimen/dimen_12dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_more_right" android:alpha="0.2" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

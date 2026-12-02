@@ -1,0 +1,54 @@
+.class Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView$aauaf;
+.super Ljava/lang/Object;
+.source "HwBottomNavigationView.java"
+
+# interfaces
+.implements Lcom/huawei/uikit/hwunifiedinteract/widget/HwKeyEventDetector$OnNextTabEventListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;->createOnNextTabEventListener()Lcom/huawei/uikit/hwunifiedinteract/widget/HwKeyEventDetector$OnNextTabEventListener;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;
+
+
+# direct methods
+.method constructor <init>(Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView$aauaf;->a:Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onNextTab(ILandroid/view/KeyEvent;)Z
+    .locals 0
+    .param p2    # Landroid/view/KeyEvent;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    const/4 p2, 0x1
+
+    if-ne p1, p2, :cond_0
+
+    iget-object p0, p0, Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView$aauaf;->a:Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;
+
+    invoke-static {p0}, Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;->b(Lcom/huawei/uikit/hwbottomnavigationview/widget/HwBottomNavigationView;)V
+
+    :cond_0
+    return p2
+.end method

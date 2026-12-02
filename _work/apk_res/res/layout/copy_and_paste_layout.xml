@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.hicreate.app.workedit.view.widget.CopyAndPasteView android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_cornerRadius="@dimen/dimen_16dp" app:yc_shadowColor="@color/defaultShadowM" app:yc_shadowLimit="@dimen/dimen_50dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/root_view" android:background="@drawable/popup_color_card_bg" android:layout_width="@dimen/copy_paste_view_width" android:layout_height="@dimen/copy_paste_view_height">
+        <RelativeLayout android:id="@id/drag_view" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_36dp">
+            <View android:id="@id/dragLineView" android:background="@drawable/copy_paste_drag_bg" android:layout_width="46.0dip" android:layout_height="4.0dip" android:layout_marginTop="@dimen/elementsMarginL" android:layout_centerHorizontal="true" />
+            <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:layout_marginEnd="@dimen/dimen_12dp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_public_cancel_filled" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/drag_view">
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_base_operator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <LinearLayout android:gravity="center" android:id="@id/public_copy" android:background="@drawable/copy_paste_selector" android:layout_width="@dimen/dimen_96dp" android:layout_height="@dimen/dimen_40dp">
+                    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/public_copy_icon" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_public_copy" />
+                    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorPrimary" android:id="@id/public_copy_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/public_copy" android:layout_marginStart="@dimen/dimen_10dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:id="@id/public_cut" android:background="@drawable/copy_paste_selector" android:layout_width="@dimen/dimen_96dp" android:layout_height="@dimen/dimen_40dp" android:layout_marginStart="@dimen/dimen_12dp">
+                    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/public_cut_icon" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_public_cut" />
+                    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorPrimary" android:id="@id/public_cut_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/public_cut" android:layout_marginStart="@dimen/dimen_10dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:id="@id/public_paste" android:background="@drawable/copy_paste_selector" android:layout_width="@dimen/dimen_96dp" android:layout_height="@dimen/dimen_40dp" android:layout_marginStart="@dimen/dimen_12dp">
+                    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/public_paste_icon" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_public_paste" />
+                    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorPrimary" android:id="@id/public_paste_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/public_paste" android:layout_marginStart="@dimen/dimen_10dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_layer_operator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_4dp" android:layout_marginBottom="@dimen/dimen_24dp" android:layout_below="@id/ll_base_operator" android:layout_centerHorizontal="true">
+                <LinearLayout android:gravity="center" android:id="@id/copy_canvas" android:background="@drawable/copy_paste_selector" android:layout_width="@dimen/copy_canvas_width" android:layout_height="@dimen/dimen_40dp">
+                    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/copy_canvas_icon" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_public_copy" />
+                    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorPrimary" android:id="@id/copy_canvas_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copy_canvas" android:layout_marginStart="@dimen/dimen_10dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:id="@id/copy_to_new_layer" android:background="@drawable/copy_paste_selector" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_40dp" android:layout_marginStart="@dimen/dimen_12dp">
+                    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/copy_to_new_layer_icon" android:layout_width="@dimen/dimen_24dp" android:layout_height="@dimen/dimen_24dp" android:src="@drawable/ic_public_copy" />
+                    <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/textColorPrimary" android:id="@id/copy_to_new_layer_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copy_to_new_layer" android:layout_marginStart="@dimen/dimen_10dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</com.huawei.hicreate.app.workedit.view.widget.CopyAndPasteView>

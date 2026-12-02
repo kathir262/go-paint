@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <huawei.android.widget.SwipeLayout android:id="@id/swipe" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content" swipe:show_mode="1" swipe:clickToClose="true"
+      xmlns:swipe="http://schemas.android.com/apk/res/androidhwext">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bottom_wrapper" android:paddingTop="@dimen/color_card_title_height" android:paddingBottom="@dimen/elementsMarginM" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingEnd="@dimen/dimen_28dp">
+            <LinearLayout android:orientation="horizontal" android:id="@id/button_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_swipelayout_copy" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_copy_with_bg" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_swipelayout_share" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_share_with_bg" android:layout_marginStart="@dimen/dimen_layer_rename_icon_margin_middle" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_swipelayout_delete" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_delete_with_bg" android:layout_marginStart="@dimen/dimen_layer_rename_icon_margin_middle" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/button_container_mini" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dimen_2dp">
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_swipelayout_copy_mini" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@drawable/ic_public_copy_with_bg" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_swipelayout_share_mini" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:layout_marginTop="@dimen/elementsMarginS" android:src="@drawable/ic_public_share_with_bg" />
+                <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/iv_swipelayout_delete_mini" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:layout_marginTop="@dimen/elementsMarginS" android:src="@drawable/ic_public_delete_with_bg" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/content_name" android:layout_width="fill_parent" android:layout_height="@dimen/color_card_title_height">
+                <com.huawei.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/white_60" android:ellipsize="end" android:id="@id/color_card_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/dimen_40dp" android:lines="1" android:layout_centerVertical="true" android:layout_marginStart="@dimen/elementsMarginM" android:layout_marginEnd="@dimen/dimen_48dp" android:paddingVertical="@dimen/elementsMarginS" />
+                <com.huawei.uikit.hwradiobutton.widget.HwRadioButton android:theme="@style/Widget.Emui.HwRadioButton.Translucent" android:id="@id/color_card_radio_button" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="0.0dip" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <com.huawei.hicreate.app.colorpicker.view.widget.ColorBlockRecyclerview android:id="@id/color_card_grid_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/elementsMarginM" android:layout_marginHorizontal="@dimen/child_color_card_margin_horizontal" />
+        </LinearLayout>
+    </huawei.android.widget.SwipeLayout>
+</FrameLayout>

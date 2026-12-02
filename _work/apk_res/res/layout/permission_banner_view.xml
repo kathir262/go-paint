@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.huawei.hicreate.app.workedit.view.widget.ShadowLayout android:id="@id/unit_pop" android:layout_width="wrap_content" android:layout_height="wrap_content" app:yc_dx="0.0dip" app:yc_dy="@dimen/shadow_layer_dy" app:yc_shadowColor="@color/shadow_layer_color" app:yc_shadowLimit="@dimen/dimen_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/popup_layout" android:background="@drawable/permission_banner_bg" android:padding="@dimen/elementsMarginM" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/textSizeBody1" android:textStyle="bold" android:textColor="@color/rc_base_dialog_title" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="@string/emui_text_font_family_medium" />
+        <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/rc_base_dialog_sub_title" android:gravity="center_vertical" android:id="@id/tv_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+</com.huawei.hicreate.app.workedit.view.widget.ShadowLayout>

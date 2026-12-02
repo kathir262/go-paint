@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_line_generate_network">ບໍ່ມີການເຊື່ອມຕໍ່ WLAN. ອາດຈະມີຄ່າການໃຊ້ຂໍ້ມູນ ຖ້າທ່ານໃຊ້ຂໍ້ມູນມືຖື. ສືບຕໍ່ດ້ວຍຂໍ້ມູນມືຖືບໍ?</string>
+    <string name="gopaint_stop_no_network">ຈຳເປັນຕ້ອງມີການເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອປິດໃຊ້ງານການບໍລິການ. ເປີດໃຊ້ງານຂໍ້ມູນມືຖື ຫຼື ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍ WLAN ເພື່ອສືບຕໍ່.</string>
+    <string name="hiai_mobile_network_download">ບໍ່ມີການເຊື່ອມຕໍ່ WLAN. ອາດຈະມີຄ່າທຳນຽມການໃຊ້ຂໍ້ມູນ ຖ້າຫາກທ່ານດາວໂຫຼດອັບເດດໂດຍໃຊ້ຂໍ້ມູນມືຖື. ສືບຕໍ່ບໍ?</string>
+    <string name="hiai_selection_download_tip">ບໍ່ສາມາດດາວໂຫຼດປລັກອິນ. ເປີດໃຊ້ງານ \"​ການອັບ​ເດດ​ອັດ​ຕະ​ໂນ​ມັດ​ຜ່ານ WLAN\" ໃນ ການຕັ້ງຄ່າ > HUAWEI Assistant > ເພີ່ມເຕີມ > ການຍົກລະດັບປະສົບການ.</string>
+    <string name="hicreate_works_resource_continue_download_without_wlan">ການດາວໂຫຼດຖືກຂັດຈັງຫວະແລ້ວ. ທ່ານບໍ່ໄດ້ຢູ່ໃນເຄືອຂ່າຍ WLAN. ເລີ່ມຕໍ່ການດາວໂຫຼດເນື້ອຫາທີ່ຕັ້ງໄວ້ກ່ອນໂດຍໃຊ້ຂໍ້ມູນມືຖື (ຍັງເຫຼືອ %1$s) ບໍ?</string>
+    <string name="hicreate_works_resource_download_without_wlan">ດາວໂຫຼດງານສິລະປະທີ່ຕັ້ງໄວ້ກ່ອນ (%1$s) ເພື່ອເບິ່ງພວກມັນ. ທ່ານບໍ່ຖືກເຊື່ອມຕໍ່ກັບ WLAN. ການດາວໂຫຼດຕອນນີ້ອາດເຮັດໃຫ້ມີຄ່າຂໍ້ມູນ. ດາວໂຫຼດເລີຍບໍ?</string>
+    <string name="preset_resource_download_msg_without_wlan">ເພື່ອໃຊ້ %1$s, ທ່ານຈຳເປັນຕ້ອງດາວໂຫຼດແພັກເກດທີ່ຕັ້ງໄວ້ກ່ອນແລ້ວ, ເຊິ່ງລວມມີ %2$s. ປະຈຸບັນ ທ່ານບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍ WLAN, ສະນັ້ນ ຈະມີການຮຽກເກັບເງິນຄ່າທຣາຟິກຂໍ້ມູນ. ແນວໃດກໍດາວໂຫຼດບໍ?</string>
+    <string name="rc_download_not_wifi_hint">ບໍ່ມີການເຊື່ອມຕໍ່ WLAN. ດາວໂຫຼດດ້ວຍຂໍ້ມູນມືຖືບໍ?</string>
+</resources>

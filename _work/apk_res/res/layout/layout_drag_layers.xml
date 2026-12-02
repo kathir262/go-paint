@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/drag_layer_root" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/drag_image" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:layout_alignParentBottom="true" />
+    <View android:id="@id/other_layer_first" android:background="@drawable/background_drag_layers_more" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_5dp" android:layout_marginTop="@dimen/dimen_10dp" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_20dp" />
+    <View android:id="@id/other_layer_second" android:background="@drawable/background_drag_layers_more" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_5dp" android:layout_marginTop="@dimen/dimen_5dp" android:layout_marginStart="@dimen/dimen_32dp" android:layout_marginEnd="@dimen/dimen_32dp" />
+    <TextView android:textSize="@dimen/textSizeBody1" android:gravity="center" android:id="@id/drag_layer_num" android:background="@drawable/draged_layer_num_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_30dp" android:minWidth="@dimen/dimen_30dp" android:paddingStart="@dimen/dimen_6dp" android:paddingEnd="@dimen/dimen_6dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

@@ -1,0 +1,101 @@
+[
+  {
+    "name": "屏幕",
+    "nameResourceId": "canvas_screen_size",
+    "width": -1,
+    "height": -1,
+    "unit": "px",
+    "pixelWidth": -1,
+    "pixelHeight": -1,
+    "gamut": "P3"
+  },
+  {
+    "name": "正方形",
+    "nameResourceId": "square_canvas",
+    "width": 2048,
+    "height": 2048,
+    "unit": "px",
+    "pixelWidth": 2048,
+    "pixelHeight": 2048,
+    "gamut": "sRGB"
+  },
+  {
+    "name": "4K",
+    "width": 4096,
+    "height": 2160,
+    "unit": "px",
+    "pixelWidth": 4096,
+    "pixelHeight": 2160,
+    "gamut": "sRGB"
+  },
+  {
+    "name": "8K",
+    "width": 7680,
+    "height": 4320,
+    "unit": "px",
+    "pixelWidth": 7680,
+    "pixelHeight": 4320,
+    "gamut": "sRGB"
+  },
+  {
+    "name": "A4",
+    "width": 210,
+    "height": 297,
+    "unit": "mm",
+    "gamut": "sRGB"
+  },
+  {
+    "name": "A3",
+    "width": 297,
+    "height": 420,
+    "unit": "mm",
+    "gamut": "sRGB"
+  },
+  {
+    "name": "A2",
+    "width": 420,
+    "height": 594,
+    "unit": "mm",
+    "gamut": "sRGB"
+  },
+  {
+    "name": "1080P",
+    "width": 1920,
+    "height": 1080,
+    "unit": "px",
+    "pixelWidth": 1920,
+    "pixelHeight": 1080,
+    "gamut": "sRGB"
+  },
+  {
+    "name": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "unit": "px",
+    "pixelWidth": 1080,
+    "pixelHeight": 1920,
+    "gamut": "sRGB"
+  },
+  {
+    "name": "粗纹水彩",
+    "nameResourceId": "paper_grain_water_paper_coarse",
+    "width": -1,
+    "height": -1,
+    "unit": "px",
+    "pixelWidth": -1,
+    "pixelHeight": -1,
+    "gamut": "P3",
+    "paperId": "7d865728-be08-9799-1a6c-2000dbef2b03"
+  },
+  {
+    "name": "水墨",
+    "nameResourceId": "paper_grain_wash_painting",
+    "width": -1,
+    "height": -1,
+    "unit": "px",
+    "pixelWidth": -1,
+    "pixelHeight": -1,
+    "gamut": "P3",
+    "paperId": "da7394b9-74e5-4e3c-8990-c33293e581a5"
+  }
+]

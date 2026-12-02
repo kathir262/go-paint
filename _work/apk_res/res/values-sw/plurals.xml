@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">Matokeo %1$d</item>
+        <item quantity="one">Tokeo %1$d</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">Matokeo %1$d</item>
+        <item quantity="one">Tokeo %1$d</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. Brashi %2$d hazijafulu kuletwa.</item>
+        <item quantity="one">%1$s. Brashi %2$d haijafulu kuletwa.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">Umefaulu kuleta brashi %1$d</item>
+        <item quantity="one">Umefaulu kuleta brashi %1$d</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Haikuweza kuleta brashi %1$d.</item>
+        <item quantity="one">Haikuweza kuleta brashi %1$d.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Haikuweza kuhamisha brashi %1$d.</item>
+        <item quantity="one">Haikuweza kuhamisha brashi %1$d.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">Safu %1$d</item>
+        <item quantity="one">Safu %1$d</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Utafuta rasilimali %1$d?</item>
+        <item quantity="one">Utafuta rasilimali %1$d?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">Siku %d hadi ufutaji</item>
+        <item quantity="one">Siku %d hadi ufutaji</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Utafuta folda %1$d?</item>
+        <item quantity="one">Utafuta folda %1$d?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Utafuta kazi %1$d za sanaa?</item>
+        <item quantity="one">Utafuta kazi %1$d ya sanaa?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Utafuta folda %1$d daima?</item>
+        <item quantity="one">Utafuta folda %1$d daima?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Utafuta kazi %1$d za sanaa daima?</item>
+        <item quantity="one">Utafuta kazi %1$d ya sanaa daima?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Haikuweza kuleta picha %2$d.</item>
+        <item quantity="one">%1$s Haikuweza kuleta picha %2$d.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Imeleta picha %1$d.</item>
+        <item quantity="one">Imeleta picha %1$d.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">Vipengee %1$d vimechaguliwa</item>
+        <item quantity="one">Kipengee %1$d kimechaguliwa</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Ni lazima ufafanuzi uwe na urefu wa angalau vibambo %d. Ongeza picha za skrini ikiwa inawezekana.</item>
+        <item quantity="one">Ni lazima ufafanuzi uwe na urefu wa angalau kibambo %d. Ongeza picha za skrini ikiwa inawezekana.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Haikuweza kushiriki. Zaidi ya faili %d zimechaguliwa.</item>
+        <item quantity="one">Haikuweza kushiriki. Zaidi ya faili %d imechaguliwa.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">Vipengee %d</item>
+        <item quantity="one">Kipengee %d</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">Vipengee %d</item>
+        <item quantity="one">Kipengee %d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">Arifa %d mpya</item>
+        <item quantity="one">Arifa %d mpya</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Ukurasa wa %1$d</item>
+        <item quantity="one">Ukurasa wa %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Rangi: %1$s</item>
+        <item quantity="one">Rangi: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">Rangi %1$s</item>
+        <item quantity="one">Rangi %1$s</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">Brashi %1$s</item>
+        <item quantity="one">Brashi %1$s</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">Vipengee %1$s</item>
+        <item quantity="one">Kipengee %1$s</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Jumla: %1$s</item>
+        <item quantity="one">Jumla: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Maumbile: %1$s</item>
+        <item quantity="one">Maumbile: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">Vipakuliwa %1$s</item>
+        <item quantity="one">Kipakuliwa %1$s</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Inasubiri seva (Kadirio ni dak %1$d)…</item>
+        <item quantity="one">Inasubiri seva (Kadirio ni dak %1$d)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d zimechaguliwa</item>
+        <item quantity="one">%d imechaguliwa</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Jumla: %1$d</item>
+        <item quantity="one">Jumla: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">kati ya %1$d</item>
+        <item quantity="one">kati ya %1$d</item>
+    </plurals>
+</resources>

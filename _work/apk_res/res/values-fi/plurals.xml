@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d tulosta</item>
+        <item quantity="one">%1$d tulos</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d tulosta</item>
+        <item quantity="one">%1$d tulos</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d siveltimen tuonti epäonnistui.</item>
+        <item quantity="one">%1$s. %2$d siveltimen tuonti epäonnistui.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d sivellintä tuotu</item>
+        <item quantity="one">%1$d sivellin tuotu</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">%1$d sivellintä ei voi tuoda.</item>
+        <item quantity="one">%1$d sivellintä ei voi tuoda.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">%1$d sivellintä ei voi viedä.</item>
+        <item quantity="one">%1$d sivellintä ei voi viedä.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d kerrosta</item>
+        <item quantity="one">%1$d kerros</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Poistetaanko %1$d resurssia?</item>
+        <item quantity="one">Poistetaanko %1$d resurssi?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d päivää poistoon</item>
+        <item quantity="one">%d päivä poistoon</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Poistetaanko %1$d kansiota?</item>
+        <item quantity="one">Poistetaanko %1$d kansio?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Poistetaanko %1$d taideteosta?</item>
+        <item quantity="one">Poistetaanko %1$d taideteos?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Poistetaanko %1$d kansiota pysyvästi?</item>
+        <item quantity="one">Poistetaanko %1$d kansio pysyvästi?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Poistetaanko %1$d taideteosta pysyvästi?</item>
+        <item quantity="one">Poistetaanko %1$d taideteos pysyvästi?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Ei voi tuoda %2$d kuvaa.</item>
+        <item quantity="one">%1$s Ei voi tuoda %2$d kuvaa.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Tuotu %1$d kuvaa.</item>
+        <item quantity="one">Tuotu %1$d kuva.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d kohdetta valittu</item>
+        <item quantity="one">%1$d kohde valittu</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Kuvauksen on oltava vähintään %d merkin pituinen. Lisää näyttökuvat, jos mahdollista.</item>
+        <item quantity="one">Kuvauksen on oltava vähintään %d merkin pituinen. Lisää näyttökuvat, jos mahdollista.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Ei voi jakaa. Yli %d tiedostoa valittu.</item>
+        <item quantity="one">Ei voi jakaa. Yli %d tiedosto valittu.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d kohdetta</item>
+        <item quantity="one">%d kohde</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d kohdetta</item>
+        <item quantity="one">%d kohde</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d uutta ilmoitusta</item>
+        <item quantity="one">%d uusi ilmoitus</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Sivu %1$d</item>
+        <item quantity="one">Sivu %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Värit: %1$s</item>
+        <item quantity="one">Värit: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s väriä</item>
+        <item quantity="one">%1$s väri</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s sivellintä</item>
+        <item quantity="one">%1$s sivellin</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s kohdetta</item>
+        <item quantity="one">%1$s kohde</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Yhteensä: %1$s</item>
+        <item quantity="one">Yhteensä: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Tekstuurit: %1$s</item>
+        <item quantity="one">Tekstuurit: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s latausta</item>
+        <item quantity="one">%1$s lataus</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Odotetaan palvelinta (arviolta %1$d min)…</item>
+        <item quantity="one">Odotetaan palvelinta (arviolta %1$d min)…</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d valittu</item>
+        <item quantity="one">%d valittu</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Yhteensä: %1$d</item>
+        <item quantity="one">Yhteensä: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">/ %1$d</item>
+        <item quantity="one">/ %1$d</item>
+    </plurals>
+</resources>

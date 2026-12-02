@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/filter_delete_point_background" android:layout_width="@dimen/filter_curve_point_delete_width" android:layout_height="@dimen/filter_curve_point_delete_height">
+        <TextView android:textSize="@dimen/textSizeBody2" android:textColor="@color/emui_badge_red" android:id="@id/bt_remove" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/remove" android:layout_centerInParent="true" style="@style/AutoSizeTextView" />
+    </RelativeLayout>
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_tips_arrow_down" />
+</LinearLayout>

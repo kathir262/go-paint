@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d نتيجة</item>
+        <item quantity="zero">%1$d نتائج</item>
+        <item quantity="one">نتيجة واحدة</item>
+        <item quantity="two">نتيجتان</item>
+        <item quantity="few">%1$d نتائج</item>
+        <item quantity="many">%1$d نتيجة</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d نتيجة</item>
+        <item quantity="zero">%1$d نتائج</item>
+        <item quantity="one">نتيجة واحدة</item>
+        <item quantity="two">نتيجتان</item>
+        <item quantity="few">%1$d نتائج</item>
+        <item quantity="many">%1$d نتيجة</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. وتعذر استيراد %2$d فرشاة.</item>
+        <item quantity="zero">%1$s. وتعذر استيراد %2$d فُرش.</item>
+        <item quantity="one">%1$s. كما تعذر استيراد فرشاة واحدة.</item>
+        <item quantity="two">%1$s. كما تعذر استيراد فرشاتين.</item>
+        <item quantity="few">%1$s. كما تعذر استيراد %2$d فُرش.</item>
+        <item quantity="many">%1$s. وتعذر استيراد %2$d فرشاة.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">تم استيراد %1$d فرشاة بنجاح.</item>
+        <item quantity="zero">تم استيراد %1$d فُرَش بنجاح.</item>
+        <item quantity="one">تم استيراد فرشاة واحدة بنجاح</item>
+        <item quantity="two">تم استيراد فُرشاتين بنجاح</item>
+        <item quantity="few">تم استيراد %1$d فُرَش بنجاح</item>
+        <item quantity="many">تم استيراد %1$d فرشاة بنجاح.</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">تعذر استيراد %1$d فُرشاة.</item>
+        <item quantity="zero">تعذر استيراد %1$d فُرش.</item>
+        <item quantity="one">تعذر استيراد فُرشاة واحدة.</item>
+        <item quantity="two">فُرشتان تعذر استيرادهما.</item>
+        <item quantity="few">تعذر استيراد %1$d فُرش.</item>
+        <item quantity="many">تعذر استيراد %1$d فُرشاة.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">تعذر تصدير %1$d فُرشاة.</item>
+        <item quantity="zero">تعذر تصدير %1$d فُرش.</item>
+        <item quantity="one">تعذر تصدير فُرشاة واحدة.</item>
+        <item quantity="two">فرشتان تعذر تصديرهما.</item>
+        <item quantity="few">تعذر تصدير %1$d فُرش.</item>
+        <item quantity="many">تعذر تصدير %1$d فُرشاة.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d طبقة</item>
+        <item quantity="zero">%1$d طبقات</item>
+        <item quantity="one">طبقة واحدة</item>
+        <item quantity="two">طبقتان</item>
+        <item quantity="few">%1$d طبقات</item>
+        <item quantity="many">%1$d طبقة</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">هل تريد حذف %1$d مورد؟</item>
+        <item quantity="zero">هل تريد حذف %1$d موارد؟</item>
+        <item quantity="one">هل تريد حذف موردًا واحدًا؟</item>
+        <item quantity="two">هل تريد حذف موردين؟</item>
+        <item quantity="few">هل تريد حذف %1$d موارد؟</item>
+        <item quantity="many">هل تريد حذف %1$d موردًا؟</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d يوم متبقٍ قبل الحذف</item>
+        <item quantity="zero">%d أيام متبقية قبل الحذف</item>
+        <item quantity="one">متبقٍ يوم واحد قبل الحذف</item>
+        <item quantity="two">متبقٍ يومان قبل الحذف</item>
+        <item quantity="few">%d أيام متبقية قبل الحذف</item>
+        <item quantity="many">%d يومًا متبقٍ قبل الحذف</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">هل تريد حذف %1$d مجلد؟</item>
+        <item quantity="zero">هل تريد حذف %1$d مجلدات؟</item>
+        <item quantity="one">هل تريد حذف المجلد المحدد؟</item>
+        <item quantity="two">هل تريد حذف المجلدين المحددين؟</item>
+        <item quantity="few">هل تريد حذف %1$d مجلدات؟</item>
+        <item quantity="many">هل تريد حذف %1$d مجلدًا؟</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">هل تريد حذف %1$d عمل فني؟</item>
+        <item quantity="zero">هل تريد حذف %1$d أعمال فنية؟</item>
+        <item quantity="one">هل تريد حذف العمل الفني المحدد؟</item>
+        <item quantity="two">هل تريد حذف العملين الفنيين المحددين؟</item>
+        <item quantity="few">هل تريد حذف %1$d أعمال فنية؟</item>
+        <item quantity="many">هل تريد حذف %1$d عملًا فنيًا؟</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">هل تريد حذف %1$d مجلد نهائيًا؟</item>
+        <item quantity="zero">هل تريد حذف %1$d مجلدات نهائيًا؟</item>
+        <item quantity="one">هل تريد حذف المجلد المحدد نهائيًا؟</item>
+        <item quantity="two">هل تريد حذف المجلدين المحددين نهائيًا؟</item>
+        <item quantity="few">هل تريد حذف %1$d مجلدات نهائيًا؟</item>
+        <item quantity="many">هل تريد حذف %1$d مجلدًا نهائيًا؟</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">هل تريد حذف %1$d عمل فني نهائيًا؟</item>
+        <item quantity="zero">هل تريد حذف %1$d أعمال فنية نهائيًا؟</item>
+        <item quantity="one">هل تريد حذف العمل المحدد نهائيًا؟</item>
+        <item quantity="two">هل تريد حذف العملين الفنيين المحددين نهائيًا؟</item>
+        <item quantity="few">هل تريد حذف %1$d أعمال فنية نهائيًا؟</item>
+        <item quantity="many">هل تريد حذف %1$d عملًا فنيًا نهائيًا؟</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s، وتعذر استيراد %2$d صورة</item>
+        <item quantity="zero">%1$s، وتعذر استيراد %2$d صور</item>
+        <item quantity="one">%1$s، وتعذر استيراد صورة واحدة</item>
+        <item quantity="two">%1$s، وتعذر استيراد صورتين</item>
+        <item quantity="few">%1$s، وتعذر استيراد %2$d صور</item>
+        <item quantity="many">%1$s، وتعذر استيراد %2$d صورة</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">تم استيراد %1$d صورة</item>
+        <item quantity="zero">تم استيراد %1$d صور</item>
+        <item quantity="one">تم استيراد صورة واحدة</item>
+        <item quantity="two">تم استيراد صورتين</item>
+        <item quantity="few">تم استيراد %1$d صور</item>
+        <item quantity="many">تم استيراد %1$d صورة</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">تم تحديد %1$d عنصر</item>
+        <item quantity="zero">لم تحدد أي عنصر</item>
+        <item quantity="one">عنصر واحد تم تحديده</item>
+        <item quantity="two">عنصران تم تحديدهما</item>
+        <item quantity="few">تم تحديد %1$d عناصر</item>
+        <item quantity="many">تم تحديد %1$d عنصرًا</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">يجب أن لا يقل عدد الأحرف المُدخلة هنا عن %d حرف. كما يُنصح بإضافة لقطات شاشة إذا كان ذلك ممكنًا.</item>
+        <item quantity="zero">يجب أن لا يقل عدد الأحرف المُدخلة هنا عن %d أحرف. كما يُنصح بإضافة لقطات شاشة إذا كان ذلك ممكنًا.</item>
+        <item quantity="one">يجب أن لا يقل عدد الأحرف المُدخلة هنا عن حرفٍ واحد. كما يُنصح بإضافة لقطات شاشة إذا كان ذلك ممكنًا.</item>
+        <item quantity="two">يجب أن لا يقل عدد الأحرف المُدخلة هنا عن حرفين. كما يُنصح بإضافة لقطات شاشة إذا كان ذلك ممكنًا.</item>
+        <item quantity="few">يجب أن لا يقل عدد الأحرف المُدخلة هنا عن %d أحرف. كما يُنصح بإضافة لقطات شاشة إذا كان ذلك ممكنًا.</item>
+        <item quantity="many">يجب أن لا يقل عدد الأحرف المُدخلة هنا عن %d حرفًا. كما يُنصح بإضافة لقطات شاشة إذا كان ذلك ممكنًا.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">تعذرت المشاركة لأن عدد الملفات المحددة أكثر من %d</item>
+        <item quantity="zero">تعذرت المشاركة لأن عدد الملفات المحددة أكثر من %d</item>
+        <item quantity="one">تعذرت المشاركة لأن عدد الملفات المحددة أكثر من ملف واحد</item>
+        <item quantity="two">تعذرت المشاركة لأن عدد الملفات المحددة أكثر من ملفين</item>
+        <item quantity="few">تعذرت المشاركة لأن عدد الملفات المحددة أكثر من %d</item>
+        <item quantity="many">تعذرت المشاركة لأن عدد الملفات المحددة أكثر من %d</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d عنصر</item>
+        <item quantity="zero">%d عناصر</item>
+        <item quantity="one">عنصر واحد</item>
+        <item quantity="two">عنصران</item>
+        <item quantity="few">%d عناصر</item>
+        <item quantity="many">%d عنصرًا</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d عنصر</item>
+        <item quantity="zero">%d عناصر</item>
+        <item quantity="one">عنصر واحد</item>
+        <item quantity="two">عنصران</item>
+        <item quantity="few">%d عناصر</item>
+        <item quantity="many">%d عنصرًا</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d إشعار جديد</item>
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">صفحة %1$d</item>
+        <item quantity="zero">صفحة %1$d</item>
+        <item quantity="one">صفحة %1$d</item>
+        <item quantity="two">صفحة %1$d</item>
+        <item quantity="few">صفحة %1$d</item>
+        <item quantity="many">صفحة %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">عدد الألوان:‏ %1$s</item>
+        <item quantity="zero">عدد الألوان:‏ %1$s</item>
+        <item quantity="one">عدد الألوان:‏ %1$s</item>
+        <item quantity="two">عدد الألوان:‏ %1$s</item>
+        <item quantity="few">عدد الألوان:‏ %1$s</item>
+        <item quantity="many">عدد الألوان:‏ %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">‏%1$s لون</item>
+        <item quantity="zero">‏%1$s ألوان</item>
+        <item quantity="one">لون واحد</item>
+        <item quantity="two">لونان</item>
+        <item quantity="few">‏%1$s ألوان</item>
+        <item quantity="many">‏%1$s لونًا</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s فرشاة</item>
+        <item quantity="zero">%1$s فُرش</item>
+        <item quantity="one">فرشاة واحدة</item>
+        <item quantity="two">فرشتان</item>
+        <item quantity="few">%1$s فُرش</item>
+        <item quantity="many">%1$s فرشاة</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">‏%1$s عنصر</item>
+        <item quantity="zero">‏%1$s عناصر</item>
+        <item quantity="one">عنصر واحد</item>
+        <item quantity="two">عنصران</item>
+        <item quantity="few">‏%1$s عناصر</item>
+        <item quantity="many">‏%1$s عنصرًا</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">الإجمالي:‏ %1$s</item>
+        <item quantity="zero">الإجمالي:‏ %1$s</item>
+        <item quantity="one">الإجمالي:‏ %1$s</item>
+        <item quantity="two">الإجمالي:‏ %1$s</item>
+        <item quantity="few">الإجمالي:‏ %1$s</item>
+        <item quantity="many">الإجمالي:‏ %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">الزخارف:‏ %1$s</item>
+        <item quantity="zero">الزخارف:‏ %1$s</item>
+        <item quantity="one">الزخارف:‏ %1$s</item>
+        <item quantity="two">الزخارف:‏ %1$s</item>
+        <item quantity="few">الزخارف:‏ %1$s</item>
+        <item quantity="many">الزخارف:‏ %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">التنزيلات: %1$s مرة</item>
+        <item quantity="zero">التنزيلات: %1$s مرات</item>
+        <item quantity="one">التنزيلات: مرة واحدة</item>
+        <item quantity="two">التنزيلات: مرتان</item>
+        <item quantity="few">التنزيلات: %1$s مرات</item>
+        <item quantity="many">التنزيلات: %1$s مرة</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">بانتظار الخادم (‏%1$d دقيقة تقريبًا)...</item>
+        <item quantity="zero">بانتظار الخادم (‏%1$d دقائق تقريبًا)...</item>
+        <item quantity="one">بانتظار الخادم (دقيقة واحدة تقريبًا)...</item>
+        <item quantity="two">بانتظار الخادم (دقيقتان تقريبًا)...</item>
+        <item quantity="few">بانتظار الخادم (‏%1$d دقائق تقريبًا)...</item>
+        <item quantity="many">بانتظار الخادم (‏%1$d دقيقة تقريبًا)...</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">تم تحديد %d عنصر</item>
+        <item quantity="zero">تم تحديد %d عناصر</item>
+        <item quantity="one">تم تحديد عنصر واحد</item>
+        <item quantity="two">تم تحديد عنصرين</item>
+        <item quantity="few">تم تحديد %d عناصر</item>
+        <item quantity="many">تم تحديد %d عنصرًا</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">الإجمالي: %1$d</item>
+        <item quantity="zero">الإجمالي: %1$d</item>
+        <item quantity="one">الإجمالي: %1$d</item>
+        <item quantity="two">الإجمالي: %1$d</item>
+        <item quantity="few">الإجمالي: %1$d</item>
+        <item quantity="many">الإجمالي: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">من أصل %1$d</item>
+        <item quantity="zero">من أصل %1$d</item>
+        <item quantity="one">من أصل %1$d</item>
+        <item quantity="two">من أصل %1$d</item>
+        <item quantity="few">من أصل %1$d</item>
+        <item quantity="many">من أصل %1$d</item>
+    </plurals>
+</resources>

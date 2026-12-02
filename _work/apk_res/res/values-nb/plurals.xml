@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="brush_image_search_ok_grain">
+        <item quantity="other">%1$d resultater</item>
+        <item quantity="one">%1$d resultat</item>
+    </plurals>
+    <plurals name="brush_image_search_ok_shape">
+        <item quantity="other">%1$d resultater</item>
+        <item quantity="one">%1$d resultat</item>
+    </plurals>
+    <plurals name="brush_import_situation">
+        <item quantity="other">%1$s. %2$d børster kunne ikke importeres.</item>
+        <item quantity="one">%1$s. %2$d-børsten kunne ikke importeres.</item>
+    </plurals>
+    <plurals name="brush_import_situation_1">
+        <item quantity="other">%1$d børster importert</item>
+        <item quantity="one">%1$d pensel importert</item>
+    </plurals>
+    <plurals name="brush_library_import_failed">
+        <item quantity="other">Klarte ikke importere %1$d pensler.</item>
+        <item quantity="one">Klarte ikke importere %1$d pensel.</item>
+    </plurals>
+    <plurals name="brush_library_part_failed">
+        <item quantity="other">Klarte ikke eksportere %1$d pensler.</item>
+        <item quantity="one">Klarte ikke eksportere %1$d pensel.</item>
+    </plurals>
+    <plurals name="canvas_max_layers">
+        <item quantity="other">%1$d lag</item>
+        <item quantity="one">%1$d lag</item>
+    </plurals>
+    <plurals name="delete_resources">
+        <item quantity="other">Vil du slette %1$d ressurser?</item>
+        <item quantity="one">Vil du slette %1$d ressurs?</item>
+    </plurals>
+    <plurals name="deleted_remaining_time">
+        <item quantity="other">%d dager til neste sletting</item>
+        <item quantity="one">%d dag til neste sletting</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_folder">
+        <item quantity="other">Slette %1$d mapper?</item>
+        <item quantity="one">Slette %1$d mappe?</item>
+    </plurals>
+    <plurals name="dialog_message_delete_several_works">
+        <item quantity="other">Slette %1$d kunstverk?</item>
+        <item quantity="one">Slette %1$d kunstverk?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_folder">
+        <item quantity="other">Vil du slette %1$d mapper permanent?</item>
+        <item quantity="one">Vil du slette %1$d mappe permanent?</item>
+    </plurals>
+    <plurals name="dialog_message_permanently_delete_several_works">
+        <item quantity="other">Vil du slette %1$d kunstverk permanent?</item>
+        <item quantity="one">Vil du slette %1$d kunstverk permanent?</item>
+    </plurals>
+    <plurals name="drag_img_result_tip">
+        <item quantity="other">%1$s Kunne ikke importere %2$d bilder.</item>
+        <item quantity="one">%1$s Kunne ikke importere %2$d bilde.</item>
+    </plurals>
+    <plurals name="drag_img_result_tip_1">
+        <item quantity="other">Importerte %1$d bilder.</item>
+        <item quantity="one">Importerte %1$d bilde.</item>
+    </plurals>
+    <plurals name="feedback_sdk_already_select">
+        <item quantity="other">%1$d elementer valgt</item>
+        <item quantity="one">%1$d element valgt</item>
+    </plurals>
+    <plurals name="feedback_sdk_problem_question_info_update">
+        <item quantity="other">Beskrivelse må være på minst %d tegn. Legg til skjermbilder hvis det er mulig.</item>
+        <item quantity="one">Beskrivelse må være på minst %d tegn. Legg til skjermbilder hvis det er mulig.</item>
+    </plurals>
+    <plurals name="file_export_max_tips">
+        <item quantity="other">Kunne ikke dele. Flere enn %d filer er valgt.</item>
+        <item quantity="one">Kunne ikke dele. Mer enn %d fil er valgt.</item>
+    </plurals>
+    <plurals name="folder_child_count">
+        <item quantity="other">%d elementer</item>
+        <item quantity="one">%d element</item>
+    </plurals>
+    <plurals name="move_total_tips">
+        <item quantity="other">%d elementer</item>
+        <item quantity="one">%d element</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nye varsler</item>
+        <item quantity="one">%d nytt varsel</item>
+    </plurals>
+    <plurals name="page_progress">
+        <item quantity="other">Side %1$d</item>
+        <item quantity="one">Side %1$d</item>
+    </plurals>
+    <plurals name="rc_colors_number">
+        <item quantity="other">Farger: %1$s</item>
+        <item quantity="one">Farger: %1$s</item>
+    </plurals>
+    <plurals name="rc_content_colors_number">
+        <item quantity="other">%1$s farger</item>
+        <item quantity="one">%1$s farge</item>
+    </plurals>
+    <plurals name="rc_content_number">
+        <item quantity="other">%1$s pensler</item>
+        <item quantity="one">%1$s pensel</item>
+    </plurals>
+    <plurals name="rc_content_sheets_number">
+        <item quantity="other">%1$s elementer</item>
+        <item quantity="one">%1$s element</item>
+    </plurals>
+    <plurals name="rc_line_draft_number">
+        <item quantity="other">Totalt: %1$s</item>
+        <item quantity="one">Totalt: %1$s</item>
+    </plurals>
+    <plurals name="rc_paper_grain_number">
+        <item quantity="other">Teksturer: %1$s</item>
+        <item quantity="one">Teksturer: %1$s</item>
+    </plurals>
+    <plurals name="rc_use_hint">
+        <item quantity="other">%1$s nedlastinger</item>
+        <item quantity="one">%1$s nedlasting</item>
+    </plurals>
+    <plurals name="tips_queuing_few_minutes">
+        <item quantity="other">Venter på server (Ber. %1$d min) …</item>
+        <item quantity="one">Venter på server (Ber. %1$d min) …</item>
+    </plurals>
+    <plurals name="toolbar_title_selected">
+        <item quantity="other">%d valgt</item>
+        <item quantity="one">%d valgt</item>
+    </plurals>
+    <plurals name="toolbar_title_works_count">
+        <item quantity="other">Totalt: %1$d</item>
+        <item quantity="one">Totalt: %1$d</item>
+    </plurals>
+    <plurals name="total_page">
+        <item quantity="other">av %1$d</item>
+        <item quantity="one">av %1$d</item>
+    </plurals>
+</resources>

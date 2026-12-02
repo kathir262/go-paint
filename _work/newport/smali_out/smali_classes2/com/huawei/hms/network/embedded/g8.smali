@@ -1,0 +1,24 @@
+.class public final Lcom/huawei/hms/network/embedded/g8;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "okhttp/3.14.9-h0.CBGCloud.WiseCloudPanshi.NetworkKit.r710"
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

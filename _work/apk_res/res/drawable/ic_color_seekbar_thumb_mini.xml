@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="ring" android:useLevel="false" android:innerRadius="6.5dip" android:thickness="@dimen/dimen_1dp">
+            <size android:height="@dimen/dimen_15dp" android:width="@dimen/dimen_15dp" />
+            <gradient android:startColor="@android:color/transparent" android:endColor="@android:color/transparent" android:angle="0.0" android:type="radial" android:centerX="0.5" android:centerY="0.5" android:gradientRadius="50.0%" android:centerColor="@color/palette_shadow_color" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="ring" android:useLevel="false" android:innerRadius="@dimen/dimen_5dp" android:thickness="1.5dip">
+            <size android:height="@dimen/dimen_13dp" android:width="@dimen/dimen_13dp" />
+            <solid android:color="#ffffffff" />
+        </shape>
+    </item>
+</layer-list>

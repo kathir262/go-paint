@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/toolbar_recycle_batch" android:background="@drawable/icon_bg_selector" android:padding="@dimen/dimen_icon_hot_padding" android:clickable="true" android:layout_width="@dimen/toolbar_menu_button_width" android:layout_height="@dimen/toolbar_menu_button_width" android:src="@drawable/ic_mutil_select" />
+    <com.huawei.uikit.hwimageview.widget.HwImageView android:id="@id/toolbar_recycle_del" android:background="@drawable/icon_bg_selector" android:padding="@dimen/dimen_icon_hot_padding" android:clickable="true" android:layout_width="@dimen/toolbar_menu_button_width" android:layout_height="@dimen/toolbar_menu_button_width" android:src="@drawable/ic_public_delete" android:layout_marginStart="@dimen/dimen_toolbar_menu_margin" />
+</LinearLayout>
